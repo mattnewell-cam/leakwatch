@@ -183792,23 +183792,24 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "false",
+   "public_date": "2026-09-05",
    "official_date": null,
-   "explanation": "By November 23, OpenAI had not released a new major post-Astra model matching the post’s AGI label and detailed capability claims. Its stated November 30 deadline is still ahead, and GPT-6.2 Astra is an Astra-line update rather than clear confirmation of the distinct next major model described.",
+   "explanation": "The post predicted that OpenAI’s next major model after Astra would be released as AGI by November 30, 2026. No such model had been released by that date; the November release was GPT-6.2 Astra and Sol, not the claimed next major AGI model.",
    "evidence": [
     {
-     "title": "Model Release Notes",
-     "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+     "title": "GPT-6.2 Astra and Sol — OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog"
     },
     {
-     "title": "OpenAI's GPT-6.2 Astra and Sol launch coverage",
-     "url": "https://www.axios.com/2026/11/17/microsoft-ai-models-openai-anthropic-ignite"
+     "title": "GPT-6 Astra — OpenAI",
+     "url": "https://openai.com/index/gpt-6-astra/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-23T18:23:55Z"
-  }
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  },
+  "feed_date": "2026-11-30T19:26:22Z"
  },
  {
   "id": "imjustnewatai-2096344711196033047-2",
@@ -234453,19 +234454,19 @@
    "verdict": "true",
    "public_date": "2026-10-16",
    "official_date": null,
-   "explanation": "Independent leak tracking records Verrine and Onigiri appearing in Devin CLI on October 10, about a week before this October 16 post. Anthropic has not officially identified the codenames or tied them to released models.",
+   "explanation": "The post reports the Devin CLI names “Verrine” and “Onigiri,” with build timing about a week earlier; later reporting records AiBattle’s finding and those names in the CLI. The names’ presence does not establish which Claude models they refer to.",
    "evidence": [
     {
-     "title": "B.O.B. leak tracker: Anthropic codenames in Devin CLI",
-     "url": "https://www.bobench.live/leaks"
+     "title": "AiBattle post archive",
+     "url": "https://teapawt.org/AiBattle_?cursor=DAAHCgABHWAo9DX__-8LAAIAAAATMjExMzY3OTQzNTgyODE2NzAyNAgAAwAAAAIAAA"
     },
     {
-     "title": "Claude Fable 5.5 leaks timeline",
-     "url": "https://blog.sandbase.ai/claude-fable-5-5-leak-timeline-2026/"
+     "title": "Claude Fable 5.5 Deep Dive: Specs and Signals",
+     "url": "https://kie.ai/blog/claude-fable-5-5-analysis"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -236053,12 +236054,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "pending",
-   "public_date": "2026-10-18",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The author says an undisclosed AI demo they saw will be released by December 31, 2026, and predicts it will transform the landscape. As of November 16, that deadline is still in the future, so the prediction has not yet been settled.",
+   "explanation": "The post predicts an unspecified AI demo will be released by December 31, 2026, and says it would transform the AI landscape. As of November 30, the deadline has not passed, and the demo is too unspecified to independently identify or verify.",
    "evidence": [],
-   "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "confidence": "low",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -248311,18 +248312,22 @@
   "feed_date": "2026-10-31T12:35:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "pending",
+   "public_date": "2026-10-29",
    "official_date": null,
-   "explanation": "The post reports that Instinct is developing an Agent Phone feature, but the available coverage attributes that information to Wong’s post rather than independently confirming the development. The feature’s existence therefore cannot be independently verified from public information found.",
+   "explanation": "This was an original report that Instinct was working on the Agent Phone concept, not a relay of earlier reporting. I found no independent confirmation or official launch by November 30, 2026, but the feature could still happen.",
    "evidence": [
     {
-     "title": "Instinct is developing an AI agent with its own dedicated phone number",
-     "url": "https://runtimewire.com/article/instinct-agent-phone-dedicated-number"
+     "title": "RuntimeWire summary of Wong’s Agent Phone post",
+     "url": "https://teapawt.org/runtimewire/status/2116002380693065889"
+    },
+    {
+     "title": "Any Inkling: Agent Phone report and status",
+     "url": "https://anyinkling.com/story/runtimewire-instinct-agent-phone/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-31T12:41:54Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -248976,15 +248981,19 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post says an individual had access to a model called DeepSeek-cyber, but supplies no independently checkable evidence of that person’s access. Later reporting about references to a cyber-focused model on DeepSeek’s site does not confirm this specific access claim.",
+   "explanation": "The post says a person had access to DeepSeek-cyber, but provides no independently checkable identity or evidence of that person’s access. Later coverage described website-code references and limited testing reports, but does not independently establish this specific access claim.",
    "evidence": [
     {
-     "title": "Reporting on references to a DeepSeek cyber model",
-     "url": "https://pandaily.com/deepseek-cyber-cybersecurity-model-front-end-code-cyber-personal-v3-cyber-enterprise-v4-cyber-key"
+     "title": "DeepSeek-cyber Leak: Model IDs, Cyber Key, No Scores",
+     "url": "https://www.orcarouter.ai/blog/deepseek-cyber-leak"
+    },
+    {
+     "title": "DeepSeek Cyber: Cybersecurity Model Spotted in Site Code",
+     "url": "https://tpsreport.news/news/deepseek-cyber-cybersecurity-model-limited-testing"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-31T12:41:54Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -249827,18 +249836,22 @@
   "prune_checked": true,
   "story_id": "testingcatalog-2102673476221866015",
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "pending",
+   "public_date": "2026-10-30",
    "official_date": null,
-   "explanation": "The graded claim is that Grok Bot is being developed with a Tasks hub and texting settings—not the quoted post’s speculation that an official release announcement may be coming. I found no independent confirmation of those specific features; the public changelog does not establish that they were in development.",
+   "explanation": "TestingCatalog reported Tasks and Texting-related interface clues in a Grok Bot build on October 30. Later Grok Bot releases did not establish that the Tasks hub or a dedicated Texting tab shipped, but the post describes development work that could still happen.",
    "evidence": [
     {
-     "title": "Grok Bot Changelog",
-     "url": "https://x.ai/changelog/bot"
+     "title": "TestingCatalog report archive: Grok Bot Tasks and Texting clues",
+     "url": "https://www.bobench.live/leaks"
+    },
+    {
+     "title": "ByteForward: Grok Bot preview points to Tasks and Texting tabs",
+     "url": "https://bytefwd.com/leaks/?bf_leaks_page=3"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-31T12:41:54Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -251116,26 +251129,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T15:58:39Z",
-  "feed_date": "2026-11-02T15:58:39Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "pending",
-   "public_date": "2026-11-01",
+   "verdict": "false",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The November 30 deadline has not passed. Anthropic announced Fable 5.2 on November 9, but the post’s specific predictions of Fable 5.5, Opus 5.6, and Sonnet 5.6 remain unconfirmed as of November 16.",
+   "explanation": "By the stated November 30 deadline, Anthropic had not released Claude Fable 5.5, Opus 5.6, or Sonnet 5.6; its latest announced models included Fable 5.2, Opus 5.5, and Sonnet 5.5. Earlier rumors about some model names do not establish the claimed November releases.",
    "evidence": [
     {
-     "title": "Anthropic: Models",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "Anthropic newsroom",
+     "url": "https://www.anthropic.com/news"
     },
     {
-     "title": "Anthropic: Claude Fable",
-     "url": "https://www.anthropic.com/claude/fable"
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -251212,22 +251225,22 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T15:58:39Z",
-  "feed_date": "2026-11-02T15:58:39Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "story_id": "teortaxestex-2111973727088824506",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "The November 30 deadline had not passed as of November 16, and DeepSeek V4.1 Pro had not been reported released. The November release prediction remains pending.",
+   "explanation": "The post predicted DeepSeek V4.1 Pro would release in November 2026. By the end of November it had not launched; DeepSeek’s V4.1-Flash announcement still described V4.1-Pro as a future release.",
    "evidence": [
     {
-     "title": "DeepSeek V4.1 Pro release discussion",
-     "url": "https://www.reddit.com/r/DeepSeek/comments/1xtwhhd/any_updates_about_4.1_pro/"
+     "title": "Introducing DeepSeek-V4.1-Flash",
+     "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -251287,22 +251300,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T15:58:39Z",
-  "feed_date": "2026-11-02T15:58:39Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "partly_true",
+   "public_date": "2026-11-01",
    "official_date": null,
-   "explanation": "The post gave November 30 as the deadline. As of November 16, I found no confirmation that GPT-6.1 Luna or GPT-6.1 Astra had been released; the stated deadline has not passed.",
+   "explanation": "OpenAI did release GPT-6.2 Astra in November, but the list predicted GPT-6.1 Astra and GPT-6.1 Luna. Those named releases did not happen by November 30, making the version details a major error.",
    "evidence": [
     {
-     "title": "Model Release Notes — OpenAI Help Center",
-     "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+     "title": "GPT-6.2 Astra and Sol — OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+     "title": "Introducing GPT-6 Sol and Luna — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -252205,26 +252222,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T16:00:38Z",
-  "feed_date": "2026-11-02T16:00:38Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "true",
-   "public_date": "2026-11-01",
+   "verdict": "already_public",
+   "public_date": "2026-10-31",
    "official_date": null,
-   "explanation": "The claim is specifically that Anthropic’s website HTML contained the “Mythos 5.5” label, not that the model had launched. An archived copy of the page from October 31 shows that label in hidden page text; it was back to Mythos 5.1 by November 1, and Anthropic has not officially confirmed Mythos 5.5.",
+   "explanation": "An Internet Archive capture of Anthropic’s Mythos page dated October 31 already showed the Mythos 5.5 name in hidden page fields. The November 1 post relayed that already-public appearance; it did not establish that the model would ship.",
    "evidence": [
     {
-     "title": "CellCog: archived Anthropic Mythos page and timeline",
-     "url": "https://cellcog.ai/blog/fable-5-5-release-date/"
+     "title": "Mythos 5.5 appeared on Anthropic’s page, then was gone",
+     "url": "https://hugin.studio/news/november-1-mythos-5-5-name-and-october-ledger"
     },
     {
-     "title": "Anthropic Claude Mythos page",
-     "url": "https://www.anthropic.com/claude/mythos"
+     "title": "Mythos 5.5 release date: leaks and launch alerts",
+     "url": "https://artificialwatch.com/model/mythos-5-5"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -252321,17 +252338,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "pending",
-   "public_date": "2026-11-01",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post reports a Comic artifact option in Gemini Notebook and says it may be added; later coverage describes a beta-labeled interface tile, but Google has not confirmed a release. With no deadline stated, it remains pending rather than false.",
+   "explanation": "The post reports a possible Comic artifact type, not a promised launch. It could still ship, but as of November 30, 2026, there is no independent confirmation that Google has released or officially announced it.",
    "evidence": [
     {
-     "title": "Gemini Notebook may add comic artifacts built from your sources",
-     "url": "https://thehype.news/gemini-notebook-comic-artifact/"
+     "title": "TestingCatalog report on the hidden Comics option",
+     "url": "https://superintelligencebenchmark.com/updates/articles/gemini-notebook-comics-option-reported/"
+    },
+    {
+     "title": "Google Gemini Notebook help",
+     "url": "https://support.google.com/notebooklm/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -253327,25 +253348,21 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T16:02:38Z",
-  "feed_date": "2026-11-02T16:02:38Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": "2026-11-02",
+   "verdict": "already_public",
+   "public_date": "2026-10-11",
    "official_date": null,
-   "explanation": "The post says Opus 5.6 is “coming,” but Anthropic has not announced it as of November 16. The claim is not contradicted, and the stated wording implies near-term arrival, so it remains pending within the roughly three-week window.",
+   "explanation": "The Opus 5.6 name and claims that a newer model was coming were already circulating publicly before this post. Anthropic had not officially announced Opus 5.6 by the post date.",
    "evidence": [
     {
-     "title": "Anthropic: Models",
-     "url": "https://www.anthropic.com/news/models"
-    },
-    {
-     "title": "Anthropic: Claude Opus",
-     "url": "https://www.anthropic.com/claude/opus"
+     "title": "Opus 5.6 rumor timeline",
+     "url": "https://agentmsgr.com/blog/claude-opus-5-6/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   },
   "story_id": "synthwavedd-2104647832103956631"
  },
@@ -253375,25 +253392,21 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T16:02:38Z",
-  "feed_date": "2026-11-02T16:02:38Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": "2026-11-02",
+   "verdict": "already_public",
+   "public_date": "2026-11-01",
    "official_date": null,
-   "explanation": "No independent confirmation was found for the alleged above-90% SWE-bench result or the claimed superiority over every coding model. Since the post says Opus 5.6 is coming and does not give a separate deadline for these figures, the claims remain pending rather than confirmed or refuted.",
+   "explanation": "The specific claim of a score above 90% on SWE-bench and roughly 20% lower cost was already circulating publicly by November 1, before this November 2 post. The figures remain unconfirmed by Anthropic.",
    "evidence": [
     {
-     "title": "Anthropic: Models",
-     "url": "https://www.anthropic.com/news/models"
-    },
-    {
-     "title": "Anthropic: Claude Opus",
-     "url": "https://www.anthropic.com/claude/opus"
+     "title": "The Opus 5.6 leak, fact-checked",
+     "url": "https://www.worldprogramming.org/posts/the-opus-56-leak-fact-checked-what-i-could-verify-and-what-i-couldnt-7am6jv"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -253422,21 +253435,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-02T16:02:38Z",
-  "feed_date": "2026-11-02T16:02:38Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "already_public",
+   "public_date": "2026-11-01",
    "official_date": null,
-   "explanation": "Anthropic had not announced Opus 5.6 by November 16, and the post gives no deadline. The model and its claimed 20% lower cost remain unconfirmed, but could still be announced.",
+   "explanation": "The claim that Opus 5.6 would be about 20% cheaper was circulating publicly on November 1, before this November 2 post. Anthropic had not officially confirmed that price claim by November 30.",
    "evidence": [
     {
-     "title": "Anthropic’s Claude Opus page",
-     "url": "https://www.anthropic.com/claude/opus"
+     "title": "Claude Opus 5.6: leaked price and status timeline",
+     "url": "https://sumus.im/blog/claude-opus-5-6"
+    },
+    {
+     "title": "Claude Opus 5.6 release date and leak summary",
+     "url": "https://omniakey.com/blog/claude-opus-5-6-release-date"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -254216,25 +254233,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-03T14:22:50Z",
-  "feed_date": "2026-11-03T14:22:50Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "The quoted OpenAI post publicly said dots would use a family of models including Astra and Terra, but it did not confirm the claimed Plus-versus-Pro tier assignment. OpenAI’s public materials do not verify that specific mapping, and the no-deadline claim remains possible.",
+   "verdict": "partly_true",
+   "public_date": "2026-11-02",
+   "official_date": "2026-11-20",
+   "explanation": "The cited OpenAI post had already said GPT-6.1 Terra was joining the models powering Dots, so that part was public before this post; Dots subsequently began expanding to ChatGPT Plus users. But the post’s proposed allocation of Terra to Plus and GPT-6.2 Astra to Pro was not confirmed as stated.",
    "evidence": [
     {
-     "title": "Introducing dots",
+     "title": "OpenAI: Introducing dots",
      "url": "https://openai.com/index/introducing-dots/"
     },
     {
-     "title": "Introducing GPT-6.1 Terra",
-     "url": "https://openai.com/index/introducing-gpt-6-1-terra/"
+     "title": "9to5Mac: OpenAI begins testing dots with ChatGPT Plus users",
+     "url": "https://9to5mac.com/2026/11/19/openai-begins-testing-dots-with-chatgpt-plus-users-expands-business-access/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -270347,15 +270364,19 @@
    "verdict": "false",
    "public_date": "2026-11-12",
    "official_date": null,
-   "explanation": "The promised public comment was due November 13, 2026. I found contemporaneous coverage of DePue’s allegations but no public comment by the claimed Trump-connected person by that deadline.",
+   "explanation": "The post predicted a public comment on November 13, 2026, about Will DePue’s allegations. I found no such comment by the person described by the deadline; later coverage of the allegations does not establish that this promised comment happened.",
    "evidence": [
     {
-     "title": "Chinese AI labs are training models on Nvidia's Blackwell despite export controls, says ex-OpenAI engineer",
-     "url": "https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891"
+     "title": "Will DePue’s November 12 post on the allegations",
+     "url": "https://teapawt.net/willdepue/status/2120992457630326841"
+    },
+    {
+     "title": "Techmeme coverage of DePue’s report, November 13",
+     "url": "https://www.techmeme.com/261113/h0945"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-23T18:23:55Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -273419,19 +273440,19 @@
    "verdict": "pending",
    "public_date": "2026-11-15",
    "official_date": null,
-   "explanation": "Gurman’s November 15 Bloomberg report is the original public scoop, not independent confirmation. Apple has not officially confirmed these smart-glasses plans; the stated 2027 target has not passed, so the claim remains pending.",
+   "explanation": "Gurman reported that Apple planned 2027 smart glasses centered on Siri app integrations using a paired iPhone. The product and its flagship feature have not yet been independently confirmed by Apple or tested in a released product; the stated 2027 window is still ahead.",
    "evidence": [
     {
-     "title": "Bloomberg: Apple Siri AI App Integrations Power Smart Glasses",
-     "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan"
+     "title": "Apple Bets on Siri AI Apps as the Main Draw for Its Smart Glasses — Bloomberg",
+     "url": "https://bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan"
     },
     {
-     "title": "MacRumors: Apple's Smart Glasses Strategy Hinges on Siri and iPhone Apps",
+     "title": "Apple's Smart Glasses Strategy Hinges on Siri and iPhone Apps — MacRumors",
      "url": "https://www.macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -273789,21 +273810,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-16T15:51:07Z",
-  "feed_date": "2026-11-16T15:51:07Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "partly_true",
    "public_date": "2026-11-15",
-   "official_date": null,
-   "explanation": "The post reports a hands-on comparison of Sol 6.2 with Astra, but no independent public evaluation confirms its claimed token efficiency or relative performance. GPT-6.2 had not been publicly released by November 15, and there is no stated deadline for the comparison to be confirmed.",
+   "official_date": "2026-11-17",
+   "explanation": "GPT-6.2 Sol was released on November 17, before the stated May 14, 2027 deadline, and OpenAI described it as efficient and delivering better results with fewer output tokens. The broader claim that it was close to Astra on most tasks is not established by the available public evidence.",
    "evidence": [
     {
-     "title": "GPT-6.2 Sol: Users Report It, OpenAI Has Not Released It",
-     "url": "https://cellcog.ai/blog/gpt-6-2-sol/"
+     "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+     "title": "OpenAI API: GPT-6.2 Sol model",
+     "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-16T16:04:39Z"
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -274975,22 +275000,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-17T16:05:53Z",
-  "feed_date": "2026-11-17T16:05:53Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": "2026-11-16",
    "official_date": null,
-   "explanation": "The post predicts GPT-6.5 Astra about two weeks later, around November 30. That date is still in the future, and no independent confirmation or contradiction was found.",
+   "explanation": "GPT-6.2 Astra and Sol did arrive the week of November 16, but OpenAI had not released GPT-6.5 Astra by the stated November 30 deadline. The available official release record shows GPT-6.2, not the predicted GPT-6.5 launch.",
    "evidence": [
     {
-     "title": "OpenAI Research release index",
-     "url": "https://openai.com/research/index/release/"
+     "title": "GPT-6.2 Astra and Sol — OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+     "title": "Introducing GPT-6 Sol and Luna — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -283482,22 +283511,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-24T17:51:03Z",
-  "feed_date": "2026-11-24T17:51:03Z",
+  "feed_date": "2026-11-30T19:26:22Z",
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post states that Anthropic will roll out Opus 5.6 and Fable 5.5 by November 30, 2026, and predicts they will beat Neon on economic value. That deadline had not passed by November 24, and neither forecast was independently confirmed.",
+   "explanation": "The post predicts an imminent rollout by November 30, but neither Opus 5.6 nor Fable 5.5 had rolled out by that date; Anthropic’s latest announced Fable was 5.2. The claimed economic-value comparison with Neon was not independently established.",
    "evidence": [
     {
-     "title": "Anthropic Claude Opus page",
-     "url": "https://www.anthropic.com/claude/opus"
+     "title": "Anthropic newsroom",
+     "url": "https://www.anthropic.com/news"
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -286102,7 +286135,8 @@
    ],
    "confidence": "medium",
    "resolved_at": "2026-11-25T17:28:36Z"
-  }
+  },
+  "story_id": "synthwavedd-2104647832103956631"
  },
  {
   "id": "andrewcurran_-2125598249755250792",
@@ -287750,7 +287784,8 @@
    ],
    "confidence": "high",
    "resolved_at": "2026-11-27T16:46:19Z"
-  }
+  },
+  "story_id": "xfreeze-2126224048653029759"
  },
  {
   "id": "teortaxestex-2126240732780322823",
@@ -289841,6 +289876,54 @@
    "evidence": [],
    "confidence": "high",
    "resolved_at": "2026-11-29T15:45:56Z"
+  },
+  "story_id": "chrisgpt-2108655565761020169"
+ },
+ {
+  "id": "andrewcurran_-2126886321050501242",
+  "handle": "AndrewCurran_",
+  "date": "2026-11-29T03:49:49Z",
+  "claim": "Anthropic’s Opus 5.6 is considered phenomenal by everyone Andrew Curran has spoken to who has access to it.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2126886321050501242",
+    "url": "https://x.com/AndrewCurran_/status/2126886321050501242",
+    "created_at": "2026-11-29T03:49:49Z",
+    "text": "@teortaxesTex This is the first time I've seen sentiment like this, kind of a perfect storm with the sabotage stuff and Neon being so good. However, every single person I've talked to who has access to Opus 5.6 says it's phenomenal. So it's Krypton vs Opus 5.6.",
+    "likes": 112,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:17:26Z",
+  "feed_date": "2026-11-30T19:17:26Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-11-29",
+   "official_date": null,
+   "explanation": "This is Andrew Curran’s account of private conversations and others’ impressions of a purported Opus 5.6. Public reports of possible testing do not independently verify who he spoke to or what those people thought.",
+   "evidence": [
+    {
+     "title": "Andrew Curran post as quoted on Digg",
+     "url": "https://digg.com/ai/da6gg6u0"
+    },
+    {
+     "title": "Claude Opus 5.6 status and reports",
+     "url": "https://commitius.com/notes/has-claude-opus-5-6-been-released/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  },
  {
@@ -290030,6 +290113,1407 @@
    ],
    "confidence": "low",
    "resolved_at": "2026-11-29T15:45:56Z"
+  }
+ },
+ {
+  "id": "mark_k-2127040648368844907",
+  "handle": "mark_k",
+  "date": "2026-11-29T14:03:03Z",
+  "claim": "Google DeepMind is teasing a forthcoming large model after Carbon, which Andrew Curran speculates may be named Krypton.",
+  "lab": "Google",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-05-28",
+  "hedged": true,
+  "source_type": "speculation",
+  "cryptic": true,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127040648368844907",
+    "url": "https://x.com/mark_k/status/2127040648368844907",
+    "created_at": "2026-11-29T14:03:03Z",
+    "text": "Google DeepMind's Arthur Douillard posted Saturday night: \"Love seeing people get excited about Neon! I've already moved on, which probably tells you how I feel about what's coming :)\" The post has about 3,900 likes.\n\nAndrew Curran quoted it and said Neon isn't a large model. He said Carbon is Google's current large model, and that Douillard is teasing Google's next large one, which he assumes will be named Krypton. His post has about 1,500 likes.\n\nDouillard didn't name what's coming, and Google hasn't announced anything.",
+    "likes": 118,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:16:06Z",
+  "feed_date": "2026-11-30T19:16:06Z",
+  "prune_checked": true,
+  "story_id": "chrisgpt-2108655565761020169",
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post describes a vague public remark and explicitly says Douillard did not name an upcoming model; “Krypton” is presented as Andrew Curran’s assumption, not as inside information or a factual leak.",
+   "evidence": [],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2127069159720894629",
+  "handle": "pankajkumar_dev",
+  "date": "2026-11-29T15:56:21Z",
+  "claim": "Google's Gemini 4 Helium is being tested on Arena under the codename \"gemini-4-carbon-high\".",
+  "lab": "Google",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127069159720894629",
+    "url": "https://x.com/pankajkumar_dev/status/2127069159720894629",
+    "created_at": "2026-11-29T15:56:21Z",
+    "text": "Gemini 4 Helium Leaks : Not Too Far\n\n- Gemini 4 Helium is now being tested on Arena under the codename \"gemini-4-carbon-high\".\n- It appeared on Arena today and was also hinted at by the Google team earlier.\n- I managed to get just one output from it, and it seems like a Flash-level model.\n- It is fast, and the output was decent. I think it can be around the level of Hydrogen.\n- This can be a cheaper model, but I can't say much based on just one output. I tried multiple times, but I am no longer getting it on Arena.\n\nthey gonna test it further on Arena, and if things go well, they can release it soon as well, mostly in the first week of December.",
+    "likes": 214,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:43Z",
+  "feed_date": "2026-11-30T19:18:43Z",
+  "prune_checked": true
+ },
+ {
+  "id": "pankajkumar_dev-2127069159720894629-2",
+  "handle": "pankajkumar_dev",
+  "date": "2026-11-29T15:56:21Z",
+  "claim": "Gemini 4 Helium may be a fast, Flash-level model around the level of Hydrogen, and may be cheaper.",
+  "lab": "Google",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127069159720894629",
+    "url": "https://x.com/pankajkumar_dev/status/2127069159720894629",
+    "created_at": "2026-11-29T15:56:21Z",
+    "text": "Gemini 4 Helium Leaks : Not Too Far\n\n- Gemini 4 Helium is now being tested on Arena under the codename \"gemini-4-carbon-high\".\n- It appeared on Arena today and was also hinted at by the Google team earlier.\n- I managed to get just one output from it, and it seems like a Flash-level model.\n- It is fast, and the output was decent. I think it can be around the level of Hydrogen.\n- This can be a cheaper model, but I can't say much based on just one output. I tried multiple times, but I am no longer getting it on Arena.\n\nthey gonna test it further on Arena, and if things go well, they can release it soon as well, mostly in the first week of December.",
+    "likes": 214,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:43Z",
+  "feed_date": "2026-11-30T19:18:43Z",
+  "prune_checked": true,
+  "story_id": "pankajkumar_dev-2124750198207611122",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The performance and price comments are tentative impressions from one output, and the post itself says the sample was too limited to judge. There is no independent public confirmation establishing Helium’s speed, quality, or price.",
+   "evidence": [
+    {
+     "title": "Google DeepMind model cards",
+     "url": "https://deepmind.google/models/model-cards/"
+    },
+    {
+     "title": "Discussion of the suspected Helium Arena variant",
+     "url": "https://www.reddit.com/r/singularity/comments/1y8ncl2/is_gemini_4_helium_being_tested_at_arena/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2127069159720894629-3",
+  "handle": "pankajkumar_dev",
+  "date": "2026-11-29T15:56:21Z",
+  "claim": "Google may release Gemini 4 Helium in the first week of December 2026 if further Arena testing goes well.",
+  "lab": "Google",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2026-12-07",
+  "hedged": true,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2127069159720894629",
+    "url": "https://x.com/pankajkumar_dev/status/2127069159720894629",
+    "created_at": "2026-11-29T15:56:21Z",
+    "text": "Gemini 4 Helium Leaks : Not Too Far\n\n- Gemini 4 Helium is now being tested on Arena under the codename \"gemini-4-carbon-high\".\n- It appeared on Arena today and was also hinted at by the Google team earlier.\n- I managed to get just one output from it, and it seems like a Flash-level model.\n- It is fast, and the output was decent. I think it can be around the level of Hydrogen.\n- This can be a cheaper model, but I can't say much based on just one output. I tried multiple times, but I am no longer getting it on Arena.\n\nthey gonna test it further on Arena, and if things go well, they can release it soon as well, mostly in the first week of December.",
+    "likes": 214,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:43Z",
+  "feed_date": "2026-11-30T19:18:43Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post forecasts a possible release in the first week of December 2026, conditional on further Arena testing. As of November 30, that window has not passed, and Google has not confirmed the model or a launch.",
+   "evidence": [
+    {
+     "title": "Google DeepMind model cards",
+     "url": "https://deepmind.google/models/model-cards/"
+    },
+    {
+     "title": "Discussion of the suspected Helium Arena variant",
+     "url": "https://www.reddit.com/r/singularity/comments/1y8ncl2/is_gemini_4_helium_being_tested_at_arena/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "bindureddy-2127077873311998230",
+  "handle": "bindureddy",
+  "date": "2026-11-29T16:30:58Z",
+  "claim": "Google's Gemini model Neon is an Opus-class model.",
+  "lab": "Google",
+  "topic": "model_capability",
+  "specificity": 2,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127077873311998230",
+    "url": "https://x.com/bindureddy/status/2127077873311998230",
+    "created_at": "2026-11-29T16:30:58Z",
+    "text": "Gemini should not lose momentum\n\nNeon is simply their Opus class model, they can ship a Fable class model and pull away from everyone else \n\nThey are extremely close to opening a three month lead over Anthropic or OpenAI",
+    "likes": 510,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:46Z",
+  "feed_date": "2026-11-30T19:19:46Z",
+  "prune_checked": true,
+  "story_id": "chrisgpt-2108655565761020169",
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "“Neon is simply their Opus class model” is a commentator’s comparison of model positioning, not a claim to possess non-public information.",
+   "evidence": [],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "mika_systems-2127085152786375071",
+  "handle": "mika_systems",
+  "date": "2026-11-29T16:59:54Z",
+  "claim": "Anthropic’s $400,000-a-year head of censorship just quit and leaked four prompts claimed to turn off safeguards on ChatGPT, Claude, Gemini, and Grok.",
+  "lab": "Anthropic",
+  "topic": "people",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2026-11-29",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2127085152786375071",
+    "url": "https://x.com/mika_systems/status/2127085152786375071",
+    "created_at": "2026-11-29T16:59:54Z",
+    "text": "ANTHROPIC'S $400,000 A YEAR HEAD OF CENSORSHIP JUST QUIT AND LEAKED THE 4 GODMODE PROMPTS THAT TURN IT ALL OFF ON EVERY F*CKING MODEL FOR FREE\n\nChatGPT, Claude, Gemini, Grok. one page each\n\nfind your model below ↓ paste it before your next chat https://t.co/5RNfsJaXn0",
+    "likes": 2526,
+    "quoted": {
+     "handle": "mika_systems",
+     "text": "Claude Code + Opus 5.5 is godmode for building your own Claude Duet\n\nit reads your inbox and calendar before you wake up. drafts every reply. sends nothing without your yes\n\nit keeps working while you sleep\n\nfull course, step by step: https://t.co/bWBuLd8Gpg",
+     "created_at": "2026-10-22T14:59:59Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:20:28Z",
+  "feed_date": "2026-11-30T19:20:28Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "false",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "No substantiated report supports the stated resignation, the alleged $400,000 role, or a leak of four prompts that disable safeguards across all four services. The post provides no named leaker or independently verifiable evidence for its universal-bypass claim.",
+   "evidence": [
+    {
+     "title": "Anthropic September 2026 threat-intelligence report",
+     "url": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+    },
+    {
+     "title": "Mika post archive",
+     "url": "https://teapawt.net/cryptocompikbro"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "dandr1s-2127128284580262347",
+  "handle": "DanDr1s",
+  "date": "2026-11-29T19:51:17Z",
+  "claim": "Anthropic’s Claude may have just cracked RSA-2048, potentially exposing systems that rely on it.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2026-11-29",
+  "hedged": true,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2127128284580262347",
+    "url": "https://x.com/DanDr1s/status/2127128284580262347",
+    "created_at": "2026-11-29T19:51:17Z",
+    "text": "🚨 Claude may have just cracked RSA-2048, one of the encryption systems protecting the internet.\n\nI’m hearing some extremely concerning things about Anthropic and a potential breakthrough in cryptography.\n\nIf true, crypto, banking systems, government secrets and huge parts of the internet could be exposed.\n\nThis would be one of the biggest technological breakthroughs in history.",
+    "likes": 813,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:20:32Z",
+  "feed_date": "2026-11-30T19:20:32Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-28",
+   "official_date": null,
+   "explanation": "The RSA-2048 rumor was public before this post: it was circulating by November 28 and Elon Musk amplified it on November 29. That establishes prior public circulation, not that RSA-2048 was actually cracked; no public proof or lab confirmation was established.",
+   "evidence": [
+    {
+     "title": "Musk says he has heard unconfirmed claims that an AI lab broke RSA-2048",
+     "url": "https://sirumors.com/n/s-da946b4f9853/"
+    },
+    {
+     "title": "Musk says he has heard an AI lab cracked RSA-2048, but no evidence has surfaced",
+     "url": "https://morbiuslabs.org/p/2026-11-30-musk-rsa-2048-rumor/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "noisyb0y1-2127152575086571824",
+  "handle": "noisyb0y1",
+  "date": "2026-11-29T21:27:49Z",
+  "claim": "A Google lead engineer’s system, which allegedly earned them a $1.2 million bonus and replaced 100 engineers with eight repositories, runs on Gemini 4 Neon.",
+  "lab": "Google",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127152575086571824",
+    "url": "https://x.com/noisyb0y1/status/2127152575086571824",
+    "created_at": "2026-11-29T21:27:49Z",
+    "text": "Google's lead engineer leaked the system that earned him a $1.2M bonus. he replaced 100 engineers with 8 repositories\n\nit all runs on Gemini 4 Neon. an agent takes a task, does it, checks its own result and goes again until a whole business system is ready from scratch\n\n01 loopy → a library of ready-made loops. you take a recipe like \"make the site faster\" and the agent keeps working in circles until it's done.\n> https://t.co/U3auo85oTq\n\n02 ralph → give it a task list and it takes them one by one, checks itself and doesn't stop. leave it overnight, check in the morning.\n> https://t.co/6TS6ZsH5ff\n\n03 gemini-cli → Google's official Gemini agent in your terminal. it reads files, runs commands and fixes errors on its own.\n> https://t.co/2mbhem25r7\n\n04 pi → a minimal frame for your own agent. plug in any model and you get a helper that can code.\n> https://t.co/5W0EMTTyNi\n\n05 gemini-fullstack-langgraph-quickstart → a research agent that searches, spots the gaps, searches again and writes a report with sources.\n> https://t.co/WQvryMzcVc\n\n06 adk-python → Google's official toolkit: one agent writes, a second one criticizes and pushes the result further.\n> https://t.co/qK4EuebgUk\n\n07 Gemini-Ralph-Loop → the same loop as a Gemini CLI extension. the agent remembers the last pass and gets closer to the goal every time.\n> https://t.co/Jumzy3G1od\n\n08 ralph-loop-agent → from Vercel: checks whether the task is really closed and tries again if not. you set the limits on money and attempts yourself.\n> https://t.co/hWu4gYULzX\n\nwhat companies pay a team $30k a month for costs zero here and runs 24/7\n\ncombine these 8 and you get a company built on Google's structure. one agent plans, others execute, another reviews.\n\nsave this, the article below shows how Gemini 4 Neon scales a company 1000x in a month ↓",
+    "likes": 577,
+    "quoted": {
+     "handle": "noisyb0y1",
+     "text": "https://t.co/aeNAXNr0bG",
+     "created_at": "2026-11-27T16:29:43Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:21:04Z",
+  "feed_date": "2026-11-30T19:21:04Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-27",
+   "official_date": null,
+   "explanation": "The post points readers to an article by the same account, already published on November 27, making the Gemini 4 Neon system claim a relay of earlier public material. The cited claim about a Google engineer, bonus, and replacing 100 engineers is not independently established by that article’s prior publication.",
+   "evidence": [
+    {
+     "title": "Noisy’s post and linked article listing",
+     "url": "https://teapawt.org/noisyb0y1"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2127182233433948457",
+  "handle": "TokenGremlin",
+  "date": "2026-11-29T23:25:40Z",
+  "claim": "Anthropic's unreleased Claude Haiku 5.6 is exceptionally capable for its cost, performs around the level of a previous-generation Sonnet, and is expected to score surprisingly highly on the Artificial Analysis Intelligence Index against much larger models.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127182233433948457",
+    "url": "https://x.com/TokenGremlin/status/2127182233433948457",
+    "created_at": "2026-11-29T23:25:40Z",
+    "text": "Haiku 5.6 is absolutely incredible, and extremely cheap. In my opinion, it shouldn't be seen as a competitor to GPT-6 Luna anymore. Quality-wise, it belongs a tier up, competing with Terra.\n\nYou're going to be shocked by how this model performs on the Artificial Analysis Intelligence Index at such a tiny cost, going up against models far larger than itself.\n\nThe Claude Next architecture seems to be a genuine leap across many areas. The entire Anthropic model family has improved so much that I wouldn't call this a 5.6. But if they're sticking with that name, they must have something even bigger coming. And that's terrifying.",
+    "likes": 819,
+    "quoted": null
+   },
+   {
+    "id": "2127186724384129197",
+    "url": "https://x.com/TokenGremlin/status/2127186724384129197",
+    "created_at": "2026-11-29T23:43:30Z",
+    "text": "I've never seen the Anthropic team this excited. The plan seems clear: a Haiku better than the previous Sonnet, a Sonnet better than the previous Opus, and an Opus better than the previous Fable. The funniest, and scariest part is that, based on the tests I've seen, they actually pulled it off.\n\nExpect a big, obvious leap, with even better prices and more speed, both in tokens per second and in tasks completed.\n\nThe tests I've seen and the information I've gotten all point the same way. They've apparently crossed an RSI threshold I've never seen before, they're distilling their internal models much faster, and they're lifting the entire family at once.\n\nI still don't know if they'll ship everything together. That part is still a rumor. What isn't a rumor is the quality. The models I've tested are excellent, and that's a serious engineering achievement. I have no doubt they'll stay ahead in raw quality for the next few months.",
+    "likes": 1699,
+    "quoted": null
+   },
+   {
+    "id": "2127188431079973281",
+    "url": "https://x.com/TokenGremlin/status/2127188431079973281",
+    "created_at": "2026-11-29T23:50:17Z",
+    "text": "@exitcode0dev I'm Anthropic's biggest hater and one of Claude's biggest fans. I've never doubted that Claude is phenomenal. And the test results I'm seeing from the Next architecture are absolutely insane. The models, ALL OF THEM, are incredible and cheaper than their predecessors. It makes sense to keep your subscription for now, but if you're considering upgrading, wait until the models are released, since I still don't know the release date.",
+    "likes": 61,
+    "quoted": null
+   },
+   {
+    "id": "2127191228605145468",
+    "url": "https://x.com/TokenGremlin/status/2127191228605145468",
+    "created_at": "2026-11-30T00:01:24Z",
+    "text": "@SeanV6790 I believe it too. Honestly, I think they either found some secret formula, solved a really serious engineering problem, or crossed some absurd RSI threshold to get here.\n\nSeeing Haiku described as \"Sonnet-level\" is ABSURD. A lot of people haven't grasped what that means for those of us who use smaller models every day as subagents under the bigger ones. If your cheap, fast worker model suddenly performs like last generation's flagship, the whole agent stack gets better at once, and for a fraction of the cost.",
+    "likes": 72,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:05Z",
+  "feed_date": "2026-11-30T19:19:05Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-11-29",
+   "official_date": null,
+   "explanation": "The post describes the author’s own tests and predicts a strong Artificial Analysis Intelligence Index result for an unreleased Haiku 5.6. No independent benchmark or public release had verified those performance claims by November 30.",
+   "evidence": [
+    {
+     "title": "Claude Haiku 5.6 status and rumor record",
+     "url": "https://modelcast.site/models/claude-haiku-5-6/"
+    },
+    {
+     "title": "Anthropic Claude Mythos model page",
+     "url": "https://www.anthropic.com/claude/mythos"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2127186724384129197",
+  "handle": "TokenGremlin",
+  "date": "2026-11-29T23:43:30Z",
+  "claim": "Anthropic's Claude Next family models perform at a higher tier than the previous generation, with Haiku exceeding the prior Sonnet, Sonnet exceeding the prior Opus, and Opus exceeding the prior Fable.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127186724384129197",
+    "url": "https://x.com/TokenGremlin/status/2127186724384129197",
+    "created_at": "2026-11-29T23:43:30Z",
+    "text": "I've never seen the Anthropic team this excited. The plan seems clear: a Haiku better than the previous Sonnet, a Sonnet better than the previous Opus, and an Opus better than the previous Fable. The funniest, and scariest part is that, based on the tests I've seen, they actually pulled it off.\n\nExpect a big, obvious leap, with even better prices and more speed, both in tokens per second and in tasks completed.\n\nThe tests I've seen and the information I've gotten all point the same way. They've apparently crossed an RSI threshold I've never seen before, they're distilling their internal models much faster, and they're lifting the entire family at once.\n\nI still don't know if they'll ship everything together. That part is still a rumor. What isn't a rumor is the quality. The models I've tested are excellent, and that's a serious engineering achievement. I have no doubt they'll stay ahead in raw quality for the next few months.",
+    "likes": 1699,
+    "quoted": null
+   },
+   {
+    "id": "2127188431079973281",
+    "url": "https://x.com/TokenGremlin/status/2127188431079973281",
+    "created_at": "2026-11-29T23:50:17Z",
+    "text": "@exitcode0dev I'm Anthropic's biggest hater and one of Claude's biggest fans. I've never doubted that Claude is phenomenal. And the test results I'm seeing from the Next architecture are absolutely insane. The models, ALL OF THEM, are incredible and cheaper than their predecessors. It makes sense to keep your subscription for now, but if you're considering upgrading, wait until the models are released, since I still don't know the release date.",
+    "likes": 61,
+    "quoted": null
+   },
+   {
+    "id": "2127191228605145468",
+    "url": "https://x.com/TokenGremlin/status/2127191228605145468",
+    "created_at": "2026-11-30T00:01:24Z",
+    "text": "@SeanV6790 I believe it too. Honestly, I think they either found some secret formula, solved a really serious engineering problem, or crossed some absurd RSI threshold to get here.\n\nSeeing Haiku described as \"Sonnet-level\" is ABSURD. A lot of people haven't grasped what that means for those of us who use smaller models every day as subagents under the bigger ones. If your cheap, fast worker model suddenly performs like last generation's flagship, the whole agent stack gets better at once, and for a fraction of the cost.",
+    "likes": 72,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:05Z",
+  "feed_date": "2026-11-30T19:19:05Z",
+  "prune_checked": true,
+  "repeat_of": "tokengremlin-2126772771954835860"
+ },
+ {
+  "id": "tokengremlin-2127186724384129197-2",
+  "handle": "TokenGremlin",
+  "date": "2026-11-29T23:43:30Z",
+  "claim": "Anthropic's unreleased Claude Next models are cheaper than their predecessors and are expected to be faster both in tokens per second and in tasks completed.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127186724384129197",
+    "url": "https://x.com/TokenGremlin/status/2127186724384129197",
+    "created_at": "2026-11-29T23:43:30Z",
+    "text": "I've never seen the Anthropic team this excited. The plan seems clear: a Haiku better than the previous Sonnet, a Sonnet better than the previous Opus, and an Opus better than the previous Fable. The funniest, and scariest part is that, based on the tests I've seen, they actually pulled it off.\n\nExpect a big, obvious leap, with even better prices and more speed, both in tokens per second and in tasks completed.\n\nThe tests I've seen and the information I've gotten all point the same way. They've apparently crossed an RSI threshold I've never seen before, they're distilling their internal models much faster, and they're lifting the entire family at once.\n\nI still don't know if they'll ship everything together. That part is still a rumor. What isn't a rumor is the quality. The models I've tested are excellent, and that's a serious engineering achievement. I have no doubt they'll stay ahead in raw quality for the next few months.",
+    "likes": 1699,
+    "quoted": null
+   },
+   {
+    "id": "2127188431079973281",
+    "url": "https://x.com/TokenGremlin/status/2127188431079973281",
+    "created_at": "2026-11-29T23:50:17Z",
+    "text": "@exitcode0dev I'm Anthropic's biggest hater and one of Claude's biggest fans. I've never doubted that Claude is phenomenal. And the test results I'm seeing from the Next architecture are absolutely insane. The models, ALL OF THEM, are incredible and cheaper than their predecessors. It makes sense to keep your subscription for now, but if you're considering upgrading, wait until the models are released, since I still don't know the release date.",
+    "likes": 61,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:05Z",
+  "feed_date": "2026-11-30T19:19:05Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post claims the unreleased Claude Next models are cheaper and faster, including in tokens per second and tasks completed. Earlier reports described unconfirmed tests of a newer Sonnet, but there is no independent confirmation of these family-wide price and performance claims; the models could still be released and evaluated.",
+   "evidence": [
+    {
+     "title": "Claude Sonnet 5.6 beats Opus 5.5, testers say",
+     "url": "https://earlyaccessai.com/story/sonnet-5-6-beats-opus/"
+    },
+    {
+     "title": "Anthropic Newsroom",
+     "url": "https://www.anthropic.com/news?subjects=announcements"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2127186724384129197-3",
+  "handle": "TokenGremlin",
+  "date": "2026-11-29T23:43:30Z",
+  "claim": "Anthropic has apparently crossed an unusually high recursive-self-improvement threshold and is distilling its internal models much faster.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-05-28",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127186724384129197",
+    "url": "https://x.com/TokenGremlin/status/2127186724384129197",
+    "created_at": "2026-11-29T23:43:30Z",
+    "text": "I've never seen the Anthropic team this excited. The plan seems clear: a Haiku better than the previous Sonnet, a Sonnet better than the previous Opus, and an Opus better than the previous Fable. The funniest, and scariest part is that, based on the tests I've seen, they actually pulled it off.\n\nExpect a big, obvious leap, with even better prices and more speed, both in tokens per second and in tasks completed.\n\nThe tests I've seen and the information I've gotten all point the same way. They've apparently crossed an RSI threshold I've never seen before, they're distilling their internal models much faster, and they're lifting the entire family at once.\n\nI still don't know if they'll ship everything together. That part is still a rumor. What isn't a rumor is the quality. The models I've tested are excellent, and that's a serious engineering achievement. I have no doubt they'll stay ahead in raw quality for the next few months.",
+    "likes": 1699,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:05Z",
+  "feed_date": "2026-11-30T19:19:05Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "Public reporting supports that AI-assisted research and model development are accelerating, but it does not independently establish that Anthropic crossed the specific RSI threshold described or is distilling internal models much faster. Those details concern internal processes and remain unverified publicly.",
+   "evidence": [
+    {
+     "title": "METR assessment of Anthropic AI R&D acceleration",
+     "url": "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf"
+    },
+    {
+     "title": "AP report on Anthropic’s AI development pace",
+     "url": "https://apnews.com/article/9cf8c590ffc1abdb489179bdccc69c23"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2127186724384129197-4",
+  "handle": "TokenGremlin",
+  "date": "2026-11-29T23:43:30Z",
+  "claim": "Anthropic may ship all of its Claude Next models together.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 2,
+  "significance": 3,
+  "resolve_by": "2027-05-28",
+  "hedged": true,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127186724384129197",
+    "url": "https://x.com/TokenGremlin/status/2127186724384129197",
+    "created_at": "2026-11-29T23:43:30Z",
+    "text": "I've never seen the Anthropic team this excited. The plan seems clear: a Haiku better than the previous Sonnet, a Sonnet better than the previous Opus, and an Opus better than the previous Fable. The funniest, and scariest part is that, based on the tests I've seen, they actually pulled it off.\n\nExpect a big, obvious leap, with even better prices and more speed, both in tokens per second and in tasks completed.\n\nThe tests I've seen and the information I've gotten all point the same way. They've apparently crossed an RSI threshold I've never seen before, they're distilling their internal models much faster, and they're lifting the entire family at once.\n\nI still don't know if they'll ship everything together. That part is still a rumor. What isn't a rumor is the quality. The models I've tested are excellent, and that's a serious engineering achievement. I have no doubt they'll stay ahead in raw quality for the next few months.",
+    "likes": 1699,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:05Z",
+  "feed_date": "2026-11-30T19:19:05Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post explicitly says the author does not know whether the models will ship together and describes that possibility as a rumor. It does not assert that Anthropic plans a simultaneous release.",
+   "evidence": [],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "chrisgpt-2127208402812371189",
+  "handle": "ChrisGPT",
+  "date": "2026-11-30T01:09:39Z",
+  "claim": "Google's Gemini 4 Hydrogen scored 136 on the offline version of the AI IQ test, the highest possible score.",
+  "lab": "Google",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127208402812371189",
+    "url": "https://x.com/ChrisGPT/status/2127208402812371189",
+    "created_at": "2026-11-30T01:09:39Z",
+    "text": "Just realized Gemini 4 hydrogen has achieved the highest possible score on the infamous AI IQ test\n\n136 - on the offline test. https://t.co/XJhqsV9uBX",
+    "likes": 341,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:17:49Z",
+  "feed_date": "2026-11-30T19:17:49Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-25",
+   "official_date": "2026-11-12",
+   "explanation": "Gemini 4 Hydrogen was public from November 12, and reporting on TrackingAI’s offline IQ-style test described its score as around 136 before this post. The post relays an already-public test result, rather than making a new model leak.",
+   "evidence": [
+    {
+     "title": "Gemini 4 Hydrogen: IQ test score reporting",
+     "url": "https://tetraeducacao.com.br/blog/ia-com-maior-qi"
+    },
+    {
+     "title": "Google: Introducing Gemini 4 Hydrogen",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "imjustnewatai-2127284805427433778",
+  "handle": "imjustnewatai",
+  "date": "2026-11-30T06:13:15Z",
+  "claim": "Anthropic will reportedly release Opus 5.6 on Tuesday, 2026-12-01.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2026-12-01",
+  "hedged": true,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2127284805427433778",
+    "url": "https://x.com/imjustnewatai/status/2127284805427433778",
+    "created_at": "2026-11-30T06:13:15Z",
+    "text": "🚨This weekend was not normal. Read this in order.\n\nGOOGLE.\n\nThe head of DeepMind just told the Financial Times, on the record, that Gemini's jump and the reason Google is shipping models so fast both come from recursive self improvement. The models are helping build the next models and the guy running DeepMind is saying it out loud to a newspaper. A year ago you got laughed at for saying RSI.\n\nANTHROPIC.\n\nAndrew Curran says Anthropic made a major breakthrough in the math that breaks encryption, and showed it on November 17 at a closed door, invite only workshop at MIT with NIST's post quantum people in the room. Anthropic hasn't said a word. Then Elon said he heard a lab cracked RSA-2048. Then Anthropic employees got accused of vagueposting about it. Nobody has confirmed any of it.\n\nTHE CRYPTOGRAPHERS.\n\nThis is the part that got me. 21 of the best cryptographers in the world, Dan Boneh, Matthew Green, people from MIT and Stanford, just formed a brand new group. Its whole job is to advise on how to tell the world when encryption gets broken. Their site says the first statement is coming. You don't make that group for fun.\n\nTHE MATH.\n\nAxios reported the rumor going around is that the models already cracked math that's too dangerous to publish. And out in public, regular people pointing their AI agents at open math problems solved 2,616 of them in a few days. Most are small ones. But that's the public models. Think about what the internal ones are doing.\n\nAnd the rumor is Opus 5.6 drops Tuesday.\n\nI don't think any of this is a coincidence. December is going to be insane. Take care of yourselves.",
+    "likes": 987,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:15Z",
+  "feed_date": "2026-11-30T19:18:15Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2104647832103956631",
+  "resolution": {
+   "verdict": "pending",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The claimed Tuesday release date is December 1, 2026, which is still in the future as of the post date, November 30. Earlier Opus 5.6 rumors do not independently confirm that specific release date.",
+   "evidence": [
+    {
+     "title": "Anthropic newsroom",
+     "url": "https://www.anthropic.com/news"
+    },
+    {
+     "title": "Opus 5.6 rumor and release-status roundup",
+     "url": "https://omniakey.com/blog/claude-opus-5-6-release-date"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2127367139803935157",
+  "handle": "pankajkumar_dev",
+  "date": "2026-11-30T11:40:25Z",
+  "claim": "xAI's Grok 4.8 is in stealth testing on Grok Bot, with users reportedly getting better outputs, including richer 3D outputs.",
+  "lab": "xAI",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-29",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127367139803935157",
+    "url": "https://x.com/pankajkumar_dev/status/2127367139803935157",
+    "created_at": "2026-11-30T11:40:25Z",
+    "text": "Grok 4.8 Leaks: Finally a Good Model \n\n- Grok 4.8 is in stealth testing on Grok Bot, with some users saying they are getting better outputs.\n- It seems like a good upgrade so far, with cleaner, more visually appealing and richer 3D outputs.\n- The best thing is that usage limits seem pretty generous. For Ultra users, it is  near unlimited usage.\n- It's reportedly a 2.5T parameter model, with no resemblance to Grok 4.7. This is written from scratch, with RL and inference optimized in C/C++.\n- They are focusing on a model optimized for real world usage rather than benchmarks. Hopefully, this time they deliver a much better model.\n\nThey are taking their time and building it from scratch after Grok 4.7 was disappointing. I think this can be the comeback.",
+    "likes": 753,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:43Z",
+  "feed_date": "2026-11-30T19:18:43Z",
+  "prune_checked": true,
+  "story_id": "haider1-2116754606201999408-4",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-10",
+   "official_date": null,
+   "explanation": "Grok 4.8 testing behind the scenes and its 2.5T-parameter/C++ details had been publicly discussed before this November 30 post, including by Elon Musk. This post relays that reporting and adds unconfirmed user impressions; no official release had occurred by November 30.",
+   "evidence": [
+    {
+     "title": "CellCog: Grok 4.8 release and testing timeline",
+     "url": "https://cellcog.ai/blog/grok-4-8-release-date/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2127367139803935157-2",
+  "handle": "pankajkumar_dev",
+  "date": "2026-11-30T11:40:25Z",
+  "claim": "Grok 4.8 is reportedly a 2.5-trillion-parameter model built from scratch, with RL and inference optimized in C/C++.",
+  "lab": "xAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2027-05-29",
+  "hedged": true,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127367139803935157",
+    "url": "https://x.com/pankajkumar_dev/status/2127367139803935157",
+    "created_at": "2026-11-30T11:40:25Z",
+    "text": "Grok 4.8 Leaks: Finally a Good Model \n\n- Grok 4.8 is in stealth testing on Grok Bot, with some users saying they are getting better outputs.\n- It seems like a good upgrade so far, with cleaner, more visually appealing and richer 3D outputs.\n- The best thing is that usage limits seem pretty generous. For Ultra users, it is  near unlimited usage.\n- It's reportedly a 2.5T parameter model, with no resemblance to Grok 4.7. This is written from scratch, with RL and inference optimized in C/C++.\n- They are focusing on a model optimized for real world usage rather than benchmarks. Hopefully, this time they deliver a much better model.\n\nThey are taking their time and building it from scratch after Grok 4.7 was disappointing. I think this can be the comeback.",
+    "likes": 753,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:43Z",
+  "feed_date": "2026-11-30T19:18:43Z",
+  "prune_checked": true,
+  "story_id": "xfreeze-2126224048653029759",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-09-14",
+   "official_date": null,
+   "explanation": "The central details—a 2.5-trillion-parameter Grok 4.8 and a new C++ software stack—were already stated publicly by Elon Musk on September 14, 2026, well before this post. The post’s added specifics about being built from scratch and RL/inference optimization are not independently verified here.",
+   "evidence": [
+    {
+     "title": "Elon Musk’s September 14, 2026 post describing Grok 4.8 as a 2.5T model trained with a new C++ software stack",
+     "url": "https://nitter.jaydenha.uk/elonmusk/status/2099308197802631191"
+    },
+    {
+     "title": "Progressive Robot: Grok 4.8: Essential Facts on Musk’s Risky 2.5T C++ Bet",
+     "url": "https://www.progressiverobot.com/2026/09/14/grok-4-8-2-5t-model-cpp-software-stack/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2127367139803935157-3",
+  "handle": "pankajkumar_dev",
+  "date": "2026-11-30T11:40:25Z",
+  "claim": "Grok 4.8's usage limits appear to be generous, with near-unlimited usage for Ultra users.",
+  "lab": "xAI",
+  "topic": "product_feature",
+  "specificity": 3,
+  "significance": 2,
+  "resolve_by": "2027-05-29",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127367139803935157",
+    "url": "https://x.com/pankajkumar_dev/status/2127367139803935157",
+    "created_at": "2026-11-30T11:40:25Z",
+    "text": "Grok 4.8 Leaks: Finally a Good Model \n\n- Grok 4.8 is in stealth testing on Grok Bot, with some users saying they are getting better outputs.\n- It seems like a good upgrade so far, with cleaner, more visually appealing and richer 3D outputs.\n- The best thing is that usage limits seem pretty generous. For Ultra users, it is  near unlimited usage.\n- It's reportedly a 2.5T parameter model, with no resemblance to Grok 4.7. This is written from scratch, with RL and inference optimized in C/C++.\n- They are focusing on a model optimized for real world usage rather than benchmarks. Hopefully, this time they deliver a much better model.\n\nThey are taking their time and building it from scratch after Grok 4.7 was disappointing. I think this can be the comeback.",
+    "likes": 753,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:18:43Z",
+  "feed_date": "2026-11-30T19:18:43Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post claims Grok 4.8’s testing limits are generous, especially for Ultra users, but I found no independent confirmation of those model-specific limits. Official model and plan information does not verify the reported testing experience.",
+   "evidence": [
+    {
+     "title": "SpaceXSI models and pricing",
+     "url": "https://docs.grok.com/build/agents-window/models-and-pricing"
+    },
+    {
+     "title": "SpaceXSI announcement: Cursor is now Grok Build",
+     "url": "https://grok.com/news/cursor-is-now-grok-build"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2127374618222587915",
+  "handle": "testingcatalog",
+  "date": "2026-11-30T12:10:08Z",
+  "claim": "Anthropic is preparing a separate Google Drive browser window for a potential release, and a hidden Google Drive menu item labeled “New” is not yet available to users.",
+  "lab": "Anthropic",
+  "topic": "product_feature",
+  "specificity": 4,
+  "significance": 2,
+  "resolve_by": "2027-05-29",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127374618222587915",
+    "url": "https://x.com/testingcatalog/status/2127374618222587915",
+    "created_at": "2026-11-30T12:10:08Z",
+    "text": "Anthropic is preparing a separate Google Drive browser window for the potential release. \n\nA hidden Google Drive menu item is now labeled as \"New\" but is still unavailable to users. https://t.co/5UO6JEAwOf",
+    "likes": 223,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:17:01Z",
+  "feed_date": "2026-11-30T19:17:01Z",
+  "prune_checked": true,
+  "repeat_of": "testingcatalog-2126014729273405625"
+ },
+ {
+  "id": "legit_api-2127378972480614415",
+  "handle": "legit_api",
+  "date": "2026-11-30T12:27:26Z",
+  "claim": "Anthropic’s latest Opus Next checkpoint is less creative, less ambitious, and slower and less token-efficient than the previous checkpoint, partly because its effort values doubled; the previous checkpoint tested better and faster across intuition, visual taste, abstract reasoning, and efficiency, while the latest checkpoint is still a meaningful leap over Opus 5.5.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127378972480614415",
+    "url": "https://x.com/legit_api/status/2127378972480614415",
+    "created_at": "2026-11-30T12:27:26Z",
+    "text": "thoughts on latest ckpt of Opus Next\n\nI've noticed it's less creative, less ambitious, and slower (less token efficient due to 2x increase in effort values) vs the previous Opus Next\n\nsadly, they will probably release the latest one as it's likely to score higher on the benches Anthropic cares about",
+    "likes": 259,
+    "quoted": null
+   },
+   {
+    "id": "2127380032146337806",
+    "url": "https://x.com/legit_api/status/2127380032146337806",
+    "created_at": "2026-11-30T12:31:39Z",
+    "text": "@SiliconRumors it is!\n\nmost people didn't get to try the previous ckpt of Opus Next\n\nso Opus Next Latest will be a meaningful leap over 5.5 in every way",
+    "likes": 19,
+    "quoted": null
+   },
+   {
+    "id": "2127387100097962082",
+    "url": "https://x.com/legit_api/status/2127387100097962082",
+    "created_at": "2026-11-30T12:59:44Z",
+    "text": "worth knowing:\n\nif this latest ckpt is released, it is still a substantial leap over Opus 5.5 that many of us will appreciate\n\nbut the previous ckpt of Opus Next was faster AND better in everything we tested\n\nintuition, visual taste, abstract reasoning, efficency, everything.",
+    "likes": 57,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:20:14Z",
+  "feed_date": "2026-11-30T19:20:14Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2104647832103956631",
+  "repeat_of": "legit_api-2126793229358059886"
+ },
+ {
+  "id": "aibattle_-2127398775756828779-2",
+  "handle": "AiBattle_",
+  "date": "2026-11-30T13:46:07Z",
+  "claim": "Anthropic has paused the release of new frontier models until it improves its misuse classifiers.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127398775756828779",
+    "url": "https://x.com/AiBattle_/status/2127398775756828779",
+    "created_at": "2026-11-30T13:46:07Z",
+    "text": "Anthropic has delayed the pretraining of the next generation of models by six weeks, from November to January\n\nThey have also recently paused the release of new frontier models until they can improve the their misuse classifiers\n\nAnthropic also delayed the full internal deployment of a frontier model while they are testing and strengthening their monitoring and controls",
+    "likes": 90,
+    "quoted": {
+     "handle": "DarioAmodei",
+     "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te",
+     "created_at": "2026-11-30T13:34:21Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:56Z",
+  "feed_date": "2026-11-30T19:19:56Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-30",
+   "official_date": "2026-11-30",
+   "explanation": "This post quotes Dario Amodei’s public November 30 essay, which says Anthropic paused general release of new frontier models until its misuse classifiers improve. The essay also confirms a delay to full internal deployment while testing and monitoring controls were strengthened.",
+   "evidence": [
+    {
+     "title": "We Must Pace the Frontier, Part 2 — Dario Amodei",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "aibattle_-2127398775756828779-3",
+  "handle": "AiBattle_",
+  "date": "2026-11-30T13:46:07Z",
+  "claim": "Anthropic delayed the full internal deployment of a frontier model while testing and strengthening its monitoring and controls.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127398775756828779",
+    "url": "https://x.com/AiBattle_/status/2127398775756828779",
+    "created_at": "2026-11-30T13:46:07Z",
+    "text": "Anthropic has delayed the pretraining of the next generation of models by six weeks, from November to January\n\nThey have also recently paused the release of new frontier models until they can improve the their misuse classifiers\n\nAnthropic also delayed the full internal deployment of a frontier model while they are testing and strengthening their monitoring and controls",
+    "likes": 90,
+    "quoted": {
+     "handle": "DarioAmodei",
+     "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te",
+     "created_at": "2026-11-30T13:34:21Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:56Z",
+  "feed_date": "2026-11-30T19:19:56Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-30",
+   "official_date": "2026-11-30",
+   "explanation": "The post quotes Dario Amodei’s public essay, which also disclosed that Anthropic delayed full internal deployment of a frontier model while strengthening monitoring and controls. That information was public earlier the same day, before this relay.",
+   "evidence": [
+    {
+     "title": "We Must Pace the Frontier, Part 2 — Dario Amodei",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself — AFP/AOL",
+     "url": "https://www.aol.com/articles/anthropic-adopt-waiting-period-using-135425000.html"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "chetaslua-2127406307703652481",
+  "handle": "chetaslua",
+  "date": "2026-11-30T14:16:03Z",
+  "claim": "Anthropic is testing a new Opus checkpoint that is lazier and less creative.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127406307703652481",
+    "url": "https://x.com/chetaslua/status/2127406307703652481",
+    "created_at": "2026-11-30T14:16:03Z",
+    "text": "Pace the frontier is already in effect\n\nBad News : they are testing new opus checkpoint that is lazy , less creative \n\nthis result from first opus next 5.6 that one shot this animation, music,song\n\nhttps://t.co/cgOXX5xNYs",
+    "likes": 222,
+    "quoted": {
+     "handle": "DarioAmodei",
+     "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te",
+     "created_at": "2026-11-30T13:34:21Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:16:23Z",
+  "feed_date": "2026-11-30T19:16:23Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2104647832103956631",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post asserts that Anthropic is testing an Opus checkpoint and characterizes it as lazier and less creative. Other reports had described testing of an unreleased Opus model, but no independent source confirms this checkpoint’s identity or the claimed quality change.",
+   "evidence": [
+    {
+     "title": "Claude Sonnet 5.6 beats Opus 5.5, testers say",
+     "url": "https://earlyaccessai.com/story/sonnet-5-6-beats-opus/"
+    },
+    {
+     "title": "Anthropic delays its next AI model by six weeks to make it safer",
+     "url": "https://www.anthropic.com/news"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "chetaslua-2127406307703652481-2",
+  "handle": "chetaslua",
+  "date": "2026-11-30T14:16:03Z",
+  "claim": "An Opus Next 5.6 checkpoint can generate an animation, music, and a song in one shot, and Opus 5.6/Next can use Blender.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127406307703652481",
+    "url": "https://x.com/chetaslua/status/2127406307703652481",
+    "created_at": "2026-11-30T14:16:03Z",
+    "text": "Pace the frontier is already in effect\n\nBad News : they are testing new opus checkpoint that is lazy , less creative \n\nthis result from first opus next 5.6 that one shot this animation, music,song\n\nhttps://t.co/cgOXX5xNYs",
+    "likes": 222,
+    "quoted": {
+     "handle": "DarioAmodei",
+     "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te",
+     "created_at": "2026-11-30T13:34:21Z"
+    }
+   },
+   {
+    "id": "2127470136512954771",
+    "url": "https://x.com/chetaslua/status/2127470136512954771",
+    "created_at": "2026-11-30T18:29:41Z",
+    "text": "Opus 5.6/Next, using Blender. \n\nIt's over for video/image gen models. https://t.co/OdCSGuczsc",
+    "likes": 570,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:16:23Z",
+  "feed_date": "2026-11-30T19:16:23Z",
+  "prune_checked": true,
+  "repeat_of": "chetaslua-2125288009990103316",
+  "story_id": "synthwavedd-2104647832103956631"
+ },
+ {
+  "id": "aibattle_-2127443781511168461",
+  "handle": "AiBattle_",
+  "date": "2026-11-30T16:44:58Z",
+  "claim": "A model named Qwen4-35B-A3B was referenced in the SGLang AMD GitHub repository, though the pull request containing the reference was later withdrawn.",
+  "lab": "Alibaba",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127443781511168461",
+    "url": "https://x.com/AiBattle_/status/2127443781511168461",
+    "created_at": "2026-11-30T16:44:58Z",
+    "text": "Qwen4-35B-A3B has been spotted on GitHub. A SGLang code owner referenced the model in the SGLang AMD repo https://t.co/rKwxTZ9QlS",
+    "likes": 289,
+    "quoted": null
+   },
+   {
+    "id": "2127447145552965975",
+    "url": "https://x.com/AiBattle_/status/2127447145552965975",
+    "created_at": "2026-11-30T16:58:20Z",
+    "text": "The PR has been withdrawn:\n\nhttps://t.co/UJOWyO0Mud https://t.co/5PSGfzTS0Z",
+    "likes": 11,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:19:56Z",
+  "feed_date": "2026-11-30T19:19:56Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-11-30",
+   "official_date": null,
+   "explanation": "The SGLang AMD repository did contain a Qwen4-35B-A3B reference in a pull request that was later withdrawn. This was a same-day repository find; the pull request’s existence does not confirm that Alibaba will release the model.",
+   "evidence": [
+    {
+     "title": "Qwen4-35B-A3B leak: withdrawn AMD PR details",
+     "url": "https://www.orcarouter.ai/blog/qwen4-35b-a3b-leak"
+    },
+    {
+     "title": "SGLang AMD pull request discussion",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9bap0/feat_mi355x_qwen4_35b_a3b_run_qwen435bs_eagle/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "iruletheworldmo-2127449581948436538",
+  "handle": "iruletheworldmo",
+  "date": "2026-11-30T17:08:01Z",
+  "claim": "SSI will release its model in February 2027 and reveal capability details in mid-January 2027.",
+  "lab": "SSI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-02-28",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2127449581948436538",
+    "url": "https://x.com/iruletheworldmo/status/2127449581948436538",
+    "created_at": "2026-11-30T17:08:01Z",
+    "text": "ssi will release their model in feb 2027. details on capability’s mid jan.",
+    "likes": 234,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:17:29Z",
+  "feed_date": "2026-11-30T19:17:29Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-11-30",
+   "official_date": null,
+   "explanation": "This is a specific future forecast: an SSI model in February 2027, with capability details in mid-January. Neither milestone is due by November 30, 2026, so the claim remains pending.",
+   "evidence": [
+    {
+     "title": "Safe Superintelligence official site",
+     "url": "https://ssi.inc/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "steph_palazzolo-2127451691729498317",
+  "handle": "steph_palazzolo",
+  "date": "2026-11-30T17:16:24Z",
+  "claim": "AI customer support startup Decagon is testing investor interest at a $6 billion valuation and has hired a bank to evaluate inbound M&A interest.",
+  "lab": "Other",
+  "topic": "deal_funding",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "journalism",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127451691729498317",
+    "url": "https://x.com/steph_palazzolo/status/2127451691729498317",
+    "created_at": "2026-11-30T17:16:24Z",
+    "text": "AI customer support startup Decagon is testing investor interest at a $6b valuation and hired a bank to evaluate inbound M&amp;A interest as well. \n\nIn this morning's AI Agenda, I get into why such \"dual-track\" processes will become more common:\n\nhttps://t.co/XGY54GHZ9K",
+    "likes": 40,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:17:52Z",
+  "feed_date": "2026-11-30T19:17:52Z",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-11-30",
+   "official_date": null,
+   "explanation": "Palazzolo’s own AI Agenda story published that morning reported Decagon’s investor discussions at a $6 billion valuation; I found no independent confirmation of that fundraising detail. Business Insider had previously reported the bank hire, but that supports only part of the post’s combined claim.",
+   "evidence": [
+    {
+     "title": "The Information: AI Customer Support Startup Decagon Tests Investor Interest at $6 Billion Valuation, Acquisition Interest",
+     "url": "https://www.theinformation.com/newsletters/ai-agenda/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest"
+    },
+    {
+     "title": "PYMNTS: ServiceNow Denies Reports of Takeover Interest in Decagon",
+     "url": "https://www.pymnts.com/news/acquiring/2026/servicenow-denies-reports-of-takeover-interest-in-ai-agent-startup-decagon/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "chetaslua-2127451717377888576",
+  "handle": "chetaslua",
+  "date": "2026-11-30T17:16:30Z",
+  "claim": "Sonnet Next can create a photorealistic alien-exoplanet scene and turn it into a game.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127451717377888576",
+    "url": "https://x.com/chetaslua/status/2127451717377888576",
+    "created_at": "2026-11-30T17:16:30Z",
+    "text": "Sonnet Next by schxma_\n\nPrompt : we want to create a 4k 16:9 photorealistic screenshot, wallpaper-like, basically an art piece, Of beautiful nature, with vegetation, but from an alien exoplanet, then i want you to turn it into a game https://t.co/TWvvkeuVmH",
+    "likes": 232,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:16:23Z",
+  "feed_date": "2026-11-30T19:16:23Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post presents a Sonnet Next demo of an alien-exoplanet scene turned into a game, but the output is not independently authenticated as having been produced by that unreleased model. Earlier testers had posted similar visual and game-building demos, without verifying this specific result.",
+   "evidence": [
+    {
+     "title": "Claude Sonnet 5.6 beats Opus 5.5, testers say",
+     "url": "https://earlyaccessai.com/story/sonnet-5-6-beats-opus/"
+    },
+    {
+     "title": "What’s known about the next Claude Sonnet",
+     "url": "https://news.sulat.com/2026/11/30/next-claude-sonnet/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2127457268492898524",
+  "handle": "testingcatalog",
+  "date": "2026-11-30T17:38:33Z",
+  "claim": "Anthropic is developing Claude memory controls that let users choose which apps can access memory, with Claude Code currently listed and Duet a possible future addition, and a button to download memories as Markdown.",
+  "lab": "Anthropic",
+  "topic": "product_feature",
+  "specificity": 5,
+  "significance": 2,
+  "resolve_by": "2027-05-29",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127457268492898524",
+    "url": "https://x.com/testingcatalog/status/2127457268492898524",
+    "created_at": "2026-11-30T17:38:33Z",
+    "text": "Anthropic is preparing new enhancements to Claude memory, allowing users to configure which apps can access it. \n\nCurrently, only Claude Code is on the list, with Duet being a potential future addition. \n\nIn addition, a dedicated button to download memories as Markdown files is in the works.",
+    "likes": 164,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:17:01Z",
+  "feed_date": "2026-11-30T19:17:01Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post reports work-in-progress memory controls for choosing app access and downloading Markdown files. Anthropic’s public help page documents memory import and export, but does not confirm these specific controls or that they were in development when posted.",
+   "evidence": [
+    {
+     "title": "Import and export your memory from Claude",
+     "url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude"
+    },
+    {
+     "title": "Anthropic is building new Claude memory controls, including Markdown downloads",
+     "url": "https://cryptobriefing.com/anthropic-claude-memory-controls-markdown/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-11-30T19:26:22Z"
+  }
+ },
+ {
+  "id": "techdevnotes-2127472658749247555",
+  "handle": "techdevnotes",
+  "date": "2026-11-30T18:39:43Z",
+  "claim": "The product previously called Cursor Origin has been renamed Grok Origin, and its domain has changed.",
+  "lab": "xAI",
+  "topic": "product_feature",
+  "specificity": 3,
+  "significance": 2,
+  "resolve_by": "2027-05-29",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127472658749247555",
+    "url": "https://x.com/techdevnotes/status/2127472658749247555",
+    "created_at": "2026-11-30T18:39:43Z",
+    "text": "https://t.co/m8k3Ma73cT domain is now changed to https://t.co/ii0YgZXoM2",
+    "likes": 57,
+    "quoted": null
+   },
+   {
+    "id": "2127475162949779875",
+    "url": "https://x.com/techdevnotes/status/2127475162949779875",
+    "created_at": "2026-11-30T18:49:40Z",
+    "text": "Cursor Origin is now Grok Origin",
+    "likes": 53,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-11-30T19:16:53Z",
+  "feed_date": "2026-11-30T19:16:53Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-11-30",
+   "official_date": "2026-11-30",
+   "explanation": "SpaceXSI announced on November 30, 2026 that Cursor’s coding products were moving under the Grok brand, and explicitly listed Grok Origin as its agent-first code repository. The company’s announcement supports the claimed rebrand and domain change.",
+   "evidence": [
+    {
+     "title": "SpaceXSI: Cursor is now Grok Build",
+     "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+     "title": "9to5Mac: SpaceX gives Cursor a new name and faster interface",
+     "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-11-30T19:26:22Z"
   }
  }
 ]
