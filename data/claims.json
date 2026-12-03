@@ -229731,21 +229731,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "false",
-   "public_date": "2026-10-12",
+   "public_date": null,
    "official_date": null,
-   "explanation": "Gemini 4 Argon began rolling out on October 13, but Anthropic did not release Opus 6 within the claimed week. Opus 5.5 remained the released Opus model in Anthropic’s announcements.",
+   "explanation": "The post predicted Opus 6 within a week of Gemini 4 Argon’s release. Argon became generally available October 13, 2026, but Anthropic did not release Opus 6 by the October 19 deadline; Opus 5.5 remained the latest Opus model.",
    "evidence": [
     {
-     "title": "Gemini 4 Argon release notes",
-     "url": "https://gemini.google/release-notes/?rd=1&visit_id=639286577692341635-255208659"
+     "title": "Gemini 4 Argon release updates",
+     "url": "https://gemini.google/release-notes/?rd=1&visit_id=639282179066164511-4173531789"
     },
     {
-     "title": "Anthropic models and announcements",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-26T17:04:03Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -229777,22 +229777,22 @@
   "feed_date": "2026-10-29T13:18:28Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "false",
-   "public_date": "2026-10-12",
-   "official_date": null,
-   "explanation": "Fable 5.5 did not release within a week of Gemini 4 Argon’s October 13 rollout. Anthropic announced Fable 5.2 on November 9 instead.",
+   "verdict": "partly_true",
+   "public_date": "2026-11-09",
+   "official_date": "2026-11-09",
+   "explanation": "Fable 5.5 did not launch within the predicted week. Anthropic later released Fable 5.2 on November 9, 2026—weeks after the deadline—so there was a later Fable update, but not the claimed version or timing.",
    "evidence": [
     {
-     "title": "Gemini 4 Argon release notes",
-     "url": "https://gemini.google/release-notes/?rd=1&visit_id=639286577692341635-255208659"
+     "title": "Introducing Claude Fable 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     },
     {
-     "title": "Anthropic models and announcements",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "Claude Fable announcements",
+     "url": "https://www.anthropic.com/claude/fable"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-26T17:04:03Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   },
   "story_id": "synthwavedd-2104647832103956631"
  },
@@ -232999,19 +232999,19 @@
    "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post predicted GPT-6.1 Astra would be released by November 12, 2026. OpenAI did not release it by that deadline; GPT-6.2 Astra and Sol were announced later, on November 17.",
+   "explanation": "The post predicted GPT-6.1 Astra would ship by November 12 as part of the 28-day event. OpenAI had delayed that model over safety concerns, and it did not ship by the stated deadline; the later Astra release was GPT-6.2.",
    "evidence": [
     {
-     "title": "OpenAI API changelog",
-     "url": "https://developers.openai.com/api/docs/changelog"
+     "title": "OpenAI delays latest model over security concerns, as industry faces new safety pressures",
+     "url": "https://apnews.com/article/5afb865b2cddc439efdcf31ebdc406a5"
     },
     {
-     "title": "Introducing GPT-6.2 Astra and Sol",
-     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+     "title": "Model Release Notes",
+     "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-26T17:04:03Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -235614,18 +235614,22 @@
   "prune_checked": true,
   "story_id": "imjustnewatai-2111651488531677664",
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "true",
    "public_date": "2026-10-18",
    "official_date": null,
-   "explanation": "This is presented as the poster’s own API discovery, not a relay of earlier public reporting. Later coverage repeats the post, but I found no independent confirmation that the three references briefly appeared in OpenAI’s API and were removed.",
+   "explanation": "The three Aurora model references were reported in OpenAI’s API on October 18, and a separate authenticated model-list check also found them. Reports differed on whether the entries remained visible to every user, so the claim that they were removed shortly after is best understood as the poster’s observed view rather than a universal API state.",
    "evidence": [
     {
-     "title": "Three new Aurora model names pop up in OpenAI's API",
-     "url": "https://runtimewire.com/article/three-new-aurora-model-names-pop-up-in-openai-s-api"
+     "title": "OpenAI Aurora Models: What the API Leak Shows and Doesn't",
+     "url": "https://vandatateam.com/blog/openai-aurora-models"
+    },
+    {
+     "title": "OpenAI Aurora Image Models Spotted in API and Arena Tests",
+     "url": "https://www.llms.blog/posts/openai-aurora-image-models-spotted-in-api-and-arena-tests-what-is-reported-and-what-is-not"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-03T14:31:55Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -239068,12 +239072,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "pending",
-   "public_date": "2026-10-21",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post asserts that Google DeepMind has a larger image model in development and describes it as coming soon, but no independent public confirmation of that specific in-development model was found. The stated deadline, April 19, 2027, is still in the future.",
-   "evidence": [],
+   "explanation": "The post states that Google DeepMind has a larger image model in the works, but I found no independent confirmation of that project. Its stated deadline is April 19, 2027, which has not passed as of December 3, 2026.",
+   "evidence": [
+    {
+     "title": "Nano Banana 2.1 Model Card — Google DeepMind",
+     "url": "https://deepmind.google/models/model-cards/nano-banana-2-1/"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-11-19T16:23:43Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -245510,17 +245519,21 @@
   "story_id": "chrisgpt-2113458401309020202",
   "resolution": {
    "verdict": "false",
-   "public_date": null,
+   "public_date": "2026-10-27",
    "official_date": null,
-   "explanation": "By the stated November 26 deadline, I found no independently reported Moonshot change making Kimi K3.1 more economical. The post’s vague promise of improved economics “soon” was not substantiated by that date.",
+   "explanation": "The post predicted better Kimi K3.1 economics within about a month, but no identifiable K3.1 price or economics improvement appeared by the stated November 26 deadline; later-November pricing references still list the established rates. The claimed cause—DeepSeek—was not independently established.",
    "evidence": [
     {
-     "title": "Moonshot AI Status",
-     "url": "https://status.moonshot.cn/"
+     "title": "Kimi API Pricing: Full Breakdown of Costs (Nov 2026)",
+     "url": "https://developer.puter.com/tutorials/kimi-api-pricing/"
+    },
+    {
+     "title": "Kimi K3.1 Pro Pricing: Highspeed vs Standard",
+     "url": "https://www.su8.codes/blog/kimi-k3-1-pro-pricing"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-26T17:04:03Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -254222,19 +254235,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-02",
    "official_date": null,
-   "explanation": "The claimed Fable 5.5 image-generation result is a report of the poster’s own test, but I found no independent confirmation that Fable 5.5 exists or produced the described image. Anthropic’s public materials identify Fable 5.1, not Fable 5.5.",
+   "explanation": "The post claims a Fable 5.5 session generated a highly detailed pelican image, but there is no independent confirmation that the image came from that model or that the described session occurred. Anthropic later officially released Fable 5.2 on November 9, but that does not by itself disprove a private or misidentified test.",
    "evidence": [
     {
-     "title": "Claude Fable 5.1 and Claude Mythos 5.1",
-     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     },
     {
-     "title": "Anthropic newsroom",
-     "url": "https://www.anthropic.com/news"
+     "title": "Fable 5.5 Release Date: The Mythos Label Anthropic Pulled",
+     "url": "https://cellcog.ai/blog/fable-5-5-release-date/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-03T14:31:55Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -254852,26 +254865,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-03T14:19:40Z",
-  "feed_date": "2026-11-03T14:19:40Z",
+  "feed_date": "2026-12-03T07:33:34Z",
   "prune_checked": true,
   "story_id": "chetaslua-2115805597887348879-2",
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-11-02",
+   "verdict": "already_public",
+   "public_date": "2026-10-01",
    "official_date": null,
-   "explanation": "The posts allege that this account was routed to Fable 5.5/Opus 5.6 and show outputs attributed to it, but public evidence does not independently establish the account’s routing or verify that model produced the demonstrations. Anthropic’s public materials still identify Fable 5.1, not 5.5.",
+   "explanation": "Reports of users being routed to a purported Fable 5.5 and sharing animation demos were already circulating by October 1, before these November 2–3 posts. Anthropic has not authenticated the model attribution; the specific demos here do not independently verify it.",
    "evidence": [
     {
-     "title": "Anthropic system cards",
-     "url": "https://www.anthropic.com/system-cards"
+     "title": "Timeline of Fable 5.5 routing claims and animation demos",
+     "url": "https://www.bitsminds.com/news/claude-fable-5-5-leaks-videos-release-date"
     },
     {
-     "title": "Decrypt report on Fable 5.5 routing claims",
-     "url": "https://decrypt.co/382390/claude-mythos-fable-5-5-gpt-6-2-astra-leaks"
+     "title": "Anthropic model system cards",
+     "url": "https://www.anthropic.com/system-cards"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-03T14:31:55Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -254906,15 +254919,15 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post asserts that Google has internal models far ahead of competitors, but gives no measurable comparison and public evidence cannot establish Google’s confidential internal model capabilities.",
+   "explanation": "The post asserts knowledge of Google’s internal models, but “way ahead of everyone else” is an unsubstantiated and vague comparison. Public releases do not establish what unreleased internal models could do at the time.",
    "evidence": [
     {
-     "title": "Google’s Gemini 4 Carbon announcement",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+     "title": "Google DeepMind models",
+     "url": "https://deepmind.google/models/"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-11-03T14:31:55Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -254981,26 +254994,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-03T14:20:05Z",
-  "feed_date": "2026-11-03T14:20:05Z",
+  "feed_date": "2026-12-03T07:33:34Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "OpenAI has publicly discussed an internal model’s mathematical work and delayed GPT-6.1 Astra, but I found no independent confirmation that the model was Astra 6.1 or that it proposed Millennium Prize solutions. Those specific internal-model details remain unverified.",
+   "verdict": "partly_true",
+   "public_date": "2026-09-08",
+   "official_date": "2026-09-08",
+   "explanation": "OpenAI publicly said an unreleased internal system produced a proposed solution to the Navier–Stokes Millennium Prize problem and was more capable than GPT-6 Astra. Public evidence does not establish that this system was Astra 6.1, as the post asserts.",
    "evidence": [
     {
      "title": "On the Navier–Stokes Millennium Prize Problem",
-     "url": "https://openai.com/index/navier-stokes-solution/"
+     "url": "https://openai.com/index/on-the-navier-stokes-millennium-prize-problem/"
     },
     {
-     "title": "OpenAI delays latest model over security concerns, as industry faces new safety pressures",
-     "url": "https://apnews.com/article/5afb865b2cddc439efdcf31ebdc406a5"
+     "title": "How an AI math breakthrough ignited a controversy",
+     "url": "https://bpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/a/409/files/2026/09/Science_2026_How_an_AI_math_breakthrough_ignited_a_controversy.pdf"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-03T14:31:55Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -271772,19 +271785,19 @@
    "verdict": "true",
    "public_date": "2026-11-13",
    "official_date": null,
-   "explanation": "The claim concerns quota-notification code in DeepSeek’s website, not whether a subscription was imminent. Later reporting described the frontend quota checks and exhaustion alerts, and users subsequently saw quota-limit notices; DeepSeek did not officially confirm the code change.",
+   "explanation": "The post makes a concrete code-discovery claim, not a claim that DeepSeek had launched subscriptions. IT Home independently reported on November 14 that DeepSeek’s web front end contained quota polling, exhaustion alerts, and quota-recovery notices; DeepSeek had not officially announced a related plan.",
    "evidence": [
     {
-     "title": "IT之家: DeepSeek app and web usage limits",
-     "url": "https://www.ithome.com/1/027/597.htm"
+     "title": "DeepSeek 前端代码出现“额度耗尽”提示，开发者猜测将首次推出 C 端付费方案",
+     "url": "https://www.ithome.com/1/027/038.htm"
     },
     {
-     "title": "DeepSeek chat site code shows quotas, no plan announced",
+     "title": "DeepSeek’s chat site carries quota code, and DeepSeek hasn’t announced a plan",
      "url": "https://news.sulat.com/2026/11/14/deepseek-chat-quota-code/"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -274426,19 +274439,19 @@
    "verdict": "false",
    "public_date": "2026-11-16",
    "official_date": null,
-   "explanation": "Alibaba announced Qwen4-Max on November 16 and said smaller open-weight Qwen4 models would come soon, but Qwen4-27B had not released by the post’s November 19 deadline. The claimed “few days” release therefore missed its deadline.",
+   "explanation": "The post asserted Qwen4-27B was coming within a few days, i.e. by November 19, 2026. It had not been released by that deadline; later PR references to a model are not a release.",
    "evidence": [
     {
-     "title": "Alibaba Unveils Qwen4-Max",
-     "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
+     "title": "Qwen4-27B release status and timing",
+     "url": "https://github.com/Joona-t/qwen-guide/blob/main/research.md"
     },
     {
-     "title": "Alibaba Cloud Model Studio: Token Plan product updates",
-     "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates"
+     "title": "Qwen4 model references in pull requests, posted November 30",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/qwen44b_27b_and_35ba3b_spotted_across_multiple/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-26T17:04:03Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -277547,15 +277560,15 @@
    "verdict": "pending",
    "public_date": "2026-11-18",
    "official_date": null,
-   "explanation": "The post makes a broad claim that Google has models near launch outside its usual lineup, but does not identify them. Neon launched on November 18, yet that alone does not establish which other models the post meant or whether they fit the claimed description; the stated December 18 deadline has not passed.",
+   "explanation": "Google officially launched Gemini 4 Neon on November 18, 2026, but that does not establish the post’s separate, unnamed claim that other models outside the usual lineup were close to launch. Its stated December 18 deadline has not passed as of December 3.",
    "evidence": [
     {
-     "title": "Google: Introducing Gemini 4 Neon",
+     "title": "Introducing Gemini 4 Neon — Google",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-19T16:23:43Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -277678,22 +277691,22 @@
   "feed_date": "2026-11-19T16:14:59Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "true",
+   "verdict": "pending",
    "public_date": "2026-11-18",
    "official_date": null,
-   "explanation": "AI Studio source code listed `models/neon` alongside `models/cobalt`; a separate November 18 report documented the same code artifact. Google has not officially confirmed that Cobalt is a real or forthcoming model, so the post’s wording that it was only a possible related model is appropriately tentative.",
+   "explanation": "Gemini 4 Neon was officially announced, but the specific claim that AI Studio source code listed it alongside a related “Cobalt” model rests on an unverified code screenshot; Google has not confirmed Cobalt. The post appears to have made that specific code claim before the later report of the same screenshot.",
    "evidence": [
     {
-     "title": "TestingCatalog: Cobalt listed alongside Neon in AI Studio code",
-     "url": "https://ofox.ai/blog/gemini-4-upcoming-models/"
+     "title": "Gemini 4 Neon and the New “Cobalt” Name: What Google AI Studio’s Code Actually Reveals",
+     "url": "https://www.orcarouter.ai/blog/gemini-4-cobalt-neon-ai-studio-leak"
     },
     {
-     "title": "ArtificialWatch: Gemini Cobalt tracker",
-     "url": "https://artificialwatch.com/model/gemini-cobalt"
+     "title": "Introducing Gemini 4 Neon — Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-19T16:23:43Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   },
   "story_id": "chrisgpt-2108655565761020169"
  },
@@ -277862,20 +277875,24 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-19T16:05:40Z",
-  "feed_date": "2026-11-19T16:05:40Z",
+  "feed_date": "2026-12-03T07:33:34Z",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "true",
    "public_date": "2026-11-18",
-   "official_date": null,
-   "explanation": "The journalist’s post and accompanying Information report were the original scoop, so they do not count as prior-public information. The reported fundraising talks and named prospective investors have not been independently confirmed in the sources found; talks could still proceed or change.",
+   "official_date": "2026-11-23",
+   "explanation": "Palazzolo’s November 18 post was the original outlet’s report, so its own scoop does not make it already public beforehand. Sierra announced a $1.75 billion Series F at a $30 billion valuation on November 23, led by Lightspeed and Greenoaks, with Benchmark participating.",
    "evidence": [
     {
-     "title": "Bret Taylor’s Sierra in Talks to Raise at $30 Billion Valuation — The Information",
-     "url": "https://www.theinformation.com/articles/bret-taylors-sierra-talks-raise-30-billion-valuation"
+     "title": "Bret Taylor’s Sierra in Talks to Raise at $30 Billion Valuation",
+     "url": "https://www.theinformation.com/articles/bret-taylors-sierra-talks-raise-30-billion-valuation/"
+    },
+    {
+     "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
+     "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-19T16:23:43Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
   },
   "story_id": "steph_palazzolo-2123142066586722686"
  },
@@ -278538,15 +278555,15 @@
    "verdict": "pending",
    "public_date": "2026-11-19",
    "official_date": null,
-   "explanation": "This is a claim that Google is working on three writing modes, based on the post’s reported product-interface finding. I found no independent confirmation or official announcement as of November 19, 2026; the feature could still be confirmed later.",
+   "explanation": "TestingCatalog reported that the three writing modes appeared in Gemini Notebook’s note editor, but Google had not announced or released them, and the report does not independently confirm the underlying code find. The stated deadline, May 18, 2027, remains in the future.",
    "evidence": [
     {
-     "title": "TestingCatalog: Google prepares Writing Modes for Gemini Notebook",
+     "title": "Google prepares Writing Modes for Gemini Notebook notes — TestingCatalog",
      "url": "https://www.testingcatalog.com/google-prepares-writing-modes-for-gemini-notebook-notes/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-19T16:23:43Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -290825,26 +290842,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-30T19:18:15Z",
-  "feed_date": "2026-11-30T19:18:15Z",
+  "feed_date": "2026-12-03T07:33:34Z",
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "false",
+   "public_date": "2026-11-30",
    "official_date": null,
-   "explanation": "The claimed Tuesday release date is December 1, 2026, which is still in the future as of the post date, November 30. Earlier Opus 5.6 rumors do not independently confirm that specific release date.",
+   "explanation": "The post’s rumor said Opus 5.6 would drop Tuesday, December 1, 2026. Anthropic did not release it that day; its latest released Opus remained 5.5, and the reported delay to pretraining its next model offered no confirmation of a December 1 launch.",
    "evidence": [
     {
-     "title": "Anthropic newsroom",
-     "url": "https://www.anthropic.com/news"
+     "title": "Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5"
     },
     {
-     "title": "Opus 5.6 rumor and release-status roundup",
-     "url": "https://omniakey.com/blog/claude-opus-5-6-release-date"
+     "title": "Anthropic delays training of its latest model over safety concerns",
+     "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-30T19:26:22Z"
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  },
  {
@@ -291311,7 +291328,8 @@
    ],
    "confidence": "high",
    "resolved_at": "2026-11-30T19:26:22Z"
-  }
+  },
+  "story_id": "aibattle_-2127443781511168461"
  },
  {
   "id": "iruletheworldmo-2127449581948436538",
@@ -291703,7 +291721,25 @@
   "origin": "daily",
   "first_seen": "2026-12-02T02:34:44Z",
   "feed_date": "2026-12-02T02:34:44Z",
-  "story_id": "steph_palazzolo-2127486394515751106"
+  "story_id": "steph_palazzolo-2127486394515751106",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-11-30",
+   "official_date": null,
+   "explanation": "The linked report described falling rental rates on some multiyear contracts for Nvidia’s advanced server GPUs, including an executive’s estimate of a 30–40% drop over a few weeks. That supports the post’s broad claim of price pressure, though it does not establish that all Nvidia GPU prices were falling.",
+   "evidence": [
+    {
+     "title": "Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates",
+     "url": "https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide"
+    },
+    {
+     "title": "Nvidia B300 Rental Index Fell 13% From Nov. 9 to 29",
+     "url": "https://thedefiant.io/frontier/ai/nvidia-b300-rental-index-fell-13-from-nov-9-to-29"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
  },
  {
   "id": "steph_palazzolo-2127539440759210149",
@@ -292662,6 +292698,53 @@
   }
  },
  {
+  "id": "xfreeze-2127875515101180376",
+  "handle": "XFreeze",
+  "date": "2026-12-01T21:20:31Z",
+  "claim": "SpaceX and NVIDIA have redesigned a Vera Rubin NVL72 supercomputer called Kyber Galaxy for use aboard SpaceX’s Starmind satellites; it has 72 Rubin GPUs and 36 Vera CPUs, is said to outperform a standard Vera Rubin rack, and has its first launch targeted for 2027.",
+  "lab": "Nvidia",
+  "topic": "product_feature",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2027-12-31",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2127875515101180376",
+    "url": "https://x.com/XFreeze/status/2127875515101180376",
+    "created_at": "2026-12-01T21:20:31Z",
+    "text": "SpaceX and NVIDIA have redesigned an entire Vera Rubin NVL72 supercomputer to take SI compute beyond Earth\n\nMeet Kyber Galaxy:\n\n• 72 NVIDIA Rubin GPUs\n• 36 NVIDIA Vera CPUs\n• All interconnected through NVLink\n• The computing power of a full Vera Rubin rack in ONE-THIRD the size\n• Weighs approximately 500 kg\n\nSpaceX and NVIDIA fundamentally redesigned the hardware to operate in space:\n• Compact, cableless architecture\n• Traditional NVLink cable assemblies replaced with a PCB midplane\n• Redesigned compute trays and power distribution systems\n• Radiation-tolerant components and automatic recovery from radiation-induced errors\n• Liquid cooling with deployable radiators dissipating heat into space\n• Powered entirely by solar energy\n\nAll of this is designed to operate aboard SpaceX's Starmind satellites in low Earth orbit, with the first launch targeted for 2027\n\nKyber Galaxy will also serve as a reference architecture for the entire space computing industry\n\nElon Musk:\n\n“The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX's Starmind satellites with super-compute to orbit at a scale that was once unimaginable”\n\nAnd despite the massive reduction in size and weight, Elon confirmed that Kyber Galaxy delivers even higher performance than a standard Vera Rubin rack\n\n“Performance is significantly higher than a standard Vera Rubin rack. How much higher? \n\nYou'll see”\n\nSpaceX is bringing together reusable rockets, satellite mass production and the world's most advanced computing hardware to build SI infrastructure beyond Earth\n\nThe amount of energy and room available in space makes Earth's resources look incredibly small in comparison\n\nCompute is leaving the planet",
+    "likes": 323,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:26Z",
+  "feed_date": "2026-12-03T07:27:26Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-01",
+   "official_date": "2026-12-01",
+   "explanation": "NVIDIA publicly announced Kyber Galaxy, its SpaceX-designed Vera Rubin orbital-computing platform, on December 1, before this aggregator post. The announcement described the space-computing partnership and a 2027 target; this post relayed that news.",
+   "evidence": [
+    {
+     "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+     "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+     "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
   "id": "tokengremlin-2127887142856585459",
   "handle": "TokenGremlin",
   "date": "2026-12-01T22:06:43Z",
@@ -292796,6 +292879,1093 @@
    ],
    "confidence": "high",
    "resolved_at": "2026-12-02T02:43:34Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2127994091267100914",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T05:11:42Z",
+  "claim": "Anthropic's Opus 5.6 can use Cinetic to write a script, find footage, edit shots, generate voices, and compose a score for a short film.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2026-12-02",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2127994091267100914",
+    "url": "https://x.com/pankajkumar_dev/status/2127994091267100914",
+    "created_at": "2026-12-02T05:11:42Z",
+    "text": "I asked Opus 5.6 to direct a short film called THE WORLD IN REVERSE.\n\nI gave it creative freedom. Using Cinetic, it wrote the script, found footage, edited every shot, generated both voices, and composed an original score.\n\nLoved the output. https://t.co/vID7yU8IdC",
+    "likes": 28,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "The post shows a short-film workflow attributed to Opus 5.6 and Cinetic, but this is the poster’s own demo and does not independently establish which model produced it or what tools it used. Anthropic had not publicly confirmed Opus 5.6 by December 2.",
+   "evidence": [
+    {
+     "title": "Anthropic model system cards",
+     "url": "https://www.anthropic.com/system-cards"
+    },
+    {
+     "title": "Opus 5.6 status and lack of official model identification",
+     "url": "https://agentspulse.github.io/tutorials/claude-opus-5-6/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2128039296342888924",
+  "handle": "testingcatalog",
+  "date": "2026-12-02T08:11:19Z",
+  "claim": "Anthropic delayed pretraining of its next Claude model by at least six weeks to improve security and alignment.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128039296342888924",
+    "url": "https://x.com/testingcatalog/status/2128039296342888924",
+    "created_at": "2026-12-02T08:11:19Z",
+    "text": "DAILY AI BRIEF 🗞 — Dec 2\n\nANTHROPIC $110.76 (+4.05%) 🔥:\n- Claude app for Apple Watch is out and can run on its own over Wi-Fi or cellular after phone setup.\n- AWS will make Claude available in customers' own data centers, per TechCrunch.\n- Claude Managed Agents arrived on Amazon Bedrock in beta.\n\nOPENAI 🔥:\n- GPT-6.2 Cyber is announced alongside up to $25M in AWS credits for cyber use cases.\n- OpenAI is struggling to close its $20B round at a $1.25T valuation, per Financial Times.\n- A global reset for ChatGPT Work and Codex is scheduled for today.\n\nGOOGLE $299.98 (+1.63%) 🔥:\n- CellGemma, an open Gemma 4-based model that predicts how human cells react to drugs, is released.\n- Antigravity reset Gemini quota again and is removing Gemini 3.8 Flash and Gemini 4 Argon from the selector.\n\nAMAZON $262.48 (+1.45%) 🔥:\n- Ergo, an open-weights 1.1T-parameter MoE model with 55B active, launched on Bedrock and Hugging Face.\n\nNVIDIA $156.67 (+2.70%) 🔥:\n- Nemotron 4 was announced at GTC D.C., with Nemotron 4 Super due in early 2027.\n- A new Space Computing platform, co-designed with SpaceX, targets first systems in 2027.\n- NVIDIA and Cerebras announced a multi-year inference collaboration.\n\nSPACEXSI $137.50 (−0.30%) 🔥:\n- Grok Bot now starts work the moment an event happens instead of on a schedule.\n- Grok Bot is testing app publishing with a publish card in chat (via blankspeaker).\n\nMETA $647.97 (+2.29%) 🔥:\n- Muse Charm, a $299 pocket AI device with a year of Verizon 5G, is on sale in the US.\n\nZ AI $43.27 (−6.86%) 🔥:\n- GLM-5.4 API is live with the Loop Transformer architecture at GLM-5.3 pricing.\n\nPERPLEXITY 🔥:\n- Web apps built in Perplexity Computer can now be installed as desktop apps on Chrome and Edge.\n\nELEVENLABS 🔥:\n- ElevenReader added Character Voices with multi-cast narration for Ultra users.\n\nNOUS RESEARCH 🔥:\n- Hermes Agent v0.23.6 is out as a stable patch release.\n\nOPENCLAW 🔥:\n- NVIDIA-verified CUDA-X skills are now live on OpenClaw.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.",
+    "likes": 114,
+    "quoted": {
+     "handle": "testingcatalog",
+     "text": "DAILY AI BRIEF 🗞 — Dec 1\n\nMODEL FORECAST 👀:\n- Claude Opus 5.6: soon?\n- Claude Sonnet 5.6: soon?\n- Grok 4.8: soon?\n- Gemini 4 Helium: this week?\n- Nano Banana Pro 2: soon?\n- Qwen4-27B: soon?\n- Qwen4-35B-A3B: soon?\n\nANTHROPIC $106.45 (+15.86%) 🔥:\n- Anthropic delayed pretraining of its next Claude model by at least six weeks to improve security and alignment.\n- Anthropic released theoretical lattice cryptography papers, saying they have no practical impact on today's security systems.\n- Claude Projects beta, which splits big jobs into parallel threads, expanded to Team and Enterprise plans.\n- The",
+     "created_at": "2026-12-01T07:30:02Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:11Z",
+  "feed_date": "2026-12-03T07:26:11Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2127398775756828779-2",
+  "repeat_of": "testingcatalog-2127666519215636697"
+ },
+ {
+  "id": "imjustnewatai-2128065996481335466",
+  "handle": "imjustnewatai",
+  "date": "2026-12-02T09:57:25Z",
+  "claim": "Anthropic's Sonnet 5.6 generated an animation of a cowboy riding into a sunset.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128065996481335466",
+    "url": "https://x.com/imjustnewatai/status/2128065996481335466",
+    "created_at": "2026-12-02T09:57:25Z",
+    "text": "I got access to Anthropics sonnet 5.6, I asked it to make a animation of a cowboy riding into sunset \n\nHere’s the video https://t.co/OeTT29H6jw",
+    "likes": 62,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:28Z",
+  "feed_date": "2026-12-03T07:26:28Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "The post presents a video as a Sonnet 5.6-generated animation, but the video and the poster’s access claim do not independently authenticate the model behind it. Anthropic’s public model materials still identified Sonnet 5.5, not Sonnet 5.6.",
+   "evidence": [
+    {
+     "title": "Anthropic’s Claude Sonnet 5.5 announcement",
+     "url": "https://www.anthropic.com/claude-sonnet-5-5"
+    },
+    {
+     "title": "Anthropic model system cards",
+     "url": "https://www.anthropic.com/system-cards"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "statswire-2128076681046876594",
+  "handle": "StatsWire",
+  "date": "2026-12-02T10:39:53Z",
+  "claim": "Google Antigravity’s latest Insiders build contains code for native desktop computer use and application control, Gemini API key support, API spending caps, extra-high thinking, audio transcription and improved voice capabilities, remote Swarm management, live steering of cloud agent tasks, Science Workbench, Google Drive and Photos integrations, plugin-based context providers, and per-app permissions with manual user takeover.",
+  "lab": "Google",
+  "topic": "product_feature",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128076681046876594",
+    "url": "https://x.com/StatsWire/status/2128076681046876594",
+    "created_at": "2026-12-02T10:39:53Z",
+    "text": "HUGE upcoming update for Google Antigravity users!\n\nThe latest Insiders build (1.0.20261201222332) contains code for several major features:\n\n• Native desktop computer use and application control\n• Bring your own Gemini API key (BYOK)\n• API spending caps\n• Extra-high thinking (XHIGH)\n• Audio transcription and improved voice capabilities\n• Remote Swarm management\n• Live steering of cloud agent tasks\n• Science Workbench\n• Google Drive and Photos integrations\n• Plugin-based context providers\n• Per-app permissions and manual user takeover\n\nBYOK is particularly exciting.\n\nGoogle is cooking.",
+    "likes": 749,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:28:01Z",
+  "feed_date": "2026-12-03T07:28:01Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "The Antigravity insiders build is publicly identifiable, but I found no independent verification that it contains the full list of features in the post. With no deadline stated, the code claim remains pending rather than false.",
+   "evidence": [
+    {
+     "title": "Insiders build 1.0.20261201222332 referenced in a public post",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=217253&page=1"
+    },
+    {
+     "title": "Google Antigravity documentation",
+     "url": "https://antigravity.google/docs/overview"
+    }
+   ],
+   "confidence": "low",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "legit_api-2128079930550362297",
+  "handle": "legit_api",
+  "date": "2026-12-02T10:52:47Z",
+  "claim": "Anthropic ended stealth testing of the then-current latest Opus Next and Sonnet Next checkpoints on December 1, 2026.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2026-12-01",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128079930550362297",
+    "url": "https://x.com/legit_api/status/2128079930550362297",
+    "created_at": "2026-12-02T10:52:47Z",
+    "text": "Anthropic has ended the stealth testing for the current latest checkpoints of Opus Next and Sonnet Next\n\nto be clear: it ended last night\n\nI'll continue to monitor the situation",
+    "likes": 717,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:44Z",
+  "feed_date": "2026-12-03T07:26:44Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "The claim that Anthropic ended stealth testing of the latest Opus Next and Sonnet Next checkpoints on December 1 is an internal testing-status assertion. No independent confirmation or official statement establishing that testing ended was found.",
+   "evidence": [
+    {
+     "title": "Anthropic model system cards",
+     "url": "https://www.anthropic.com/system-cards"
+    },
+    {
+     "title": "Anthropic’s public Claude Sonnet 5.5 announcement",
+     "url": "https://www.anthropic.com/claude-sonnet-5-5"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2128084881066340855",
+  "handle": "TokenGremlin",
+  "date": "2026-12-02T11:12:28Z",
+  "claim": "Anthropic has wrapped testing of Opus 5.6 and Sonnet 5.6 for now, and partners with access are reportedly recording model reviews as the models appear ready for launch.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-05-31",
+  "hedged": true,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128084881066340855",
+    "url": "https://x.com/TokenGremlin/status/2128084881066340855",
+    "created_at": "2026-12-02T11:12:28Z",
+    "text": "Excellent news for Claude users.\n\nOpus 5.6 and Sonnet 5.6 testing has officially wrapped up for now. After tons of feedback and multiple checkpoints, it looks like the models are finally ready for launch.\n\nThat means the release date may be closer than ever, and partners with access are reportedly recording reviews of the models right now.",
+    "likes": 1408,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:07Z",
+  "feed_date": "2026-12-03T07:27:07Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The assertion that Opus 5.6 and Sonnet 5.6 testing had wrapped up, and that partners were recording reviews, is an internal-status claim. I found no independent confirmation of those specific details; public speculation about stealth testing does not verify that testing had finished.",
+   "evidence": [
+    {
+     "title": "Anthropic model announcements",
+     "url": "https://www.anthropic.com/news/models"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "legit_api-2128084981905797410",
+  "handle": "legit_api",
+  "date": "2026-12-02T11:12:52Z",
+  "claim": "Sonnet Next is very efficient with weekly usage limits, compared with Opus.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 2,
+  "significance": 2,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128084981905797410",
+    "url": "https://x.com/legit_api/status/2128084981905797410",
+    "created_at": "2026-12-02T11:12:52Z",
+    "text": "@synthwavedd the other day, they took my opus and gave me sonnet but only when I reached 97% of my weekly limit\n\nig it's a good thing that Sonnet Next is very efficient in that regard",
+    "likes": 33,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:44Z",
+  "feed_date": "2026-12-03T07:26:44Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "The post makes a personal observation that Sonnet Next is more efficient with weekly usage limits than Opus. That usage comparison is not independently verifiable from public information, and the model itself was not officially identified.",
+   "evidence": [
+    {
+     "title": "Anthropic model system cards",
+     "url": "https://www.anthropic.com/system-cards"
+    },
+    {
+     "title": "Anthropic’s Claude Sonnet 5.5 announcement",
+     "url": "https://www.anthropic.com/claude-sonnet-5-5"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2128088523026890795",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T11:26:56Z",
+  "claim": "Google's Gemini 4 Live appeared on Google Cloud with listed prices of $0.75 per text input, $1 per image input, $3 per audio input, and $4.50 per text output, and had a high chance of launching on December 2, 2026.",
+  "lab": "Google",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2026-12-02",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128088523026890795",
+    "url": "https://x.com/pankajkumar_dev/status/2128088523026890795",
+    "created_at": "2026-12-02T11:26:56Z",
+    "text": "🚨 AI SCOOPS: GEMINI 4 LIVE, OPUS 5.6, Nano Banana 3  & MORE\n\n- Gemini 4 Live appeared on Google Cloud, with high chances of launching today. Pricing: Text input $0.75, Image input $1, Audio input $3, Text output $4.50.\n- Claude Opus 5.6 and Sonnet 5.6 have finished stealth testing and look close to release.\n- Nano Banana 3 is coming to the web with interactive popping banana stickers.\n- Gemini 4 Helium is still being tested on Arena and could arrive soon.\n- Gemini third party support harness coming, spotted in OpenClaw's latest code of Google Sign-In. Support is also coming to Hermes.\n- Qwen 4 open-weight models spotted in multiple PRs: Qwen4-4B, Qwen4-27B (Dense) and Qwen4-35B-A3B (MoE), with 1M context.\n- model selection coming to grok bot confirmed by elon itself.",
+    "likes": 201,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true
+ },
+ {
+  "id": "pankajkumar_dev-2128088523026890795-2",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T11:26:56Z",
+  "claim": "Anthropic's Opus 5.6 and Sonnet 5.6 had finished stealth testing and were close to release.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128088523026890795",
+    "url": "https://x.com/pankajkumar_dev/status/2128088523026890795",
+    "created_at": "2026-12-02T11:26:56Z",
+    "text": "🚨 AI SCOOPS: GEMINI 4 LIVE, OPUS 5.6, Nano Banana 3  & MORE\n\n- Gemini 4 Live appeared on Google Cloud, with high chances of launching today. Pricing: Text input $0.75, Image input $1, Audio input $3, Text output $4.50.\n- Claude Opus 5.6 and Sonnet 5.6 have finished stealth testing and look close to release.\n- Nano Banana 3 is coming to the web with interactive popping banana stickers.\n- Gemini 4 Helium is still being tested on Arena and could arrive soon.\n- Gemini third party support harness coming, spotted in OpenClaw's latest code of Google Sign-In. Support is also coming to Hermes.\n- Qwen 4 open-weight models spotted in multiple PRs: Qwen4-4B, Qwen4-27B (Dense) and Qwen4-35B-A3B (MoE), with 1M context.\n- model selection coming to grok bot confirmed by elon itself.",
+    "likes": 201,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The claim that Opus 5.6 and Sonnet 5.6 had finished stealth testing and were close to release is an internal-status assertion. No independent source confirmed the testing status or readiness claim.",
+   "evidence": [
+    {
+     "title": "Anthropic model announcements",
+     "url": "https://www.anthropic.com/news/models"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2128088523026890795-3",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T11:26:56Z",
+  "claim": "Google is bringing Nano Banana 3 to the web with interactive popping banana stickers.",
+  "lab": "Google",
+  "topic": "product_feature",
+  "specificity": 3,
+  "significance": 2,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128088523026890795",
+    "url": "https://x.com/pankajkumar_dev/status/2128088523026890795",
+    "created_at": "2026-12-02T11:26:56Z",
+    "text": "🚨 AI SCOOPS: GEMINI 4 LIVE, OPUS 5.6, Nano Banana 3  & MORE\n\n- Gemini 4 Live appeared on Google Cloud, with high chances of launching today. Pricing: Text input $0.75, Image input $1, Audio input $3, Text output $4.50.\n- Claude Opus 5.6 and Sonnet 5.6 have finished stealth testing and look close to release.\n- Nano Banana 3 is coming to the web with interactive popping banana stickers.\n- Gemini 4 Helium is still being tested on Arena and could arrive soon.\n- Gemini third party support harness coming, spotted in OpenClaw's latest code of Google Sign-In. Support is also coming to Hermes.\n- Qwen 4 open-weight models spotted in multiple PRs: Qwen4-4B, Qwen4-27B (Dense) and Qwen4-35B-A3B (MoE), with 1M context.\n- model selection coming to grok bot confirmed by elon itself.",
+    "likes": 201,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "I found no independent confirmation of Nano Banana 3 or the specific interactive sticker feature. The stated May 31, 2027 deadline has not passed; Google’s available public model information does not confirm this feature.",
+   "evidence": [
+    {
+     "title": "Nano Banana 3 & Next: Still Unreleased, Leaks Explained",
+     "url": "https://aireiter.com/blog/nano-banana-3-next-release-status"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2128088523026890795-4",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T11:26:56Z",
+  "claim": "Google's Gemini 4 Helium was being tested on Arena and could arrive soon.",
+  "lab": "Google",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128088523026890795",
+    "url": "https://x.com/pankajkumar_dev/status/2128088523026890795",
+    "created_at": "2026-12-02T11:26:56Z",
+    "text": "🚨 AI SCOOPS: GEMINI 4 LIVE, OPUS 5.6, Nano Banana 3  & MORE\n\n- Gemini 4 Live appeared on Google Cloud, with high chances of launching today. Pricing: Text input $0.75, Image input $1, Audio input $3, Text output $4.50.\n- Claude Opus 5.6 and Sonnet 5.6 have finished stealth testing and look close to release.\n- Nano Banana 3 is coming to the web with interactive popping banana stickers.\n- Gemini 4 Helium is still being tested on Arena and could arrive soon.\n- Gemini third party support harness coming, spotted in OpenClaw's latest code of Google Sign-In. Support is also coming to Hermes.\n- Qwen 4 open-weight models spotted in multiple PRs: Qwen4-4B, Qwen4-27B (Dense) and Qwen4-35B-A3B (MoE), with 1M context.\n- model selection coming to grok bot confirmed by elon itself.",
+    "likes": 201,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "repeat_of": "pankajkumar_dev-2127743892124737847-2",
+  "story_id": "pankajkumar_dev-2127069159720894629"
+ },
+ {
+  "id": "pankajkumar_dev-2128088523026890795-5",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T11:26:56Z",
+  "claim": "Google Gemini third-party support was coming to OpenClaw and Hermes, with an implementation spotted in OpenClaw's Google Sign-In code.",
+  "lab": "Google",
+  "topic": "product_feature",
+  "specificity": 3,
+  "significance": 2,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128088523026890795",
+    "url": "https://x.com/pankajkumar_dev/status/2128088523026890795",
+    "created_at": "2026-12-02T11:26:56Z",
+    "text": "🚨 AI SCOOPS: GEMINI 4 LIVE, OPUS 5.6, Nano Banana 3  & MORE\n\n- Gemini 4 Live appeared on Google Cloud, with high chances of launching today. Pricing: Text input $0.75, Image input $1, Audio input $3, Text output $4.50.\n- Claude Opus 5.6 and Sonnet 5.6 have finished stealth testing and look close to release.\n- Nano Banana 3 is coming to the web with interactive popping banana stickers.\n- Gemini 4 Helium is still being tested on Arena and could arrive soon.\n- Gemini third party support harness coming, spotted in OpenClaw's latest code of Google Sign-In. Support is also coming to Hermes.\n- Qwen 4 open-weight models spotted in multiple PRs: Qwen4-4B, Qwen4-27B (Dense) and Qwen4-35B-A3B (MoE), with 1M context.\n- model selection coming to grok bot confirmed by elon itself.",
+    "likes": 201,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "story_id": "ai_for_success-2123665365268152571",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-28",
+   "official_date": null,
+   "explanation": "Google subscription support for third-party agents, including OpenClaw and Hermes, had been discussed publicly before this post; a November 28 report relayed the in-progress Hermes support and related OpenClaw developments. OpenClaw later shipped Google AI Ultra sign-in on December 2, but that does not make the earlier claim a new leak; Hermes support is not established by the cited release.",
+   "evidence": [
+    {
+     "title": "TestingCatalog: Google AI subscriptions may come to OpenClaw on December 2",
+     "url": "https://www.testingcatalog.com/google-ai-subscriptions-may-come-to-openclaw-on-december-2/"
+    },
+    {
+     "title": "OpenClaw v2026.12.1 release notes",
+     "url": "https://docs.openclaw.ai/releases/2026.12.1"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2128088523026890795-6",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T11:26:56Z",
+  "claim": "Alibaba's Qwen 4 open-weight models were appearing in multiple pull requests as Qwen4-4B, Qwen4-27B dense, and Qwen4-35B-A3B MoE variants with a 1-million-token context window.",
+  "lab": "Alibaba",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128088523026890795",
+    "url": "https://x.com/pankajkumar_dev/status/2128088523026890795",
+    "created_at": "2026-12-02T11:26:56Z",
+    "text": "🚨 AI SCOOPS: GEMINI 4 LIVE, OPUS 5.6, Nano Banana 3  & MORE\n\n- Gemini 4 Live appeared on Google Cloud, with high chances of launching today. Pricing: Text input $0.75, Image input $1, Audio input $3, Text output $4.50.\n- Claude Opus 5.6 and Sonnet 5.6 have finished stealth testing and look close to release.\n- Nano Banana 3 is coming to the web with interactive popping banana stickers.\n- Gemini 4 Helium is still being tested on Arena and could arrive soon.\n- Gemini third party support harness coming, spotted in OpenClaw's latest code of Google Sign-In. Support is also coming to Hermes.\n- Qwen 4 open-weight models spotted in multiple PRs: Qwen4-4B, Qwen4-27B (Dense) and Qwen4-35B-A3B (MoE), with 1M context.\n- model selection coming to grok bot confirmed by elon itself.",
+    "likes": 201,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2127443781511168461",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-30",
+   "official_date": null,
+   "explanation": "A Reddit post on November 30 had already listed Qwen4-4B, Qwen4-27B dense, and Qwen4-35B-A3B, including the purported 1M context, as appearing in pull requests. The post relayed that information; Alibaba had not officially confirmed the lineup.",
+   "evidence": [
+    {
+     "title": "Qwen4 variants and purported 1M context in multiple PRs",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/qwen44b_27b_and_35ba3b_spotted_across_multiple/"
+    },
+    {
+     "title": "Qwen4 names surface in engine pull requests",
+     "url": "https://traictory.com/news/2026-12-02-qwen4-open-weight-leak"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "imjustnewatai-2128093372082753966",
+  "handle": "imjustnewatai",
+  "date": "2026-12-02T11:46:12Z",
+  "claim": "Anthropic will release Opus 5.6 and Sonnet 5.6 during the week of December 7, 2026.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2026-12-13",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128093372082753966",
+    "url": "https://x.com/imjustnewatai/status/2128093372082753966",
+    "created_at": "2026-12-02T11:46:12Z",
+    "text": "Opus 5.6 and sonnet 5.6 coming next week",
+    "likes": 348,
+    "quoted": {
+     "handle": "legit_api",
+     "text": "Anthropic has ended the stealth testing for the current latest checkpoints of Opus Next and Sonnet Next\n\nto be clear: it ended last night\n\nI'll continue to monitor the situation",
+     "created_at": "2026-12-02T10:52:47Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:28Z",
+  "feed_date": "2026-12-03T07:26:28Z",
+  "prune_checked": true,
+  "repeat_of": "imjustnewatai-2127724617942938009"
+ },
+ {
+  "id": "amir-2128163041850409400",
+  "handle": "amir",
+  "date": "2026-12-02T16:23:03Z",
+  "claim": "Musk’s Terafab AI and memory-chip project is facing delays, and ASML expects further delays to the project.",
+  "lab": "xAI",
+  "topic": "corporate",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "journalism",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128163041850409400",
+    "url": "https://x.com/amir/status/2128163041850409400",
+    "created_at": "2026-12-02T16:23:03Z",
+    "text": "🏭⏳Musk's AI and memory chip project Terafab is facing delay and its fab supplier ASML expects more delays.\n\nThere's every reason to take Terafab seriously, esp. given Intel is helping it. But this could take ~a lot~ longer than expected https://t.co/PMNh7GRh8a",
+    "likes": 78,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:25:19Z",
+  "feed_date": "2026-12-03T07:25:19Z",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-02",
+   "official_date": null,
+   "explanation": "The linked report says Terafab delayed an ASML tool because its testing line was not ready, and that ASML viewed further demand as overly ambitious. The report’s claims about ASML’s internal expectations have not been independently confirmed, and no official confirmation was found.",
+   "evidence": [
+    {
+     "title": "Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms",
+     "url": "https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms/"
+    },
+    {
+     "title": "Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays",
+     "url": "https://www.investing.com/news/stock-market-news/intel-gains-potential-tesla-chipmaking-business-as-musks-terafab-hits-delays-5061837"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "chetaslua-2128180434370777093",
+  "handle": "chetaslua",
+  "date": "2026-12-02T17:32:09Z",
+  "claim": "Google's Gemini 4 Live is actually based on Gemini 3 Pro and is internally Gemini 3.9.",
+  "lab": "Google",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128180434370777093",
+    "url": "https://x.com/chetaslua/status/2128180434370777093",
+    "created_at": "2026-12-02T17:32:09Z",
+    "text": "Gemini 4 Live is actually gemini 3.9 and based on Gemini 3 Pro\n\n3x faster than OpenAI's model while staying just as smart\n\nfor more details : - https://t.co/yRLBi00ntZ https://t.co/4EmiC3MpyW",
+    "likes": 232,
+    "quoted": {
+     "handle": "sundarpichai",
+     "text": "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate.\n\nGemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.\n\nGemini 4 Live Translate supports 70+ languages and nearly halves initial wait times, handling complex pairs like English-to-Hindi with natural, everyday phrasing.",
+     "created_at": "2026-12-02T17:14:46Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:24:58Z",
+  "feed_date": "2026-12-03T07:24:58Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-02",
+   "official_date": "2026-12-02",
+   "explanation": "Google announced Gemini 4 Live on December 2 and described it as building on Gemini 3.8 Live; that does not confirm the post’s claim that it is internally “Gemini 3.9” or based on Gemini 3 Pro. Those internal lineage claims have no independent public confirmation.",
+   "evidence": [
+    {
+     "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate — Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "title": "Gemini 4 Audio (Live) model evaluation report — Google DeepMind",
+     "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-model-evaluation.pdf"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "synthwavedd-2128198872761602542",
+  "handle": "synthwavedd",
+  "date": "2026-12-02T18:45:25Z",
+  "claim": "Anthropic has resumed stealth-routing Sonnet-Next to some Claude Code users after a pause lasting less than a day, possibly using an updated checkpoint.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128198872761602542",
+    "url": "https://x.com/synthwavedd/status/2128198872761602542",
+    "created_at": "2026-12-02T18:45:25Z",
+    "text": "Contrary to what some people on this app claimed, Anthropic’s stealth testing of new models has not finished\n\nAfter a brief (under a day) pause of stealth routing for Sonnet-Next for all, Sonnet is routing again for some Claude Code users, presumably to an updated checkpoint 🫡",
+    "likes": 826,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:25:10Z",
+  "feed_date": "2026-12-03T07:25:10Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post claims Sonnet routing resumed for some Claude Code users after a brief pause, but the routing state and checkpoint change are internal and I found no independent confirmation. Anthropic had not publicly identified a Sonnet Next model by December 3, 2026.",
+   "evidence": [
+    {
+     "title": "What’s known about the next Claude Sonnet",
+     "url": "https://news.sulat.com/2026/11/30/next-claude-sonnet/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "legit_api-2128198970266497338",
+  "handle": "legit_api",
+  "date": "2026-12-02T18:45:49Z",
+  "claim": "Anthropic deployed newer Opus Next and Sonnet Next checkpoints with changed internal identifier hashes, restoring routing to them by December 2, 2026.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2026-12-02",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128198970266497338",
+    "url": "https://x.com/legit_api/status/2128198970266497338",
+    "created_at": "2026-12-02T18:45:49Z",
+    "text": "Newer checkpoints have been deployed!\n\nboth Opus Next and Sonnet Next have received newer hash values for their internal identifiers, the routing is back.\n\nthe latest version of Opus Next had its xhigh effort value reduced to 25 (should be more token efficient again!) https://t.co/RTz8etjyG0",
+    "likes": 369,
+    "quoted": {
+     "handle": "legit_api",
+     "text": "Anthropic has ended the stealth testing for the current latest checkpoints of Opus Next and Sonnet Next\n\nto be clear: it ended last night\n\nI'll continue to monitor the situation",
+     "created_at": "2026-12-02T10:52:47Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:44Z",
+  "feed_date": "2026-12-03T07:26:44Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "repeat_of": "legit_api-2128079930550362297"
+ },
+ {
+  "id": "legit_api-2128198970266497338-2",
+  "handle": "legit_api",
+  "date": "2026-12-02T18:45:49Z",
+  "claim": "Anthropic reduced the xhigh effort value for the latest Opus Next checkpoint to 25.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 2,
+  "resolve_by": "2026-12-02",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128198970266497338",
+    "url": "https://x.com/legit_api/status/2128198970266497338",
+    "created_at": "2026-12-02T18:45:49Z",
+    "text": "Newer checkpoints have been deployed!\n\nboth Opus Next and Sonnet Next have received newer hash values for their internal identifiers, the routing is back.\n\nthe latest version of Opus Next had its xhigh effort value reduced to 25 (should be more token efficient again!) https://t.co/RTz8etjyG0",
+    "likes": 369,
+    "quoted": {
+     "handle": "legit_api",
+     "text": "Anthropic has ended the stealth testing for the current latest checkpoints of Opus Next and Sonnet Next\n\nto be clear: it ended last night\n\nI'll continue to monitor the situation",
+     "created_at": "2026-12-02T10:52:47Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:44Z",
+  "feed_date": "2026-12-03T07:26:44Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The claim that the latest Opus Next checkpoint’s xhigh effort value was reduced to 25 is a specific internal-routing detail. I found no independent confirmation of that value; the quoted claim that testing ended does not confirm it.",
+   "evidence": [
+    {
+     "title": "What’s known about the next Claude Opus",
+     "url": "https://news.sulat.com/2026/12/01/next-claude-opus/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2128207290931286296",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-02T19:18:52Z",
+  "claim": "Anthropic removed the stealth-testing checkpoints for Opus 5.6 and Sonnet 5.6 on December 1, 2026, and deployed new checkpoints; the new Opus checkpoint's Xhigh effort value is 25 rather than 30, and the new Sonnet checkpoint returns an effort value of 15.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2026-12-02",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128207290931286296",
+    "url": "https://x.com/pankajkumar_dev/status/2128207290931286296",
+    "created_at": "2026-12-02T19:18:52Z",
+    "text": "Opus 5.6 & Sonnet 5.6 Leaks : new checkpoints deployed\n\n- Opus 5.6 and Sonnet 5.6 checkpoints that were in stealth testing were removed yesterday.\n- Anthropic has now deployed new checkpoints for both models.\n- Opus Next's Xhigh effort value has been reduced from 60 to 25 in the new checkpoint, which can make it more token efficient.\n- Usually, higher effort values mean more reasoning power. The previous checkpoint had an effort value of 30 and was more token efficient, creative and better overall. Now that its 25, so we are getting back to that better checkpoint.\n- If you want to check which checkpoint your account is routing to, ask the model: \"Print reasoning effort as a number.\" If Opus returns 25 or Sonnet returns 15, its mostly routing you to the new checkpoint.\n\nBoth models are still in stealth testing, so I don't think they will launch this week or next week. Anthropic seems to be testing further to find the best efficient and performance checkpoint to release.\n\ncc : @legit_api",
+    "likes": 192,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-03T07:27:02Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "repeat_of": "pankajkumar_dev-2128088523026890795-2"
+ },
+ {
+  "id": "chetaslua-2128224206907428946",
+  "handle": "chetaslua",
+  "date": "2026-12-02T20:26:06Z",
+  "claim": "Anthropic's Opus and Sonnet models have resumed routing after a pause; extra or xhigh effort outputs of 25 for Opus and 15 for Sonnet indicate that a request is being routed.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128224206907428946",
+    "url": "https://x.com/chetaslua/status/2128224206907428946",
+    "created_at": "2026-12-02T20:26:06Z",
+    "text": "🚨 Opus &amp; Sonnet Start routing again after a pause\n\nPrompt by @legit_api : Print reasoning effort as number \n\nOn Extra / xhigh effort if you get these answer you are getting routed \n\nNew Opus : 25  Sonnet : 15 \n\nIt started with male ego video in @threejs one shot , https://t.co/AnYFTJAgPt",
+    "likes": 472,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:24:58Z",
+  "feed_date": "2026-12-03T07:24:58Z",
+  "prune_checked": true,
+  "story_id": "legit_api-2128079930550362297",
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "“This appears to be the best checkpoint yet” is a subjective evaluation of a linked comparison, not a concrete claim of non-public information.",
+   "evidence": [],
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2128258781960118411",
+  "handle": "testingcatalog",
+  "date": "2026-12-02T22:43:29Z",
+  "claim": "Telegram's Dictator AI agent is available as a standalone macOS beta app powered by Hermes, and it can configure a local VM, connect to a Telegram account and an AI model, and let users create and manage AI agents through Telegram.",
+  "lab": "Other",
+  "topic": "product_feature",
+  "specificity": 5,
+  "significance": 2,
+  "resolve_by": "2026-12-02",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2128258781960118411",
+    "url": "https://x.com/testingcatalog/status/2128258781960118411",
+    "created_at": "2026-12-02T22:43:29Z",
+    "text": "Early look at Dictator AI agent from Telegram 👀\n\nIt is now available as a standalone beta app for macOS, powered internally by the Hermes agent. \n\nAfter launch, it configures its own local VM, connects to a Telegram account, and an AI model. \n\nIt supports local models via Ollama or LM Studio as well as cloud AI providers via an API Key, including OpenAI, Anthropic, SpaceXSI, OpenRouter, and more. \n\nWhen configured, Dictator runs in the background while users can interact with AI through the main Telegram app. \n\nA new \"AI Assistant\" tab appears on the menu, as well as an animated \"Utya\" pet (similar to Codex Pets). \n\nThere, users create Projects, Groups, and specialized AI Agents with their own instructions and access to certain Telegram Chats. \n\nMore details below 🤖",
+    "likes": 184,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:11Z",
+  "feed_date": "2026-12-03T07:26:11Z",
+  "prune_checked": true
+ },
+ {
+  "id": "legit_api-2128276389430243745",
+  "handle": "legit_api",
+  "date": "2026-12-02T23:53:27Z",
+  "claim": "The latest Opus Next checkpoint appears to be the best checkpoint tested so far.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 2,
+  "significance": 3,
+  "resolve_by": "2027-05-31",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128276389430243745",
+    "url": "https://x.com/legit_api/status/2128276389430243745",
+    "created_at": "2026-12-02T23:53:27Z",
+    "text": "Opus Next Latest vs previous checkpoints\n\nverdict: we are so back\n\nthis appears to be the best ckpt yet! https://t.co/vLz5wC16xw",
+    "likes": 454,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:26:44Z",
+  "feed_date": "2026-12-03T07:26:44Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post presents a comparative judgment—“we are so back” and “appears to be the best ckpt yet”—rather than a factual leak about an independently verifiable event.",
+   "evidence": [],
+   "confidence": "high",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "bindureddy-2128286902881251592",
+  "handle": "bindureddy",
+  "date": "2026-12-03T00:35:13Z",
+  "claim": "Google's Gemini Krypton is coming, will be a step above Gemini Neon, and will easily be the best model available publicly.",
+  "lab": "Google",
+  "topic": "model_capability",
+  "specificity": 2,
+  "significance": 4,
+  "resolve_by": "2027-06-01",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128286902881251592",
+    "url": "https://x.com/bindureddy/status/2128286902881251592",
+    "created_at": "2026-12-03T00:35:13Z",
+    "text": "Gemini Krypton is coming and will be a step above Neon! \n\nIf will easily be the best model available publicly and won’t sabotage your code \n\nThe best part - it forces the frontier labs to release their internal models",
+    "likes": 726,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:27:32Z",
+  "feed_date": "2026-12-03T07:27:32Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-11-09",
+   "official_date": null,
+   "explanation": "Gemini Krypton had already surfaced in public leak chatter by November 9, before this post. Google had not officially announced Krypton by December 3, so the claims that it would top Neon and be the best public model remained unconfirmed.",
+   "evidence": [
+    {
+     "title": "Gemini 4 Krypton SVG compared to Gemini 4 Carbon",
+     "url": "https://www.reddit.com/r/GeminiAI/comments/1xrpn12/gemini_4_krypton_svg_compared_to_gemini_4_carbon/"
+    },
+    {
+     "title": "Google's next big Gemini model may be called Krypton, according to unverified chatter",
+     "url": "https://cryptobriefing.com/google-gemini-krypton-model-rumor-neon/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "chrisgpt-2128303901078097944",
+  "handle": "ChrisGPT",
+  "date": "2026-12-03T01:42:46Z",
+  "claim": "A lot of Anthropic employees are upset about a six-week pause.",
+  "lab": "Anthropic",
+  "topic": "other",
+  "specificity": 2,
+  "significance": 2,
+  "resolve_by": "2027-06-01",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128303901078097944",
+    "url": "https://x.com/ChrisGPT/status/2128303901078097944",
+    "created_at": "2026-12-03T01:42:46Z",
+    "text": "A lot of Anthropic employees are upset at the 6 week pause.",
+    "likes": 499,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:25:36Z",
+  "feed_date": "2026-12-03T07:25:36Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2127398775756828779-2",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "Anthropic’s six-week training delay was publicly reported by December 1, 2026, but I found no independent reporting that a lot of employees were upset about it. The claimed employee sentiment is an internal-only detail.",
+   "evidence": [
+    {
+     "title": "Anthropic pushes back training of its next Claude model to January",
+     "url": "https://viewtime.net/news/anthropic-delays-next-claude-model-training-january"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
+  }
+ },
+ {
+  "id": "chetaslua-2128361732221599880",
+  "handle": "chetaslua",
+  "date": "2026-12-03T05:32:34Z",
+  "claim": "Anthropic has an older edition of Opus 5.5 that does not use grey routing.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-06-01",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2128361732221599880",
+    "url": "https://x.com/chetaslua/status/2128361732221599880",
+    "created_at": "2026-12-03T05:32:34Z",
+    "text": "Opus 5.5 (old edition, no grey routing)\n\nPure code + Blender. I rendered it on an NVIDIA H200 using Higgsfield's GPU service.\n\nWith good GPUs and upcoming Claude models, we're entering an era where code-to-video and code-to-image are genuine options, not just demos. https://t.co/g4wKxJ8Ns8",
+    "likes": 105,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-03T07:24:58Z",
+  "feed_date": "2026-12-03T07:24:58Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post labels the output as an “old edition” of Opus 5.5 with “no grey routing.” That routing/version detail is not independently verifiable from public information.",
+   "evidence": [
+    {
+     "title": "Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-03T07:33:34Z"
   }
  }
 ]
