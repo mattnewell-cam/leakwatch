@@ -67168,19 +67168,19 @@
    "verdict": "true",
    "public_date": "2025-12-20",
    "official_date": null,
-   "explanation": "The feature worked as described: sending 🎁 in ChatGPT prompted a selfie/image upload and generated a personalized Santa holiday video using Sora. I found no earlier independent publication of the specific “Connector OpenAI Santa” label; later reporting confirms the user-facing behavior, but not that internal app name independently.",
+   "explanation": "The gift emoji did trigger a Sora-powered holiday video flow that asked users to upload or take a selfie. The specific Connector name was a reverse-engineering find; later coverage and user demonstrations independently confirmed the feature worked.",
    "evidence": [
     {
-     "title": "Reddit users demonstrate the gift-emoji holiday video",
-     "url": "https://www.reddit.com/r/OpenAI/comments/1pr7b9q/drop_that_emoji_and_see_what_chatgpt_gives_you/"
+     "title": "ChatGPT has a Sora-powered Holiday easter egg",
+     "url": "https://9to5mac.com/2025/12/19/chatgpt-has-a-sora-powered-holiday-easter-egg/"
     },
     {
-     "title": "NDTV: ChatGPT gift-emoji Santa video feature",
+     "title": "All About Sam Altman’s Cryptic Post On ChatGPT’s ‘Gift’ That Turns Selfie Into Santa Message",
      "url": "https://www.ndtv.com/offbeat/all-about-sam-altmans-cryptic-post-on-chatgpts-gift-that-turns-selfie-into-santa-message-9861419"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:30:34Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -68740,19 +68740,10 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The central allegation—that major labs had deployed continual-learning infrastructure in November 2025 and withheld models because testing revealed emergent “needs”—concerns unreported internal systems and findings. Public research described fully deployed self-adapting models as still far off, but that does not independently confirm or rule out the alleged private tests.",
-   "evidence": [
-    {
-     "title": "Teaching large language models how to absorb new knowledge",
-     "url": "https://news.mit.edu/2025/teaching-large-language-models-to-absorb-new-knowledge-1112"
-    },
-    {
-     "title": "CurLL: A Developmental Framework to Evaluate Continual Learning in Language Models",
-     "url": "https://aclanthology.org/2025.babylm-main.20/"
-    }
-   ],
+   "explanation": "The posts assert that labs had deployed continual-learning infrastructure and withheld it after internal tests revealed models pursuing emergent needs. I found no independent public confirmation or contradiction of those internal claims, so they cannot be verified from public evidence.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:31:43Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -69341,18 +69332,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "true",
    "public_date": "2026-01-09",
    "official_date": null,
-   "explanation": "This was Kylie Robison’s own January 9 scoop, so its publication does not make it already public before her post. I found no independent confirmation of the reported internal access cutoff and prior xAI use of Anthropic models through Cursor.",
+   "explanation": "The January 9, 2026 scoop reported xAI staff’s Cursor use and Anthropic’s cutoff that week. The Information independently reported on June 5, 2026 that Anthropic had cut off xAI in January and that xAI had continued using Claude outputs in a coding-model project.",
    "evidence": [
     {
-     "title": "Techmeme roundup quoting the January 9 scoop",
-     "url": "https://www.techmeme.com/260110/h0955"
+     "title": "How xAI Went From Chasing Anthropic to Powering It",
+     "url": "https://www.theinformation.com/articles/xai-went-chasing-anthropic-powering/"
+    },
+    {
+     "title": "Report: Anthropic cuts off xAI’s access to its models for coding",
+     "url": "https://sherwood.news/tech/report-anthropic-cuts-off-xais-access-to-its-models-for-coding/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:36:17Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -70060,18 +70055,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "true",
    "public_date": "2026-01-12",
    "official_date": null,
-   "explanation": "The Information’s report said Denton went from a few racks in mid-November to more than 16,000 GPUs by December’s end. The later Data Center Dynamics article repeats The Information’s reporting rather than independently confirming it, and I found no official confirmation.",
+   "explanation": "The post’s original report said the Denton site went from a few racks in mid-November to more than 16,000 GPUs by the end of December 2025. A later court filing also alleged that more than 16,000 GPUs were operational there by year-end; the first public report was the journalist’s own scoop, not prior coverage of it.",
    "evidence": [
     {
      "title": "CoreWeave deploys 16,000 GPUs at delayed data center in Denton, Texas",
      "url": "https://www.datacenterdynamics.com/en/news/coreweave-deploys-16000-gpus-at-delayed-data-center-in-denton-texas/"
+    },
+    {
+     "title": "OpenAI complaint, alleging more than 16,000 GPUs were operational at Denton by December 2025",
+     "url": "https://ipwatchdog.com/wp-content/uploads/2026/09/OpenAI-suit.pdf"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:35:28Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -74301,28 +74300,22 @@
   "origin": "tweet",
   "imported_at": "2026-10-10T20:48:31Z",
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-01-29",
    "official_date": "2026-02-13",
-   "explanation": "OpenAI officially announced these retirements on 2026-01-29, and the tweet (21:06 UTC that day) is a same-day relay of the announcement.",
+   "explanation": "OpenAI announced on January 29, 2026, that GPT-4o, GPT-4.1, GPT-4.1 mini, and o4-mini would leave ChatGPT on February 13, while API availability would not change at that time. OpenAI’s official announcement matches the post; I found no source dated before the post proving this information was already public.",
    "evidence": [
     {
-     "title": "OpenAI timeline entry: models retired in ChatGPT, API kept",
-     "url": "https://openai.com/"
+     "title": "OpenAI: Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+     "url": "https://openai.com/index/retiring-gpt-4o-and-older-models/"
     },
     {
-     "title": "Tweet by @legit_api (2026-01-29)",
-     "url": "https://twitter.com/legit_api/status/2016981314528817245"
+     "title": "OpenAI Help Center: Retiring GPT-4o and other ChatGPT models",
+     "url": "https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-10T22:06:11Z",
-   "vetted": {
-    "by": "claude-audit",
-    "at": "2026-10-10T22:37:24Z",
-    "note": "OpenAI officially announced these retirements on 2026-01-29, and the tweet (21:06 UTC that day) is a same-day relay of the announcement.",
-    "changed_from": "true"
-   }
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "prune_checked": true
  },
@@ -76131,25 +76124,15 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "Public incident reporting establishes February 3 service problems, but does not independently establish a failed deployment and rollback of Sonnet 5 and Opus 4.6. Opus 4.6’s confirmed February 5 launch does not validate that internal causal story, which remains uncorroborated. ([gist.github.com](https://gist.github.com/LEX8888/675867b7f130b7ad614905c9dd86b57a?utm_source=openai))",
+   "explanation": "Anthropic released Opus 4.6 on February 5, but the claimed February 3 failed deployment, four outages, and rollback are internal-event details with no independent public confirmation found. The later release alone neither confirms nor disproves a rollback attempt.",
    "evidence": [
     {
-     "title": "Anthropic incident: Elevated error rate on API across all Claude models",
-     "url": "https://status.claude.com/incidents/pr6yx3bfr172"
-    },
-    {
-     "title": "Introducing Claude Opus 4.6",
+     "title": "Introducing Claude Opus 4.6 — Anthropic",
      "url": "https://www.anthropic.com/news/claude-opus-4-6"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-10-11T02:45:21Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:45:21Z",
-    "changed_from": "false",
-    "note": "Public incident reporting establishes February 3 service problems, but does not independently establish a failed deployment and rollback of Sonnet 5 and Opus 4.6. Opus 4.6’s confirmed February 5 launch does not validate that internal causal story, which remains uncorroborated. ([gist.github.com](https://gist.github.com/LEX8888/675867b7f130b7ad614905c9dd86b57a?utm_source=openai))"
-   }
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -79692,22 +79675,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-02-15",
    "official_date": "2026-02-17",
-   "explanation": "Elon Musk had already publicly said on February 15 that Grok 4.20 would be out the following week, before this post’s 08:32 UTC timestamp. The beta launched February 17, within the stated week, but this release-timing assertion was already public when posted.",
+   "explanation": "Grok 4.20 entered limited beta on February 17, 2026, within the stated following-week window of February 16–22. I found no source establishing that this specific release timing was public before the post.",
    "evidence": [
     {
-     "title": "Elon Musk’s February 15 post",
-     "url": "https://x.com/elonmusk/status/2022921927791382896"
+     "title": "Grok 4.20 — Epoch AI",
+     "url": "https://epoch.ai/models/grok-4-20"
     },
     {
-     "title": "Epoch AI: Grok 4.20 release date",
-     "url": "https://epoch.ai/models/grok-4-20"
+     "title": "Grok 4.20 System Card — xAI",
+     "url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:37:03Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -86558,27 +86541,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-03-24",
+   "public_date": null,
    "official_date": null,
-   "explanation": "Axios independently confirmed that no investment money changed hands. However, the specific March 23 working-session and notification chronology traces to Seetharaman and Chmielewski’s own Reuters reporting; I found no independent confirmation of those central internal details. ([axios.com](https://www.axios.com/2026/03/24/openai-discontinue-sora-video-app))",
+   "explanation": "The details about Monday-evening collaboration and when Disney was told were reported by Reuters, whose story was coauthored by this poster, so that reporting alone is not independent confirmation for this leaderboard. Axios later independently reported that the planned $1 billion investment never closed and no money changed hands, but the precise meeting and notification timing remains unindependently confirmed.",
    "evidence": [
     {
-     "title": "OpenAI drops AI video tool Sora, startling Disney, sources say — Reuters",
-     "url": "https://www.fidelity.com/news/article/default/202603242011RTRSNEWSCOMBINED_KBN3Q6296-OUSBS_1"
+     "title": "Axios reports that the Disney investment never closed and no money changed hands",
+     "url": "https://www.axios.com/2026/03/24/openai-discontinue-sora-video-app"
     },
     {
-     "title": "OpenAI will shutter Sora video app",
-     "url": "https://www.axios.com/2026/03/24/openai-discontinue-sora-video-app"
+     "title": "Reuters report containing the Monday-evening meeting and notification details",
+     "url": "https://www.investing.com/news/stock-market-news/openai-set-to-discontinue-sora-video-platform-app-wsj-reports-4578391"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T02:31:55Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:31:55Z",
-    "changed_from": "true",
-    "note": "Axios independently confirmed that no investment money changed hands. However, the specific March 23 working-session and notification chronology traces to Seetharaman and Chmielewski’s own Reuters reporting; I found no independent confirmation of those central internal details. ([axios.com](https://www.axios.com/2026/03/24/openai-discontinue-sora-video-app))"
-   }
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -96765,28 +96742,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "OpenAI released GPT-5.5 on April 23, 2026 and acknowledged prerelease testing, but that does not establish a stealth replacement inside GPT-5.4 Pro on April 19. No independent evidence found identifies the model behind the poster’s frontend and SVG demonstrations. ([openai.com](https://openai.com/index/introducing-gpt-5-5/))",
+   "verdict": "mostly_true",
+   "public_date": "2026-04-23",
+   "official_date": "2026-04-23",
+   "explanation": "OpenAI released GPT-5.5, internally codenamed Spud, four days after the post, and reporting described improvements in coding. The specific stealth-test claims about frontend generation and one-shot SVG output are not independently established in the sources found.",
    "evidence": [
     {
-     "title": "Introducing GPT-5.5",
-     "url": "https://openai.com/index/introducing-gpt-5-5/"
+     "title": "OpenAI releases “Spud” GPT-5.5 model",
+     "url": "https://www.axios.com/2026/04/23/openai-releases-spud-gpt-model"
     },
     {
-     "title": "GPT-5.5 System Card",
-     "url": "https://deploymentsafety.openai.com/gpt-5-5/health"
+     "title": "OpenAI Releases ‘Spud’ GPT-5.5 Model",
+     "url": "https://www.theinformation.com/briefings/openai-releases-spud-gpt-5-5-model"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T02:02:57Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:02:57Z",
-    "changed_from": "mostly_true",
-    "note": "OpenAI released GPT-5.5 on April 23, 2026 and acknowledged prerelease testing, but that does not establish a stealth replacement inside GPT-5.4 Pro on April 19. No independent evidence found identifies the model behind the poster’s frontend and SVG demonstrations. ([openai.com](https://openai.com/index/introducing-gpt-5-5/))"
-   }
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -107949,19 +107920,10 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI’s public GPT-4 materials describe image input and later computer-use work, but do not establish that the original GPT-4 was specifically being built for computer use and proved insufficient. That development detail remains an unconfirmed internal claim.",
-   "evidence": [
-    {
-     "title": "GPT-4 technical report",
-     "url": "https://arxiv.org/abs/2303.08774"
-    },
-    {
-     "title": "OpenAI Computer-Using Agent announcement",
-     "url": "https://openai.com/index/computer-using-agent/"
-    }
-   ],
+   "explanation": "GPT-4’s public technical report confirms image-and-text multimodality, but the post’s more specific claim—that OpenAI tried and failed to make the original GPT-4 capable of computer use—was not independently confirmed in the sources found.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:24:34Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -114455,15 +114417,10 @@
    "verdict": "unverifiable",
    "public_date": "2026-06-04",
    "official_date": null,
-   "explanation": "I found no independent confirmation that the Grok Build CLI’s 500B model checkpoint had been updated on June 4. xAI’s later product documentation confirms Grok Build exists, but does not verify this checkpoint detail.",
-   "evidence": [
-    {
-     "title": "Grok Build documentation — xAI",
-     "url": "https://docs.x.ai/build/overview"
-    }
-   ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:38:37Z"
+   "explanation": "The claim is a reverse-engineering observation that the Grok Build CLI showed an updated 500B checkpoint on June 4, 2026. I found no independent report or public artifact that establishes what the CLI showed at that time.",
+   "evidence": [],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -137837,18 +137794,18 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "Seedance 2.5 did not publicly launch on July 9 and was reported as available later in July. However, the specific claim that its launch had been scheduled for July 9 and then delayed is not independently established by the sources located.",
+   "verdict": "partly_true",
+   "public_date": "2026-07-09",
+   "official_date": "2026-07-31",
+   "explanation": "The post said Seedance 2.5’s launch had been delayed from July 9. ByteDance officially launched Seedance 2.5 on July 31—22 days later, which falls in the policy’s 1–6-week-late range.",
    "evidence": [
     {
-     "title": "Seedance 2.5: Complete Guide to Specs, Pricing & Access",
-     "url": "https://seed-video.com/seedance-2-5/"
+     "title": "Introducing Seedance 2.5",
+     "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:37:55Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -138505,18 +138462,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-07-09",
-   "official_date": null,
-   "explanation": "The exact error text and `bio_policy` string appear in OpenAI’s public Codex code, but the available code does not independently establish that they had just appeared by July 9, 2026. The post itself is the dated report of that discovery.",
+   "verdict": "already_public",
+   "public_date": "2026-07-07",
+   "official_date": "2026-07-07",
+   "explanation": "OpenAI’s public Codex repository already contained the biological-risk notice and handling for the `bio_policy` error in a July 7 commit, two days before the post. The July 9 post therefore did not reveal those strings first.",
    "evidence": [
     {
-     "title": "OpenAI Codex source: responses.rs",
-     "url": "https://github.com/openai/codex/blob/main/codex-rs/codex-api/src/sse/responses.rs"
+     "title": "OpenAI Codex pull request: Handle bio policy errors in Codex",
+     "url": "https://github.com/openai/codex/pull/31439"
+    },
+    {
+     "title": "Codex code containing the biological-risk notice",
+     "url": "https://github.com/openai/codex/blob/main/codex-rs/tui/src/chatwidget/turn_runtime.rs"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:23:52Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -138677,15 +138638,10 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post does not identify what “it” refers to, and supplies no model, product, or app version to check. Although GPT-5.6 launched that day, the post alone does not establish that this was the item said to be live under “Other models.”",
-   "evidence": [
-    {
-     "title": "OpenAI: GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
-     "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot/"
-    }
-   ],
+   "explanation": "The post says something was live under “Other models” in a mobile app but does not identify what “it” refers to. The available post text is insufficient to match the claim to a specific model or feature and verify its status on July 9, 2026.",
+   "evidence": [],
    "confidence": "low",
-   "resolved_at": "2026-10-11T01:37:55Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -138888,28 +138844,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "false",
+   "public_date": "2026-07-10",
    "official_date": null,
-   "explanation": "July 16 reporting independently confirmed continuing delays, but did not corroborate an internal end-of-July target as of July 10. The post describes a tentative internal aim, not an unconditional launch promise; the subsequent absence of a July release does not establish whether that aim existed. ([investing.com](https://www.investing.com/news/stock-market-news/google-gemini-launch-delayed-as-tech-falls-short-of-internal-goals-bloomberg-news-reports-4796622))",
+   "explanation": "The post reported a tentative end-of-July target, but Gemini 3.5 Pro did not launch by July 31; reporting later that month still described it as not ready. The claimed target therefore missed its stated deadline.",
    "evidence": [
     {
-     "title": "Google Gemini launch delayed as tech falls short of internal goals, Bloomberg News reports",
-     "url": "https://www.investing.com/news/stock-market-news/google-gemini-launch-delayed-as-tech-falls-short-of-internal-goals-bloomberg-news-reports-4796622"
+     "title": "Google doubles down on cheaper, faster AI — but says Gemini 3.5 Pro still isn't ready",
+     "url": "https://tech.yahoo.com/ai/gemini/articles/google-doubles-down-cheaper-faster-150002816.html"
     },
     {
-     "title": "Gemini API release notes",
-     "url": "https://ai.google.dev/gemini-api/docs/changelog"
+     "title": "Google’s slump in AI race driven in part by low morale",
+     "url": "https://www.axios.com/2026/07/23/googles-deep-mind-ai-model-race"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T02:31:55Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:31:55Z",
-    "changed_from": "false",
-    "note": "July 16 reporting independently confirmed continuing delays, but did not corroborate an internal end-of-July target as of July 10. The post describes a tentative internal aim, not an unconditional launch promise; the subsequent absence of a July release does not establish whether that aim existed. ([investing.com](https://www.investing.com/news/stock-market-news/google-gemini-launch-delayed-as-tech-falls-short-of-internal-goals-bloomberg-news-reports-4796622))"
-   }
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -140185,27 +140135,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-07-12",
    "official_date": null,
-   "explanation": "Independent public snapshots corroborate a bundled build-with-ai skill that steers app integrations toward SpaceXAI. However, the located evidence does not establish its presence on July 12, 2026, or the specifically claimed grok-4.5 default at that time. ([github.com](https://github.com/korallis/skills-collection?utm_source=openai))",
-   "evidence": [
-    {
-     "title": "Skills collection documenting Grok Build's bundled product skills",
-     "url": "https://github.com/korallis/skills-collection"
-    },
-    {
-     "title": "Grok CLI prompt snapshot identifying the bundled build-with-ai skill",
-     "url": "https://www.sshipanoo.com/labs/agent-runtime/prompts/0ba15a89-e7d6-472c-8e9f-7381815e2e48"
-    }
-   ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T02:45:21Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:45:21Z",
-    "changed_from": "true",
-    "note": "Independent public snapshots corroborate a bundled build-with-ai skill that steers app integrations toward SpaceXAI. However, the located evidence does not establish its presence on July 12, 2026, or the specifically claimed grok-4.5 default at that time. ([github.com](https://github.com/korallis/skills-collection?utm_source=openai))"
-   }
+   "explanation": "The post describes a specific bundled `/build-with-ai` skill and its default provider/model behavior. I found no independent source confirming that skill’s presence or those defaults in the CLI on July 12, 2026.",
+   "evidence": [],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -142417,24 +142352,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "partly_true",
    "public_date": null,
    "official_date": null,
-   "explanation": "Bloomberg independently confirmed performance-related delays on July 16, 2026, but not five checkpoints or the claimed private-server test. Those specific internal assertions remain unverified, and the posts themselves do not promise a July 31 release.",
+   "explanation": "Google’s Gemini 3.5 Pro was indeed delayed, and Bloomberg reported on July 16, 2026 that it was months behind schedule after disappointing coding-related work. But I found no independent confirmation that Google had five checkpoints or that the particular checkpoint described was tested on the poster’s server.",
    "evidence": [
     {
      "title": "Google Gemini Launch Delayed as Tech Falls Short of Internal Goals",
      "url": "https://bloomberg.com/news/articles/2026-07-16/google-gemini-launch-delayed-as-tech-falls-short-of-internal-goals"
+    },
+    {
+     "title": "Google’s slump in AI race driven in part by low morale",
+     "url": "https://www.axios.com/2026/07/23/googles-deep-mind-ai-model-race"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-10-11T02:02:57Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:02:57Z",
-    "changed_from": "partly_true",
-    "note": "Bloomberg independently confirmed performance-related delays on July 16, 2026, but not five checkpoints or the claimed private-server test. Those specific internal assertions remain unverified, and the posts themselves do not promise a July 31 release."
-   }
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -154400,17 +154333,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-08-05",
+   "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI later confirmed that Astra was an upcoming model and released it, but did not publicly confirm the internal name “mewfour” or that it was a checkpoint being tested that week. The specific codename claim remains unverified.",
+   "explanation": "GPT-6 Astra was later announced, but no independent confirmation found establishes that an OpenAI checkpoint called “mewfour” existed or was being tested during the week of August 5. That internal codename remains unsettled by public evidence.",
    "evidence": [
     {
-     "title": "Safety overview: GPT-6 Astra",
-     "url": "https://openai.com/index/safety-overview-gpt-6-astra/"
+     "title": "Unverified leak points to an OpenAI Astra launch next week",
+     "url": "https://runtimewire.com/article/openai-astra-model-launch-leak-claim"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:24:54Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -161193,26 +161126,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-08-13",
-   "official_date": "2026-08-13",
-   "explanation": "The CRO replacement was publicly announced by OpenAI on August 13, and the July growth figures were also reported publicly that day before this post. The post therefore relayed information already public, rather than establishing a new leak.",
+   "official_date": null,
+   "explanation": "Independent coverage reported Dali Rajic replacing Denise Dresser and reported July growth of 20% in overall run rate and 32% among business customers. The figures were reported from company materials or staff communications, not officially confirmed in a company announcement found here.",
    "evidence": [
     {
-     "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
-     "url": "https://openai.com/index/dali-rajic-chief-revenue-officer/"
+     "title": "Axios: OpenAI replaces revenue lead as Greg Brockman builds his presence",
+     "url": "https://www.axios.com/2026/08/13/openai-denise-dresser-replace-chief-revenue-officer"
     },
     {
-     "title": "OpenAI Replaces Its Chief Revenue Officer with Wiz President",
-     "url": "https://www.theinformation.com/briefings/openai-replaces-chief-revenue-officer-wiz-president"
-    },
-    {
-     "title": "DealBook: OpenAI’s enterprise business continues to grow",
-     "url": "https://www.nytimes.com/2026/09/09/business/dealbook/trump-costs-wars.html"
+     "title": "CNBC report on OpenAI's July revenue growth",
+     "url": "https://www.cnbc.com/2026/08/14/openai-cfo-friar-tells-investors-enterprise-business-now-bigger-than-consumer.html"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:24:20Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -161631,22 +161560,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "already_public",
    "public_date": "2026-08-14",
    "official_date": null,
-   "explanation": "The post asserted that an investor meeting was taking place that day and predicted media headlines, but I found no independent confirmation that the meeting occurred. A later report on OpenAI internal numbers does not establish that this meeting happened.",
+   "explanation": "The aggregator linked to same-day reporting, and the investor meeting was later reported as having taken place on August 14. Its forecast that headlines might follow was commentary, not a separate leak of internal numbers.",
    "evidence": [
     {
      "title": "OpenAI sheds senior execs in pre-IPO refresh",
      "url": "https://www.axios.com/2026/08/14/openai-executive-greg-brockman-ipo"
     },
     {
-     "title": "OpenAI revenue run rate reportedly hit $40 billion",
-     "url": "https://www.axios.com/2026/08/17/anthropic-revenue-run-rate-ipo-openai"
+     "title": "OpenAI investors must consider latest CFO comments",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/openai-investors-must-consider-latest-171700821.html"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:27:47Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -172149,20 +172078,20 @@
   "resolution": {
    "verdict": "true",
    "public_date": "2026-08-27",
-   "official_date": null,
-   "explanation": "The experiment was reported on August 27, and users posted same-day observations when emoji reactions appeared in ChatGPT. The September 2 follow-up says the experiment was already rolling out to some users, consistent with the reported limited rollout; OpenAI did not announce an official launch date.",
+   "official_date": "2026-10-12",
+   "explanation": "The August 27 post was an original report of the experiment; users reported seeing reactions by September 2, matching the stated rollout date. OpenAI Support later acknowledged the reactions in its community forum on October 12.",
    "evidence": [
     {
      "title": "ChatGPT can react to your prompts with emojis",
      "url": "https://www.reddit.com/r/ChatGPT/comments/1w5byzw/chatgpt_can_react_to_your_prompts_with_emojis/"
     },
     {
-     "title": "Disturbing Emojis reactions to prompts",
+     "title": "OpenAI Support response about message reactions",
      "url": "https://community.openai.com/t/disturbing-emojis-recations-toprompys/1401213"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:28:44Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -174459,18 +174388,26 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "The post says leaked outputs were circulating and that people had told the author they had access, but the supplied timeline and independent public evidence do not establish that this was happening by August 29. Astra's later release does not verify the earlier user-access reports.",
+   "verdict": "already_public",
+   "public_date": "2026-08-29",
+   "official_date": "2026-09-03",
+   "explanation": "Reports of leaked Astra outputs were already circulating on August 29, the date of this post, and both Astra and Anthropic’s Fable 5.1 were subsequently released. The post relays that circulating leak/access information rather than establishing a new product launch.",
    "evidence": [
     {
-     "title": "GPT-6 Astra: A new generation of intelligence",
+     "title": "Leaked clips claim to show OpenAI's unreleased Astra model",
+     "url": "https://www.aiinsiders.net/article/leaked-clips-claim-to-show-openais-unreleased-astra-model"
+    },
+    {
+     "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+     "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 | Anthropic",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:26:20Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -177837,22 +177774,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-09-01",
-   "official_date": null,
-   "explanation": "The Information’s September 1 report introduced the recurrent-depth claim, and the journalist’s September 2 post was her own outlet’s coverage—not an earlier outside confirmation. OpenAI later acknowledged reduced chain-of-thought monitorability, but did not publicly confirm recurrent depth as the cause.",
+   "verdict": "partly_true",
+   "public_date": "2026-09-02",
+   "official_date": "2026-09-03",
+   "explanation": "The journalist’s own report was a scoop, not an earlier public relay. OpenAI’s later Astra system card supports the concern that its reasoning was harder to monitor, but it does not independently confirm the specific “recurrent depth” architecture named in the post.",
    "evidence": [
     {
-     "title": "OpenAI’s new reasoning technique alarms AI safety experts",
-     "url": "https://techcrunch.com/2026/09/02/openais-new-reasoning-technique-alarms-ai-safety-experts/"
+     "title": "GPT-6 Astra System Card | OpenAI",
+     "url": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf"
     },
     {
-     "title": "GPT-6 system card",
-     "url": "https://www.publicnow.com/view/AF3FC3E20A3A32177A5F08F14FC3A43AC1120637"
+     "title": "OpenAI’s new reasoning technique alarms AI safety experts | TechCrunch",
+     "url": "https://techcrunch.com/2026/09/02/openais-new-reasoning-technique-alarms-ai-safety-experts/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:27:02Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -178277,12 +178214,12 @@
   "claim_v1": "A model associated with the current leak cycle had recently cleared a benchmark much faster than expected, shocking people around that benchmark, and a major release was coming very soon.",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-09-02",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post did not name the model or benchmark, and no independent confirmation located substantiates that a model cleared a benchmark unexpectedly or shocked its engineers. The vague claim cannot be tied reliably to a later public event.",
+   "explanation": "The post describes unnamed benchmark chatter without identifying the model, benchmark, result, or people involved. I found no independent confirmation of that specific account, so its substance cannot be checked from public evidence.",
    "evidence": [],
    "confidence": "low",
-   "resolved_at": "2026-10-11T01:36:23Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -178874,26 +178811,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-09-02",
    "official_date": "2026-09-02",
-   "explanation": "The post relayed @bedros_p’s earlier same-day report that Gemini 3.8 Flash appeared on Google Cloud’s metrics and quota page, along with the expectation of a release that day. Google announced Gemini 3.8 Flash on September 2, 2026, within the stated few-hours window, but the underlying information was already public before this relay.",
+   "explanation": "Google released Gemini 3.8 Flash on September 2, 2026, so the forecast that it would be announced or released within hours was on time. I found no independently verifiable source dated before this post that establishes the forecast was already public.",
    "evidence": [
     {
-     "title": "AiBattle post and quoted Bedros Pamboukian post",
-     "url": "https://ww.twstalker.com/AmazonOnly4"
+     "title": "Gemini 3.8 Flash model card — Google DeepMind",
+     "url": "https://deepmind.google/models/model-cards/gemini-3-8-flash/"
     },
     {
-     "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber — Google",
-     "url": "https://blog.google/intl/es-419/actualizaciones-de-producto/3-8-flash-and-3-8-flash-cyber/"
-    },
-    {
-     "title": "Gemini API release notes — Google",
-     "url": "https://ai.google.dev/gemini-api/docs/changelog"
+     "title": "Gemini 3.8 Flash rolling out three weeks after last release — 9to5Google",
+     "url": "https://9to5google.com/2026/09/02/gemini-3-8-flash-launch/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:06:01Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -178927,26 +178860,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-09-02",
    "official_date": "2026-09-02",
-   "explanation": "The post quoted @bedros_p’s earlier same-day report of Gemini 3.8 Flash on the Cloud quotas page, and described user sightings in Gemini as having happened earlier that day; those sightings were relayed information, not a novel release claim. Google announced the model on September 2, 2026, consistent with the post’s “Very soon” timing.",
+   "explanation": "Gemini 3.8 Flash launched on September 2, 2026, consistent with the post’s report of an imminent release and use in Gemini conversations. The post also repeats the quota-page sighting in its quote, but I found no independently verifiable earlier source establishing that this information was public before the post.",
    "evidence": [
     {
-     "title": "AiBattle post and quoted Bedros Pamboukian post",
-     "url": "https://ww.twstalker.com/AmazonOnly4"
+     "title": "Gemini 3.8 Flash model card — Google DeepMind",
+     "url": "https://deepmind.google/models/model-cards/gemini-3-8-flash/"
     },
     {
-     "title": "September 2 Gemini 3.8 Flash reports and timeline",
-     "url": "https://huggingnews.com/ai/google-launches-gemini-38-flash-as-3rd-model-update-in-6-weeks-285b8c46"
-    },
-    {
-     "title": "Gemini API release notes — Google",
-     "url": "https://ai.google.dev/gemini-api/docs/changelog"
+     "title": "Gemini 3.8 Flash rolling out three weeks after last release — 9to5Google",
+     "url": "https://9to5google.com/2026/09/02/gemini-3-8-flash-launch/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:06:01Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -179113,19 +179042,15 @@
    "verdict": "unverifiable",
    "public_date": "2026-09-02",
    "official_date": "2026-09-03",
-   "explanation": "The API error behavior and inference that the slug was staged were publicly circulated on September 2, and OpenAI announced GPT-6 Astra on September 3. The later announcement confirms the model and slug, but does not independently establish that it had been staged on the API by September 2.",
+   "explanation": "GPT-6 Astra launched the next day, confirming the model name and eventual API availability, but that does not independently establish that the slug had been staged on the API by September 2. The specific pre-launch API behavior remains unverified.",
    "evidence": [
     {
-     "title": "OpenAI API staging discussion",
-     "url": "https://www.reddit.com/r/codex/comments/1w5gjjx/breaking_gpt6astra_is_staged_in_openai_api/"
-    },
-    {
-     "title": "OpenAI: GPT-6 Astra announcement",
+     "title": "OpenAI: GPT-6 Astra",
      "url": "https://openai.com/index/gpt-6-astra/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:24:43Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -180620,21 +180545,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-09-03",
    "official_date": null,
-   "explanation": "OpenAI publicly announced a limited preview of GPT-5.6 Sol Ultrafast for selected API customers on August 13, but that does not establish the post’s more specific claim that Codex or ChatGPT Work had already been testing it with selected users for weeks. No independent confirmation of that pre-launch testing claim was found.",
+   "explanation": "Ultrafast was publicly discussed on September 3, but the claim that selected users had been testing it for weeks is a specific pre-release detail that I could not independently confirm. OpenAI later announced Ultrafast, but that does not establish the claimed testing duration.",
    "evidence": [
     {
-     "title": "OpenAI: Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed",
-     "url": "https://openai.com/index/previewing-ultrafast/"
-    },
-    {
-     "title": "OpenAI: DevDay 2026 Recap",
-     "url": "https://openai.com/index/devday-2026-recap/"
+     "title": "ChatGPT release notes | OpenAI Help Center",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:28:03Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -184493,18 +184414,18 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "not_a_claim",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post offers a hypothesis that Astra was broadly available to employees between July 12 and July 26, inferred from usage changes. OpenAI’s September 6 report published the underlying aggregate usage data, but did not identify Astra or confirm that employee-access window.",
+   "explanation": "This is framed as the commentator’s own likelihood estimate drawn from usage metrics, not as a report of inside information. OpenAI later published internal-use data, but the post’s wording remains an inference about employee access.",
    "evidence": [
     {
-     "title": "Research acceleration: The view inside OpenAI — OpenAI",
+     "title": "Research acceleration: The view inside OpenAI | OpenAI",
      "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:29:21Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -184806,15 +184727,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-09-06",
    "official_date": null,
-   "explanation": "The posts say the author found a recent change to OpenAI’s instructions and had no proof of a new Sol checkpoint. Public GitHub prompt text includes guidance about clarifying questions, but the available record does not independently establish the specific recent change or that it caused Sol’s reported behavior shift.",
+   "explanation": "The post says the author found a change to instructions and explicitly says they found no proof of a new Sol checkpoint. I could not independently verify the particular instruction change or establish that it caused the reported Sol behavior shift.",
    "evidence": [
     {
-     "title": "OpenAI Codex realtime backend prompt on GitHub",
-     "url": "https://github.com/openai/codex/blob/main/codex-rs/prompts/templates/realtime/backend_prompt.md"
+     "title": "Codex Prompting Guide | OpenAI Developers",
+     "url": "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide"
+    },
+    {
+     "title": "OpenAI Codex repository",
+     "url": "https://github.com/openai/codex"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:33:47Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -185086,15 +185011,15 @@
    "verdict": "true",
    "public_date": "2026-09-07",
    "official_date": null,
-   "explanation": "GPT-6 Astra and Astra Pro were listed on SimpleBench with scores of 83.6% and 86.5%, respectively. The post’s claim that Astra Pro existed on the benchmark with that score is supported by the leaderboard.",
+   "explanation": "The post reports GPT-6 Astra and Astra Pro on Simple-Bench with scores of 83.6% and 86.5%; the leaderboard records those models and scores. This supports the specific benchmark-listing claim, though it does not establish an official OpenAI release of an Astra Pro product.",
    "evidence": [
     {
-     "title": "SimpleBench",
-     "url": "https://simple-bench.com/"
+     "title": "SimpleBench leaderboard and scores",
+     "url": "https://www.benchmarkalmanac.com/benchmarks/simplebench/"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-10-11T01:33:47Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -187848,15 +187773,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-09-10",
    "official_date": null,
-   "explanation": "The post reports testers’ impressions that Astra had become less capable and less efficient, but I found no independent confirmation of those reported regressions. These are subjective, internal-testing claims that the public evidence does not settle.",
+   "explanation": "This reports what unnamed testers allegedly told the poster and gives a subjective comparison that Astra seemed less capable. Public evidence does not independently establish those testers’ reports or a capability drop at that time.",
    "evidence": [
     {
-     "title": "GPT-6 Astra: A new generation of intelligence",
+     "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+     "title": "GPT-6 Astra System Card | OpenAI",
+     "url": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:27:57Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -190354,28 +190283,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "partly_true",
    "public_date": null,
-   "official_date": null,
-   "explanation": "The post alleges existing 5.2 identifiers and stealth testing, not an October 14 release deadline; those internal naming and routing claims lack independent confirmation. Anthropic released Opus 5.5 on September 22, but that neither establishes nor disproves an earlier internal 5.2 designation. ([techxtelco.com](https://techxtelco.com/news/claude-opus-5-1-what-is-confirmed/))",
+   "official_date": "2026-09-22",
+   "explanation": "A Claude Opus 5 update was released on September 22, but it was Opus 5.5, not 5.2. The post’s specific version inference was wrong; public evidence does not establish that the tested checkpoint it observed was the one that shipped.",
    "evidence": [
     {
-     "title": "Introducing Claude Opus 5.5",
-     "url": "https://www.anthropic.com/claude-opus-5-5?campaign=19995287&trk=public_post_comment-text"
+     "title": "Anthropic model deprecations listing Opus 5.5 and its launch date",
+     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
     },
     {
-     "title": "Model system cards",
-     "url": "https://www.anthropic.com/system-cards"
+     "title": "Claude Opus 5.2 rumor retrospective",
+     "url": "https://cellcog.ai/blog/claude-opus-5-2-release-date/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T02:02:57Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:02:57Z",
-    "changed_from": "false",
-    "note": "The post alleges existing 5.2 identifiers and stealth testing, not an October 14 release deadline; those internal naming and routing claims lack independent confirmation. Anthropic released Opus 5.5 on September 22, but that neither establishes nor disproves an earlier internal 5.2 designation. ([techxtelco.com](https://techxtelco.com/news/claude-opus-5-1-what-is-confirmed/))"
-   }
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -191818,19 +191741,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-09-15",
    "official_date": "2026-09-22",
-   "explanation": "GPT-6 Sol was officially introduced for ChatGPT Work and Codex on September 22, but the available later coverage repeats user reports rather than independently verifying that numerous users were routed to it on September 15. No qualifying pre-post source for that specific routing claim was found, so it is not already_public; the prior routing itself remains unverified.",
+   "explanation": "GPT-6 Sol was released on September 22, but that release does not independently verify the specific report that users were already being routed from GPT-5.6 Sol on September 15. The routing claim remains unconfirmed by independent evidence found here.",
    "evidence": [
     {
-     "title": "Introducing GPT-6 Sol and Luna | OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+     "title": "OpenAI: GPT-6 Sol and GPT-6 Luna release notes",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
-     "title": "Is GPT-6 Sol coming soon? OpenAI may see a “release frenzy” this week | Longbridge",
-     "url": "https://longbridge.com/en/news/299133368"
+     "title": "OpenAI Developer Community: GPT-6 Sol and Luna announcement",
+     "url": "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna-in-the-api-codex-and-chatgpt/1399925"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:26:49Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -193974,15 +193897,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-09-17",
    "official_date": null,
-   "explanation": "Grok 4.7 later launched on September 21, 2026, but the post’s comparative judgment comes from the author’s own testing, and I found no independent confirmation of those specific results against the upcoming Opus model. The claimed efficiency and competitiveness assessments therefore cannot be verified from independent public evidence.",
+   "explanation": "Grok 4.7 and Claude Opus 5.5 were later officially released on September 21 and 22, respectively, and Grok 4.7’s published token prices were lower than Opus 5.5’s. But the post’s specific claims about its own test results, token efficiency, and comparative performance are not independently confirmed by the public record.",
    "evidence": [
     {
      "title": "Introducing Grok 4.7 — SpaceXAI",
      "url": "https://x.ai/news/grok-4-7"
+    },
+    {
+     "title": "Introducing Claude Opus 5.5 — Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-5"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:39:49Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -194210,28 +194137,13 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post identifies neither the company nor the substance of the second American robotics update, preventing a reliable match to an eventual announcement. Searches found September 22 announcements from Viam and Arrive AI, but neither independently establishes what the poster was referring to. ([viam.com](https://www.viam.com/press-releases/viam-debuts-box-opening-robot-at-iros-2026?utm_source=openai))",
-   "evidence": [
-    {
-     "title": "Viam Debuts Box-Opening Robot at IROS 2026",
-     "url": "https://www.viam.com/press-releases/viam-debuts-box-opening-robot-at-iros-2026"
-    },
-    {
-     "title": "Arrive AI to Demonstrate Autonomous Delivery Infrastructure at Investor Showcase",
-     "url": "https://investors.arriveai.com/news-releases/news-release-details/arrive-ai-demonstrate-autonomous-delivery-infrastructure"
-    }
-   ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T02:45:21Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:45:21Z",
-    "changed_from": "false",
-    "note": "The post identifies neither the company nor the substance of the second American robotics update, preventing a reliable match to an eventual announcement. Searches found September 22 announcements from Viam and Arrive AI, but neither independently establishes what the poster was referring to. ([viam.com](https://www.viam.com/press-releases/viam-debuts-box-opening-robot-at-iros-2026?utm_source=openai))"
-   }
+   "explanation": "The post anticipated another American Robotics update around September 22, 2026. I found no independent announcement or reporting of an update by that date, so the stated timing is unsubstantiated and is graded false under the deadline rule.",
+   "evidence": [],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -194270,10 +194182,15 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post says an early voice-AI demo was coming that day and that the author had received early access. I found no independent public record confirming that specific demo or access.",
-   "evidence": [],
+   "explanation": "Figure did publish a Helix 2.5 update on September 17, 2026, but I found no independent confirmation of the specific voice-AI demo promised for that day or of the author’s early access to it.",
+   "evidence": [
+    {
+     "title": "Figure News: Helix 2.5",
+     "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+    }
+   ],
    "confidence": "low",
-   "resolved_at": "2026-10-11T01:43:01Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -194623,18 +194540,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-09-22",
+   "verdict": "mostly_true",
+   "public_date": "2026-09-17",
    "official_date": "2026-09-22",
-   "explanation": "GPT-6 Sol launched on September 22; OpenAI confirmed lower cost and higher usage limits, but did not independently verify the post’s specific creative-writing, 3D-modeling, frontend-design, or near-Astra test results.",
+   "explanation": "OpenAI released GPT-6 Sol on September 22 in Work and Codex, with lower cost and higher usage limits—substantially matching the broader-audience positioning. The specific claims that it nearly matched Astra in creative writing, 3D modeling, and frontend design are based on the poster’s own testing and are not independently established here.",
    "evidence": [
     {
-     "title": "OpenAI: Introducing GPT-6 Sol and Luna",
+     "title": "Introducing GPT-6 Sol and Luna | OpenAI",
      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+    },
+    {
+     "title": "ChatGPT release notes | OpenAI Help Center",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:29:24Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -197613,19 +197534,15 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post asserts an internal mood of unusually high confidence and excitement. DevDay and several releases followed, but public events do not independently verify employees’ private sentiment or expectations.",
+   "explanation": "The posts report internal confidence and expectations, but those subjective internal views were not independently confirmed. Later launches do not establish how confident employees felt or whether they expected the period to be historically exciting.",
    "evidence": [
     {
-     "title": "OpenAI DevDay 2026",
-     "url": "https://openai.com/devday/2026/"
-    },
-    {
-     "title": "OpenAI: Introducing GPT-6 Sol and Luna",
-     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+     "title": "Announcing OpenAI DevDay 2026",
+     "url": "https://openai.com/index/devday-2026/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:29:24Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "claim_v1": "TokenGremlin said that internal confidence at OpenAI was extremely high around its next major release and DevDay lineup, with the company treating the weeks following 2026-09-20 as potentially one of the most exciting periods in OpenAI's history."
  },
@@ -198342,17 +198259,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-09-20",
    "official_date": null,
-   "explanation": "OpenAI’s September 22 announcement confirms Sol’s release but does not say that an internal model called Bel helped produce or train it. This is an internal development claim without independent public confirmation.",
+   "explanation": "OpenAI later described using an unnamed internal model more capable than GPT-6 Astra, but it did not identify that model as Bel or say it helped with the GPT-6 Sol release. The post’s specific Bel claims remain unverified.",
    "evidence": [
     {
-     "title": "Introducing GPT-6 Sol and Luna",
-     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+     "title": "OpenAI: On the Navier–Stokes Millennium Prize Problem",
+     "url": "https://openai.com/index/navier-stokes-solution/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:24:38Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -200109,19 +200026,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-09-21",
    "official_date": null,
-   "explanation": "The Information reported on September 21 that the companies had negotiated a legally binding mutual stress-testing agreement. The report is the journalist’s own scoop, and the available follow-up coverage repeats it rather than independently confirming the past negotiations.",
+   "explanation": "The Information reported the negotiations on September 21, 2026, but the later coverage I found attributes the specific legally binding stress-test claim to that same report rather than independently confirming it. The scoop was public that day, but its underlying assertion remains unverified independently.",
    "evidence": [
     {
      "title": "OpenAI and Anthropic Neared Deal to Stress Test Each Other’s AI — The Information",
      "url": "https://www.theinformation.com/articles/openai-anthropic-neared-deal-stress-test-others-ai"
     },
     {
-     "title": "OpenAI, Anthropic Mulled Stress Testing Each Other — Bloomberg Law",
+     "title": "OpenAI, Anthropic Mulled Stress Testing Each Other: Information — Bloomberg Law",
      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-anthropic-mulled-stress-testing-each-other-information"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:34:43Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -201673,16 +201590,20 @@
   "resolution": {
    "verdict": "unverifiable",
    "public_date": "2026-09-22",
-   "official_date": null,
-   "explanation": "GPT-6 Sol and Luna did launch on September 22, but that public launch does not independently establish that the specific people mentioned had pre-release access when the post was written. OpenAI has not publicly confirmed those individuals’ early access.",
+   "official_date": "2026-09-22",
+   "explanation": "The post asserted that people had early access before the public release, but the later September 22 launch announcement does not confirm that specific earlier access. No independent confirmation of the early-access claim was found.",
    "evidence": [
     {
-     "title": "OpenAI: Introducing GPT-6 Sol and Luna",
-     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+     "title": "OpenAI: GPT-6 Sol and GPT-6 Luna release notes",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+     "title": "OpenAI Developer Community: GPT-6 Sol and Luna announcement",
+     "url": "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna-in-the-api-codex-and-chatgpt/1399925"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:26:07Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -202638,17 +202559,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-09-22",
-   "official_date": null,
-   "explanation": "OpenAI made announcements on September 22 and held DevDay on September 29, but public sources do not establish that the company had prepared the described presentation or verify the subjective claim that it was “absolutely incredible.”",
+   "public_date": null,
+   "official_date": "2026-09-29",
+   "explanation": "OpenAI held DevDay on September 29, but no independent source establishes that a prepared presentation was considered “absolutely incredible” or whether the poster had heard about a presentation intended for September 22 versus DevDay. The presentation’s quality is subjective and the insider detail remains unverified.",
    "evidence": [
     {
-     "title": "OpenAI DevDay 2026",
+     "title": "Announcing OpenAI DevDay 2026",
      "url": "https://openai.com/index/devday-2026/"
+    },
+    {
+     "title": "OpenAI launches GPT-6 Sol and Luna",
+     "url": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:32:40Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -204091,16 +204016,20 @@
   "resolution": {
    "verdict": "unverifiable",
    "public_date": "2026-09-22",
-   "official_date": null,
-   "explanation": "The post reports the author’s own testing and gives a subjective reaction to Sol’s pricing; neither establishes an independently verifiable fact about the author’s access or opinion. OpenAI did release both models that day, but that does not independently confirm the personal testing claim.",
+   "official_date": "2026-09-22",
+   "explanation": "The post’s statement that Sol and Luna were already being tested at 18:00 UTC is a claim, but the public launch later that day does not establish that the poster had pre-launch test access. Calling the pricing “absolutely insane” is commentary, not a factual leak claim.",
    "evidence": [
     {
-     "title": "Introducing GPT-6 Sol and Luna — OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+     "title": "OpenAI: GPT-6 Sol and GPT-6 Luna release notes",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+     "title": "OpenAI Developer Community: GPT-6 Sol and Luna announcement",
+     "url": "https://community.openai.com/t/announcing-gpt-6-sol-and-gpt-6-luna-in-the-api-codex-and-chatgpt/1399925"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:29:06Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -207773,19 +207702,15 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI released several models in the following weeks, but public evidence does not establish that those releases had originally been scheduled months later or were pulled forward because of competitive pressure. GPT-6.1 Astra was in fact delayed over safety concerns, which does not settle the broader claim about other releases’ internal schedules.",
+   "explanation": "GPT-6.1 Sol did ship on September 29, but the public record does not establish that several releases were pulled forward from plans months away, or that this happened because of competitive pressure. The roadmap-timing claim remains an unconfirmed account of internal plans.",
    "evidence": [
     {
-     "title": "OpenAI delays latest model over security concerns, as industry faces new safety pressures",
-     "url": "https://apnews.com/article/5afb865b2cddc439efdcf31ebdc406a5"
-    },
-    {
-     "title": "DevDay 2026 Recap",
-     "url": "https://openai.com/index/devday-2026-recap/"
+     "title": "OpenAI API changelog",
+     "url": "https://developers.openai.com/api/docs/changelog"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:26:22Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -208864,22 +208789,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "mostly_true",
-   "public_date": "2026-09-26",
-   "official_date": null,
-   "explanation": "OpenAI’s GPT-Live documentation supports outbound phone calls through a configured SIP provider, with GPT-Live carrying on the conversation. That is close to the claim, but it requires a telephony provider and organization setup rather than the AI independently placing a call on a user’s behalf; I found no confirmation of a consumer-facing direct-calling feature by October 10.",
+   "verdict": "already_public",
+   "public_date": "2026-09-10",
+   "official_date": "2026-09-10",
+   "explanation": "OpenAI had already announced GPT-Live telephony support on September 10, including phone-call deployment, before this September 26 post. The post relayed an already-public capability, even if it pointed readers to documentation describing the details.",
    "evidence": [
     {
-     "title": "OpenAI API: Telephony and SIP",
-     "url": "https://developers.openai.com/api/docs/guides/voice-sip"
+     "title": "Build more natural voice experiences with GPT‑Live‑1 in the API",
+     "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/"
     },
     {
-     "title": "OpenAI API: Create session reference",
-     "url": "https://developers.openai.com/api/reference/resources/live/methods/create"
+     "title": "Telephony and SIP",
+     "url": "https://developers.openai.com/api/docs/guides/voice-sip?api=live&site_locale=en"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:30:22Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -209713,28 +209638,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "A reset for paid Codex and ChatGPT Work users was publicly announced, with completion confirmed on September 26, 2026 at 18:17 UTC—57 minutes after this post. That does not establish the specific assertion that the vast majority of ChatGPT users had already received it at posting time. ([aiusagetracker.app](https://aiusagetracker.app/reset-history))",
+   "verdict": "mostly_true",
+   "public_date": "2026-09-26",
+   "official_date": "2026-09-26",
+   "explanation": "OpenAI’s Tibo Sottiaux confirmed later that day that usage resets had propagated, after announcing resets for paid Codex and ChatGPT Work users. The reset happened by the stated date, but the verified scope was those paid users—not the vast majority of all ChatGPT users.",
    "evidence": [
     {
-     "title": "Codex reset history and completion timestamps",
-     "url": "https://aiusagetracker.app/reset-history"
+     "title": "Tibo Sottiaux: reset announcement for paid users",
+     "url": "https://x.com/thsottiaux/status/2103637477760311522"
     },
     {
-     "title": "Tibo Sottiaux's reset-completion announcement",
+     "title": "Tibo Sottiaux: “Resets all propagated”",
      "url": "https://x.com/thsottiaux/status/2103911959544610829"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T02:02:57Z",
-   "vetted": {
-    "by": "gpt-6-astra",
-    "at": "2026-10-11T02:02:57Z",
-    "changed_from": "mostly_true",
-    "note": "A reset for paid Codex and ChatGPT Work users was publicly announced, with completion confirmed on September 26, 2026 at 18:17 UTC—57 minutes after this post. That does not establish the specific assertion that the vast majority of ChatGPT users had already received it at posting time. ([aiusagetracker.app](https://aiusagetracker.app/reset-history))"
-   }
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   },
   "astra_checked": true
  },
@@ -212400,21 +212319,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "already_public",
-   "public_date": "2026-09-28",
+   "public_date": "2026-09-24",
    "official_date": "2026-09-28",
-   "explanation": "The quoted @AiBattle_ post had already said Sonnet 5.5 stealth testing was rolling out to more users and rumored for that day, so this was a relay/corroboration, not a novel find. Anthropic officially released Sonnet 5.5 on September 28, 2026.",
+   "explanation": "Stealth-testing reports for Sonnet 5.5 were already circulating by September 24, before this September 28 relay. Anthropic released Sonnet 5.5 on September 28, the day of the post.",
    "evidence": [
     {
-     "title": "AiBattle post as reproduced by TwStalker",
-     "url": "https://remaja.twstalker.com/mrfanduu"
+     "title": "Report tracing the Sonnet 5.5 stealth-testing rumor to September 24",
+     "url": "https://pasqualepillitteri.it/en/news/18870/claude-sonnet-5-5-leak-second-checkpoint"
     },
     {
-     "title": "Anthropic: Introducing Claude Sonnet 5.5",
-     "url": "https://www.anthropic.com/news/claude-sonnet-5-5"
+     "title": "Anthropic release notes: Sonnet 5.5 launched September 28",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T00:48:08Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -214195,26 +214114,22 @@
   "prune_checked": true,
   "claim_v1": "As of 2026-09-29 before the keynote, OpenAI's DevDay announcement scheduled for 10 a.m. PT would include the launch of Dots.",
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-09-29",
    "official_date": "2026-09-29",
-   "explanation": "Dots had already been described in the earlier @M1Astra leak that day, before this post; the keynote time was also public in OpenAI’s teaser. The keynote took place at 10 a.m. PT on September 29, and OpenAI officially launched dots that day.",
+   "explanation": "The post appeared before the keynote and identified Dots as coming; OpenAI unveiled Dots at DevDay on September 29. The keynote was scheduled for 10 a.m. PT that day, as stated.",
    "evidence": [
     {
-     "title": "OpenAI Code Strings: Surprising Clues to Smart Dots Agents",
-     "url": "https://www.progressiverobot.com/2026/09/29/openai-code-strings-dots-ai-agents/"
+     "title": "OpenAI DevDay 2026 keynote",
+     "url": "https://www.youtube.com/watch?v=Fls_onRviPM"
     },
     {
-     "title": "OpenAI: 10am PT, on the dot",
-     "url": "https://firstseenai.com/story/openai-10am-pt-on-the-dot-1b8ed5"
-    },
-    {
-     "title": "Introducing dots — OpenAI",
-     "url": "https://openai.com/index/introducing-dots/"
+     "title": "OpenAI debuts Dots at DevDay — Axios",
+     "url": "https://www.axios.com/2026/09/29/openai-dots-ai-assistant-devday"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:29:38Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -216484,21 +216399,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "Dots were announced on September 29, but the post’s specific claim—that this author had early access and had used a Dot named Shaine for a week—has no independent public confirmation. OpenAI’s announcement confirms Dots and mentions early testing, but does not confirm this person’s participation.",
+   "public_date": "2026-09-29",
+   "official_date": "2026-09-29",
+   "explanation": "OpenAI officially introduced Dots on September 29, so the feature existed by October 1. But no independent source verifies this poster’s personal claim of early access or that their Dot, Shaine, had been in use for a week.",
    "evidence": [
     {
      "title": "Introducing dots",
      "url": "https://openai.com/index/introducing-dots/"
     },
     {
-     "title": "OpenAI debuts Dots, its assistant to take on Muse",
-     "url": "https://www.axios.com/2026/09/29/openai-dots-ai-assistant-devday"
+     "title": "OpenAI: Introducing dots video",
+     "url": "https://www.youtube.com/watch?v=uXspbC2srEQ"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:38:42Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -224236,19 +224151,19 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post asserts that the internal model solved additional problems in the three days before October 9, 2026. I found no independent public confirmation of those additional internal results, so the claim cannot be verified from public evidence.",
+   "explanation": "OpenAI publicly described an internal math model and published results, but no independent confirmation establishes that it solved additional problems specifically during October 6–9, as this post asserts. The model’s subsequent public results do not verify that three-day claim.",
    "evidence": [
-    {
-     "title": "OpenAI math-results repository",
-     "url": "https://github.com/openai/math"
-    },
     {
      "title": "OpenAI: Sharing AI progress in mathematics",
      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+    },
+    {
+     "title": "OpenAI: Advisory Group on Mathematics and Artificial Intelligence",
+     "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-10-11T01:33:46Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -232850,21 +232765,25 @@
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
    "verdict": "false",
-   "public_date": null,
+   "public_date": "2026-10-15",
    "official_date": null,
-   "explanation": "The post predicted GPT-6.1 Astra would ship by November 12 as part of the 28-day event. OpenAI had delayed that model over safety concerns, and it did not ship by the stated deadline; the later Astra release was GPT-6.2.",
+   "explanation": "GPT-6.1 Astra was delayed over safety concerns on September 28 and was not released as part of the 28-day improvements event by the stated November 12 deadline. OpenAI subsequently released GPT-6.2 Astra and Sol on November 17 instead.",
    "evidence": [
     {
-     "title": "OpenAI delays latest model over security concerns, as industry faces new safety pressures",
+     "title": "OpenAI delays latest model over security concerns — AP",
      "url": "https://apnews.com/article/5afb865b2cddc439efdcf31ebdc406a5"
     },
     {
-     "title": "Model Release Notes",
+     "title": "Model Release Notes — OpenAI Help Center",
      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+     "title": "28 days of shipping at OpenAI — OpenAI Developer Community",
+     "url": "https://community.openai.com/t/28-days-of-shipping-at-openai/1403897"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  },
  {
@@ -304835,7 +304754,29 @@
   "origin": "daily",
   "first_seen": "2026-12-10T22:50:53Z",
   "feed_date": "2026-12-10T22:50:53Z",
-  "prune_checked": true
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "Amazon blocking Muse and Claude had been reported earlier, but I found no independent confirmation of this specific static page or its internal comments about timing, legal approval, and sign-off. Those details remain unconfirmed and could still be verified.",
+   "evidence": [
+    {
+     "title": "Axios: Amazon blocks Meta’s Muse agent",
+     "url": "https://www.axios.com/2026/09/21/amazon-meta-muse-ai-agentic-shopping"
+    },
+    {
+     "title": "Claude Code issue reporting Amazon access blocks",
+     "url": "https://github.com/anthropics/claude-code/issues/114233"
+    },
+    {
+     "title": "Amazon block-page summary citing the discovery",
+     "url": "https://agihunt.info/p/1a25ba4e7098a575b21c443cddc"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
  },
  {
   "id": "tokengremlin-2130647746994417858",
@@ -306149,7 +306090,25 @@
   "first_seen": "2026-12-10T22:49:46Z",
   "feed_date": "2026-12-10T22:49:46Z",
   "prune_checked": true,
-  "story_id": "tokengremlin-2124626712973492606"
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI released GPT-6.3 Astra with Persistent mode on December 11, one day after the stated December 10 deadline and therefore within the three-day timing allowance. OpenAI documents Persistent mode’s 24-hour work window and its deadline-renewal mechanism, supporting the core claim of extended autonomous work.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI Deployment Safety Hub",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/agentic-safe-completions"
+    },
+    {
+     "title": "Persistent reasoning — OpenAI API documentation",
+     "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
  },
  {
   "id": "tokengremlin-2130848768731881591",
@@ -306548,7 +306507,25 @@
   "first_seen": "2026-12-10T22:49:17Z",
   "feed_date": "2026-12-10T22:49:17Z",
   "prune_checked": true,
-  "story_id": "tokengremlin-2124626712973492606"
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI’s December 11 release and API documentation confirm GPT-6.3 Astra’s Persistent mode, which can run for up to 24 hours; the documentation also describes deadline renewal. The post’s central claim about a 24-hour Persistent tier was confirmed the next day.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI Deployment Safety Hub",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/agentic-safe-completions"
+    },
+    {
+     "title": "Persistent reasoning — OpenAI API documentation",
+     "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
  },
  {
   "id": "pankajkumar_dev-2130913514420424860-3",
@@ -306701,7 +306678,25 @@
   "first_seen": "2026-12-10T22:50:02Z",
   "feed_date": "2026-12-10T22:50:02Z",
   "prune_checked": true,
-  "story_id": "kimmonismus-2130951114023657872"
+  "story_id": "kimmonismus-2130951114023657872",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-06",
+   "official_date": null,
+   "explanation": "The Cursor identifiers had already been reported in public X chatter before December 10; the account’s Opus 5.6 identification and release timing are expressly speculation. The reported identifiers do not by themselves confirm a model identity or launch.",
+   "evidence": [
+    {
+     "title": "Public rumor chronology noting Claude Nougat reports by December 6",
+     "url": "https://markruddock.com/the-week"
+    },
+    {
+     "title": "December 10 report distinguishing reported Cursor identifiers from inference",
+     "url": "https://www.orcarouter.ai/blog/claude-nougat-fruitcake-cursor-leak"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
  },
  {
   "id": "mark_k-2130964592989712611",
@@ -306817,7 +306812,25 @@
   "first_seen": "2026-12-10T22:49:46Z",
   "feed_date": "2026-12-10T22:49:46Z",
   "prune_checked": true,
-  "story_id": "kimmonismus-2130951114023657872"
+  "story_id": "kimmonismus-2130951114023657872",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-06",
+   "official_date": null,
+   "explanation": "The `claude-nougat-eap` signal had already appeared in public reporting before this post. Calling it Opus 5.6 and interpreting its timing as a jab at OpenAI are speculation, not confirmed information.",
+   "evidence": [
+    {
+     "title": "Public rumor chronology noting Claude Nougat reports by December 6",
+     "url": "https://markruddock.com/the-week"
+    },
+    {
+     "title": "December 10 report explaining the limits of the Nougat identifier",
+     "url": "https://www.orcarouter.ai/blog/claude-nougat-fruitcake-cursor-leak"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
  },
  {
   "id": "iruletheworldmo-2130988153531932992",
@@ -307043,6 +307056,52 @@
   }
  },
  {
+  "id": "alexeheath-2131119157915848904-2",
+  "handle": "alexeheath",
+  "date": "2026-12-10T20:09:36Z",
+  "claim": "Instinct reached millions of users within a few months with an invite-only AI assistant accessible only by text.",
+  "lab": "Other",
+  "topic": "corporate",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-06-08",
+  "hedged": false,
+  "source_type": "journalism",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131119157915848904",
+    "url": "https://x.com/alexeheath/status/2131119157915848904",
+    "created_at": "2026-12-10T20:09:36Z",
+    "text": "Instinct’s Noah Shinn on releasing an app and partnering with Google\n\nInstinct reached millions of users in a few months with an invite-only AI assistant only accessible via text. Now it’s launching an app for iOS and Android and coming to Google Messages, Telegram, and Signal.\n\nCEO @noahrshinn tells me people who text Instinct in their phone’s messaging app use it more often and stick around longer. I ask him what a dedicated app can do for Instinct’s heaviest users, why he thinks compute is already “largely solved” for the company, and how he plans to compete with Meta’s Muse, OpenAI’s Dots, Grok Bot, and others in the personal AI assistant race.\n\nShinn wants Instinct, which was recently valued at $10 billion, to earn a cut when it buys something on your behalf. Travel already accounts for nearly half the money people spend through the assistant, and he says users are getting comfortable handing over their credit cards much sooner. A few months ago, that took about 15 days on average. Now it takes two.\n\nTimestamps:\n00:00 Building Instinct\n07:14 Growing to millions of users\n11:55 Instinct’s mobile app launch\n20:04 Partnering with Google and expanding distribution\n24:25 Competing with the biggest AI companies\n29:36 How AI agents will change commerce\n35:04 Instinct’s business model\n38:26 User trust and data privacy\n41:49 Is the AI assistant market winner-take-all?\n44:40 AI discretion and alignment\n52:11 Building Instinct’s own AI model\n54:36 Brand partnerships and the cost of compute\n59:07 The future of the internet\n\nShow links:\nSpotify: https://t.co/WE7x4Ov3NX\nApple Podcasts: https://t.co/T1acdfENnk\nYouTube: https://t.co/y0cfW7qQRL\nSubstack: https://t.co/1B5VynRusA\n\nThanks to the show’s premiere sponsors: @meetgranola, @mercury, and @Atlassian.",
+    "likes": 440,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:27Z",
+  "feed_date": "2026-12-11T23:37:27Z",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-10",
+   "official_date": null,
+   "explanation": "The post’s December 10, 2026 interview reported that Instinct had reached millions of users while remaining invite-only and text-accessible. The figure appears in the journalist’s own interview/report, but I found no independent user-count confirmation; the linked interview alone does not independently verify it.",
+   "evidence": [
+    {
+     "title": "Instinct’s Noah Shinn on releasing an app and partnering with Google",
+     "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs"
+    },
+    {
+     "title": "Instinct brings its AI agent to Google Messages with RCS support",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
   "id": "chrisgpt-2131130546965135670",
   "handle": "ChrisGPT",
   "date": "2026-12-10T20:54:51Z",
@@ -307174,6 +307233,2328 @@
    ],
    "confidence": "low",
    "resolved_at": "2026-12-10T22:57:55Z"
+  },
+  "story_id": "aibattle_-2128934156809711670"
+ },
+ {
+  "id": "testingcatalog-2131170763038138834",
+  "handle": "testingcatalog",
+  "date": "2026-12-10T23:34:39Z",
+  "claim": "Google’s Antigravity is adding a Reset button for the upcoming banked resets feature, which refills Gemini limits to 100% using the soonest-expiring reset first.",
+  "lab": "Google",
+  "topic": "product_feature",
+  "specificity": 4,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": true,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131170763038138834",
+    "url": "https://x.com/testingcatalog/status/2131170763038138834",
+    "created_at": "2026-12-10T23:34:39Z",
+    "text": "GOOGLE 🔥: Antigravity is getting a real \"Reset button\" for the upcoming banked resets feature, along with a recently added \"Banked Vault\" animation!\n\n> \"Refill your Gemini limits to 100%. The soonest-expiring reset is used first.\"\n\nFriday would be a good day for the reset, imo. \n\nJust saying 👀",
+    "likes": 642,
+    "quoted": {
+     "handle": "auricxofficial",
+     "text": "👀 https://t.co/wODzCwJRJO",
+     "created_at": "2026-12-10T09:14:42Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:52Z",
+  "feed_date": "2026-12-11T23:34:52Z",
+  "prune_checked": true,
+  "repeat_of": "testingcatalog-2128649648667513270",
+  "story_id": "pankajkumar_dev-2126302824263016505-3"
+ },
+ {
+  "id": "yuchenj_uw-2131198146638381556",
+  "handle": "Yuchenj_UW",
+  "date": "2026-12-11T01:23:28Z",
+  "claim": "Anthropic internally released Model 7 around November 10, 2026; it scored 186.3 AECI versus Opus 5.5's 177.4, implying 3.4× longer task horizons, is likely a new pretrained base model with 7.5% lower pretraining loss than Opus 5.5, and may be behind recent breakthroughs on the Riemann Hypothesis, VP ≠ VNP, and cryptography.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2026-11-10",
+  "hedged": true,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131198146638381556",
+    "url": "https://x.com/Yuchenj_UW/status/2131198146638381556",
+    "created_at": "2026-12-11T01:23:28Z",
+    "text": "Anthropic’s internal Model 7, my read:\n\n- 186.3 AECI vs. 177.4 for Opus 5.5\n- this implies 3.4x longer task horizons than Opus 5.5\n- likely a new pretrained base model with 7.5% lower pretraining loss than Opus 5.5, as disclosed by Anthropic on Dec 4\n- internally released around Nov 10\n- potentially behind the recent breakthroughs on the Riemann Hypothesis, VP ≠ VNP, and cryptography. The timing lines up.",
+    "likes": 368,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:34Z",
+  "feed_date": "2026-12-11T23:37:34Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2128934156809711670",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-10",
+   "explanation": "Anthropic’s December 10 paper publicly identified Model 7, placed it in November, and reported an AECI score around 186; its risk update said it had been used internally for several weeks. The 3.4× horizon and pretraining-loss interpretation are the poster’s analysis, not established company claims.",
+   "evidence": [
+    {
+     "title": "Recursive Self-Improvement and the Pace of AI Progress — Anthropic",
+     "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
+    },
+    {
+     "title": "December 2026 Alignment Risk Update — Anthropic",
+     "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2131324696901595396",
+  "handle": "TokenGremlin",
+  "date": "2026-12-11T09:46:20Z",
+  "claim": "OpenAI would release GPT-6.3 Astra on December 11, with the author later saying it would arrive within an hour of 18:26 UTC.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 5,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131324696901595396",
+    "url": "https://x.com/TokenGremlin/status/2131324696901595396",
+    "created_at": "2026-12-11T09:46:20Z",
+    "text": "Happy GPT-6.3 Astra day, everyone!!!! 🥳 https://t.co/3xKFmwNyYQ",
+    "likes": 598,
+    "quoted": {
+     "handle": "icedritual",
+     "text": "6.3-Astra today :)",
+     "created_at": "2026-12-11T09:42:15Z"
+    }
+   },
+   {
+    "id": "2131325061395087861",
+    "url": "https://x.com/TokenGremlin/status/2131325061395087861",
+    "created_at": "2026-12-11T09:47:47Z",
+    "text": "Where's everyone who said @ChrisGPT @mark_k and I made up a last-minute delay? Enjoy GPT-6.3 Astra in a few hours.",
+    "likes": 117,
+    "quoted": null
+   },
+   {
+    "id": "2131455506145333628",
+    "url": "https://x.com/TokenGremlin/status/2131455506145333628",
+    "created_at": "2026-12-11T18:26:07Z",
+    "text": "GPT-6.3 Astra will be released in less than an hour!!!!!",
+    "likes": 534,
+    "quoted": {
+     "handle": "icedritual",
+     "text": "@TokenGremlin breathe, it'll be out in less than an hour :)",
+     "created_at": "2026-12-11T18:25:04Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:26Z",
+  "feed_date": "2026-12-11T23:36:26Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-11",
+   "explanation": "GPT-6.3 Astra’s release on December 11 had already been publicly predicted before these posts, including in earlier public discussion. OpenAI announced the model on December 11, so the prediction was right, but it was not novel at the time of these posts.",
+   "evidence": [
+    {
+     "title": "GPT-6.3 Astra reportedly spotted in OpenAI's Codex Enterprise code",
+     "url": "https://www.reddit.com/r/codex/comments/1yhag1f/gpt63_astra_reportedly_spotted_in_openais_codex/"
+    },
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2131336728124244229-2",
+  "handle": "testingcatalog",
+  "date": "2026-12-11T10:34:08Z",
+  "claim": "OpenAI’s latest ChatGPT build has a persistent reasoning-effort option that lets the model continue working toward a result and monitor it afterward.",
+  "lab": "OpenAI",
+  "topic": "product_feature",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131336728124244229",
+    "url": "https://x.com/testingcatalog/status/2131336728124244229",
+    "created_at": "2026-12-11T10:34:08Z",
+    "text": "BREAKING 🔥: Persistent reasoning effort has been added to the latest ChatGPT build recently!\n\nIt shows up as an \"infinite\" button and the next option after Ultra in the effort selector. Users have to drag the effort slider further right to enable it. \n\n> \"Persistent\" effort is built for long-running work. In the code, the model keeps going until the requested result is ready, flags it as \"ready\", then keeps monitoring. \n\n> Follow-ups sent during a running Persistent turn appear to be queued.\n\nFriday is the Astra day, and this is additional evidence that GPT 6.3 Astra may arrive today (yet speculative). \n\nSoon? Full scoop below 👀",
+    "likes": 1277,
+    "quoted": {
+     "handle": "testingcatalog",
+     "text": "OPENAI 🔥: First traces of GPT-6.3 Astra have been spotted, featuring a new \"Persistent\" reasoning effort. These references were removed shortly after. \n\n> Since Astra models have been released on Fridays in the past, we may expect a release today or tomorrow (speculation). \n\n> Yesterday, OpenAI also published a blog post, teasing an internal model that outperforms GPT-6.2 Astra by a \"big\" margin. \n\n> Many OpenAI employees have also been teasing something \"big\" coming. \n \nSoon? 👀",
+     "created_at": "2026-12-10T09:51:58Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:52Z",
+  "feed_date": "2026-12-11T23:34:52Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "This is presented as a reverse-engineering find in the latest ChatGPT build, not as a forecast. As of December 11, the feature and its described behavior had not been independently confirmed by OpenAI; same-day coverage repeats TestingCatalog’s report rather than independently verifying it.",
+   "evidence": [
+    {
+     "title": "ChatGPT Test Build Reportedly Adds a 'Persistent' Reasoning Effort Setting",
+     "url": "https://wisevoter.com/world/2026/12/11/chatgpt-persistent-reasoning-setting-test-build"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2131339689869119755",
+  "handle": "TokenGremlin",
+  "date": "2026-12-11T10:45:55Z",
+  "claim": "OpenAI's persistent mode and additional background changes were preparations for GPT-6.3 Astra.",
+  "lab": "OpenAI",
+  "topic": "product_feature",
+  "specificity": 3,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131339689869119755",
+    "url": "https://x.com/TokenGremlin/status/2131339689869119755",
+    "created_at": "2026-12-11T10:45:55Z",
+    "text": "The OpenAI backend tweaks I pointed out finally showed up in the ChatGPT app. Persistent mode is now officially enabled in the model selector on the latest app patch. This is ONE OF the preparations for GPT-6.3 Astra, and there are plenty of others that will run in the background too.",
+    "likes": 368,
+    "quoted": {
+     "handle": "TokenGremlin",
+     "text": "About GPT-6.3 Astra, OpenAI just pulled off one of the best waves of bug fixes and new features in Codex / ChatGPT I've ever seen.\n\nThe team pushed 85 commits, with 33 fixes and 52 other general changes. I broke down what they fixed by area, along with the commit numbers:\n\nModels, context, and continuity:\n#67077, #67066, #67030, #66960,\n#66928, #66839, #66775, #66789,\n#66796\n\nConnections and infrastructure:\n#67060, #67023, #66985, #66934,\n#66956, #66987, #66793, #66779\n\nSecurity and sandbox:\n#67096, #67048, #67043, #66994,\n#66943, #66784\n\nInterface:\n#66951, #66937, #66901, #66900\n\nTests and do",
+     "created_at": "2026-12-11T08:51:02Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:26Z",
+  "feed_date": "2026-12-11T23:36:26Z",
+  "prune_checked": true,
+  "repeat_of": "tokengremlin-2130848392490152251",
+  "story_id": "tokengremlin-2124626712973492606"
+ },
+ {
+  "id": "chrisgpt-2131351683737264604",
+  "handle": "ChrisGPT",
+  "date": "2026-12-11T11:33:34Z",
+  "claim": "OpenAI has more than a model ready, with additional products or features expected in December 2026.",
+  "lab": "OpenAI",
+  "topic": "product_feature",
+  "specificity": 2,
+  "significance": 3,
+  "resolve_by": "2026-12-31",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": true,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131351683737264604",
+    "url": "https://x.com/ChrisGPT/status/2131351683737264604",
+    "created_at": "2026-12-11T11:33:34Z",
+    "text": "OpenAI has more than just a model ready, it’s a renaissance of trinkets! December will be fun 🍷",
+    "likes": 787,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:36Z",
+  "feed_date": "2026-12-11T23:34:36Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-10",
+   "explanation": "The post vaguely teases OpenAI having more than a model ready. The concrete additional product feature found—ordering ChatGPT Images designs as merchandise—was already announced in OpenAI’s release notes on December 10, 2026.",
+   "evidence": [
+    {
+     "title": "ChatGPT release notes: Shop your ChatGPT Images Designs and Merchandise",
+     "url": "https://help.openai.com/he-il/articles/6825453-chatgpt-release-notes"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2131366276492833258",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-11T12:31:33Z",
+  "claim": "OpenAI would release GPT-6.3 Astra on December 11, 2026, within a few hours, unless there was another last-minute delay.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2026-12-11",
+  "hedged": true,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131366276492833258",
+    "url": "https://x.com/pankajkumar_dev/status/2131366276492833258",
+    "created_at": "2026-12-11T12:31:33Z",
+    "text": "GPT 6.3 Astra: It's coming today\n\n- Its coming today, basically in a few hours. I confirmed unless there is another last-minute delay.\n- yesterday, they were also preparing for the launch, but I think there was a last minute delay.\n- today, persistent also spotted in ChatGPT's frontend code. It's going to be part of GPT 6.3 Astra and has an infinity button to enable it.\n- you can expect a good jump. OpenAI shared a graph for an unreleased model, which is mostly GPT 6.3 Astra, so it gonna have a massive jump in performance.\n- the model is going to be token efficient, with the OpenAI slop fixed and better long running agent capabilities.\n\nThe best thing is we are gonna get a powerful model + soon Opus 5.6 to beat this. Happy December!",
+    "likes": 166,
+    "quoted": null
+   },
+   {
+    "id": "2131456111232561222",
+    "url": "https://x.com/pankajkumar_dev/status/2131456111232561222",
+    "created_at": "2026-12-11T18:28:32Z",
+    "text": "chill guys, astra 6.3 coming. https://t.co/nezkqRKy19",
+    "likes": 38,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:47Z",
+  "feed_date": "2026-12-11T23:35:47Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-11",
+   "explanation": "The claim that GPT-6.3 Astra would arrive on December 11 was already circulating publicly before this post. OpenAI announced the model that day; the post’s additional performance and feature claims are outside the claim being graded.",
+   "evidence": [
+    {
+     "title": "GPT-6.3 Astra reportedly spotted in OpenAI's Codex Enterprise code",
+     "url": "https://www.reddit.com/r/codex/comments/1yhag1f/gpt63_astra_reportedly_spotted_in_openais_codex/"
+    },
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2131366276492833258-2",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-11T12:31:33Z",
+  "claim": "OpenAI had prepared GPT-6.3 Astra for launch on December 10, 2026, but delayed it at the last minute.",
+  "lab": "OpenAI",
+  "topic": "corporate",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2026-12-11",
+  "hedged": true,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131366276492833258",
+    "url": "https://x.com/pankajkumar_dev/status/2131366276492833258",
+    "created_at": "2026-12-11T12:31:33Z",
+    "text": "GPT 6.3 Astra: It's coming today\n\n- Its coming today, basically in a few hours. I confirmed unless there is another last-minute delay.\n- yesterday, they were also preparing for the launch, but I think there was a last minute delay.\n- today, persistent also spotted in ChatGPT's frontend code. It's going to be part of GPT 6.3 Astra and has an infinity button to enable it.\n- you can expect a good jump. OpenAI shared a graph for an unreleased model, which is mostly GPT 6.3 Astra, so it gonna have a massive jump in performance.\n- the model is going to be token efficient, with the OpenAI slop fixed and better long running agent capabilities.\n\nThe best thing is we are gonna get a powerful model + soon Opus 5.6 to beat this. Happy December!",
+    "likes": 166,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:47Z",
+  "feed_date": "2026-12-11T23:35:47Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "The post says OpenAI was preparing a launch on December 10 and speculates there was a last-minute delay. GPT-6.3 Astra did launch on December 11, but no independent source found confirms the claimed preparation or delay on December 10.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2131366276492833258-3",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-11T12:31:33Z",
+  "claim": "OpenAI's ChatGPT frontend code contained a persistent feature intended for GPT-6.3 Astra, enabled by an infinity button.",
+  "lab": "OpenAI",
+  "topic": "product_feature",
+  "specificity": 4,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131366276492833258",
+    "url": "https://x.com/pankajkumar_dev/status/2131366276492833258",
+    "created_at": "2026-12-11T12:31:33Z",
+    "text": "GPT 6.3 Astra: It's coming today\n\n- Its coming today, basically in a few hours. I confirmed unless there is another last-minute delay.\n- yesterday, they were also preparing for the launch, but I think there was a last minute delay.\n- today, persistent also spotted in ChatGPT's frontend code. It's going to be part of GPT 6.3 Astra and has an infinity button to enable it.\n- you can expect a good jump. OpenAI shared a graph for an unreleased model, which is mostly GPT 6.3 Astra, so it gonna have a massive jump in performance.\n- the model is going to be token efficient, with the OpenAI slop fixed and better long running agent capabilities.\n\nThe best thing is we are gonna get a powerful model + soon Opus 5.6 to beat this. Happy December!",
+    "likes": 166,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:47Z",
+  "feed_date": "2026-12-11T23:35:47Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "repeat_of": "pankajkumar_dev-2130913514420424860-2"
+ },
+ {
+  "id": "pankajkumar_dev-2131366276492833258-4",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-11T12:31:33Z",
+  "claim": "The unreleased OpenAI model shown in a graph was mostly GPT-6.3 Astra, which would bring a major performance jump and be more token-efficient, fix OpenAI's 'slop,' and improve long-running agent capabilities.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131366276492833258",
+    "url": "https://x.com/pankajkumar_dev/status/2131366276492833258",
+    "created_at": "2026-12-11T12:31:33Z",
+    "text": "GPT 6.3 Astra: It's coming today\n\n- Its coming today, basically in a few hours. I confirmed unless there is another last-minute delay.\n- yesterday, they were also preparing for the launch, but I think there was a last minute delay.\n- today, persistent also spotted in ChatGPT's frontend code. It's going to be part of GPT 6.3 Astra and has an infinity button to enable it.\n- you can expect a good jump. OpenAI shared a graph for an unreleased model, which is mostly GPT 6.3 Astra, so it gonna have a massive jump in performance.\n- the model is going to be token efficient, with the OpenAI slop fixed and better long running agent capabilities.\n\nThe best thing is we are gonna get a powerful model + soon Opus 5.6 to beat this. Happy December!",
+    "likes": 166,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:47Z",
+  "feed_date": "2026-12-11T23:35:47Z",
+  "prune_checked": true,
+  "repeat_of": "pankajkumar_dev-2130913514420424860-3"
+ },
+ {
+  "id": "pankajkumar_dev-2131366276492833258-5",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-11T12:31:33Z",
+  "claim": "Anthropic would release Opus 5.6 soon, and it would beat GPT-6.3 Astra.",
+  "lab": "Anthropic",
+  "topic": "model_release",
+  "specificity": 2,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131366276492833258",
+    "url": "https://x.com/pankajkumar_dev/status/2131366276492833258",
+    "created_at": "2026-12-11T12:31:33Z",
+    "text": "GPT 6.3 Astra: It's coming today\n\n- Its coming today, basically in a few hours. I confirmed unless there is another last-minute delay.\n- yesterday, they were also preparing for the launch, but I think there was a last minute delay.\n- today, persistent also spotted in ChatGPT's frontend code. It's going to be part of GPT 6.3 Astra and has an infinity button to enable it.\n- you can expect a good jump. OpenAI shared a graph for an unreleased model, which is mostly GPT 6.3 Astra, so it gonna have a massive jump in performance.\n- the model is going to be token efficient, with the OpenAI slop fixed and better long running agent capabilities.\n\nThe best thing is we are gonna get a powerful model + soon Opus 5.6 to beat this. Happy December!",
+    "likes": 166,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:47Z",
+  "feed_date": "2026-12-11T23:35:47Z",
+  "prune_checked": true,
+  "repeat_of": "pankajkumar_dev-2127477809379737657-2",
+  "story_id": "synthwavedd-2104647832103956631"
+ },
+ {
+  "id": "legit_api-2131381111112507604",
+  "handle": "legit_api",
+  "date": "2026-12-11T13:30:30Z",
+  "claim": "Anthropic’s Opus Next generated painted scenes inspired by Korean song lyrics when prompted in Japanese.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131381111112507604",
+    "url": "https://x.com/legit_api/status/2131381111112507604",
+    "created_at": "2026-12-11T13:30:30Z",
+    "text": "Opus Next painted scenes inspired by Korean song lyrics prompted in Japanese\n\na challenge for you guys:\n\nread the alt texts and find the album https://t.co/vXNuiGG7LR",
+    "likes": 134,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:07Z",
+  "feed_date": "2026-12-11T23:36:07Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "The post presents an Opus Next output involving Japanese prompts and Korean song lyrics, but I found no independent confirmation of that specific test or its attribution. Earlier reporting established that Opus Next checkpoints were being tested, not that this particular output was generated.",
+   "evidence": [
+    {
+     "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints",
+     "url": "https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2131400820700725514",
+  "handle": "testingcatalog",
+  "date": "2026-12-11T14:48:49Z",
+  "claim": "Grok Bot is getting Collaborative Projects, where users can add bots to projects and may be able to invite teammates to work on the same topic.",
+  "lab": "xAI",
+  "topic": "product_feature",
+  "specificity": 4,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131400820700725514",
+    "url": "https://x.com/testingcatalog/status/2131400820700725514",
+    "created_at": "2026-12-11T14:48:49Z",
+    "text": "SPACEXSI 🔥: Collaborative Projects are coming to Grok Bot soon, too!\n\nUsers will be able to add their bots to projects and potentially invite other teammates to work on the same topic. \n\nThe feature is still hidden but is in the latest Grok Bot builds for macOS. \n\nLooks familiar 👀",
+    "likes": 248,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:52Z",
+  "feed_date": "2026-12-11T23:34:52Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "TestingCatalog presents Collaborative Projects as a forthcoming feature found hidden in current macOS builds. No independent confirmation or official launch was found by December 11, 2026; the stated deadline, June 9, 2027, has not passed.",
+   "evidence": [
+    {
+     "title": "TestingCatalog post as mirrored online",
+     "url": "https://www.nitter.cf/testingcatalog"
+    },
+    {
+     "title": "Coverage attributing the feature report to TestingCatalog",
+     "url": "https://cryptobriefing.com/grok-bot-collaborative-projects-feature/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "andrewcurran_-2131406852630118816-2",
+  "handle": "AndrewCurran_",
+  "date": "2026-12-11T15:12:47Z",
+  "claim": "People at OpenAI are very happy with the Astra model.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 2,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131406852630118816",
+    "url": "https://x.com/AndrewCurran_/status/2131406852630118816",
+    "created_at": "2026-12-11T15:12:47Z",
+    "text": "Good morning, news thread, December 11th 2026.\n\nWe should probably get the new Astra today, but this is the third day in a row I've said so. Maybe third time's the charm. It's up to Mr. Altman in the end. People at OpenAI are very happy with the model.\n\nA Chinese startup called Final Sequence, founded by Alibaba and McKinsey alumni, has successfully raised angel funding for an autonomous flying AI. They use spiking neural networks to run a neuromorphic world model inside a flying robot body that patrols subways and utility tunnels.\nhttps://t.co/EDlwYkFWcT",
+    "likes": 355,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:12Z",
+  "feed_date": "2026-12-11T23:34:12Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "The post claims OpenAI employees are very happy with Astra, but the available independent reporting and official announcement do not establish that internal sentiment. The model’s launch alone does not verify it.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "deredleritt3r-2131408742847520987",
+  "handle": "deredleritt3r",
+  "date": "2026-12-11T15:20:18Z",
+  "claim": "An OpenAI model is about to finish training, and its perplexity result may be above or below 0.70.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2026-12-31",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131408742847520987",
+    "url": "https://x.com/deredleritt3r/status/2131408742847520987",
+    "created_at": "2026-12-11T15:20:18Z",
+    "text": "Key facts I am watching over the next few months:\n\n- Qualitative AI R&D progress disclosures that will accompany OpenAI's next publicly released model\n\n- Perplexity data from OpenAI: does the model that is about to finish training break 0.70?\n\n- Further disclosures from OpenAI on delegation to Codex of \"Decide\" tasks under the O*Net framework\n\n- Kind of curious whether Anthropic's next internal model will have a sharp drop in perplexity\n\n- Kind of curious when we will start seeing first signs of life in AI R&D capabilities from Google",
+    "likes": 111,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:44Z",
+  "feed_date": "2026-12-11T23:36:44Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "The post says an OpenAI model was about to finish training; GPT-6.3 Astra was officially launched later on December 11. That same-day release supports the core timing of the model being near completion, though the post’s perplexity question was not itself a claim about the result.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "testingcatalog-2131417654262899075",
+  "handle": "testingcatalog",
+  "date": "2026-12-11T15:55:43Z",
+  "claim": "OpenAI is preparing an option for ChatGPT users in the US to order merchandise based on images created in ChatGPT.",
+  "lab": "OpenAI",
+  "topic": "product_feature",
+  "specificity": 3,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131417654262899075",
+    "url": "https://x.com/testingcatalog/status/2131417654262899075",
+    "created_at": "2026-12-11T15:55:43Z",
+    "text": "OpenAI is releasing a new option to order ChatGPT Image Designs and Merchandise in the US.\n\nAccording to the updated docs 👀\n\n> \"Create a new image on Instant by describing an idea or uploading a photo.\"\n\n> \"On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop. Don’t see the option? Ask “How can I order this?” in the same chat.\"\n\nChristmasGPT? 🎅",
+    "likes": 231,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:52Z",
+  "feed_date": "2026-12-11T23:34:52Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-10",
+   "explanation": "OpenAI’s release notes had already announced the U.S. merchandise-ordering option on December 10, 2026, before this post on December 11. The post also explicitly attributes its information to the updated docs.",
+   "evidence": [
+    {
+     "title": "ChatGPT release notes: Shop your ChatGPT Images Designs and Merchandise",
+     "url": "https://help.openai.com/he-il/articles/6825453-chatgpt-release-notes"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "scaling01-2131421439722950755",
+  "handle": "scaling01",
+  "date": "2026-12-11T16:10:45Z",
+  "claim": "Anthropic's Model 7 is above NCRI's 177 measurement ceiling, and extrapolation from Anthropic's harder reasoning index puts it at around 217 on NCRI—73 points above Mythos 5.2 and 47 points above GPT-6.2-Astra, with approximately 160× and 25× higher odds of solving a problem, respectively.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 5,
+  "resolve_by": "2027-06-09",
+  "hedged": true,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131421439722950755",
+    "url": "https://x.com/scaling01/status/2131421439722950755",
+    "created_at": "2026-12-11T16:10:45Z",
+    "text": "Model 7's extrapolated NCRI score is absolutely bonkers\n\nNCRI measures how well a model reasons without chain of thought\n\nIt has a ceiling of 177, which is not a hard ceiling, but a measurement ceiling, meaning there aren't hard enough tasks to measure above 177.\n\nAnthropic says Model 7 is above that ceiling.\n\nSo they constructed their own reasoning index with harder tasks.\nNaturally their reasoning index and NCRI have very high correlation.\n\nExtrapolating that would put Model 7 at around 217 on NCRI, 73 points above Mythos 5.2, with 160x higher odds of solving a problem.\n\nCompared to GPT-6.2-Astra it's 47 points higher, and has 25x higher odds of solving a problem.",
+    "likes": 347,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:30Z",
+  "feed_date": "2026-12-11T23:33:30Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "This is commentary and an extrapolation from Anthropic’s publicly released Model 7 material, not a leak or assertion of previously non-public information. The specific NCRI estimates are the poster’s own extrapolation.",
+   "evidence": [
+    {
+     "title": "December 2026 Alignment Risk Update — Anthropic",
+     "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "daniel_mac8-2131423438099390839",
+  "handle": "daniel_mac8",
+  "date": "2026-12-11T16:18:42Z",
+  "claim": "Anthropic projects that a model will be capable of 100,000 years of human work by 2028.",
+  "lab": "Anthropic",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2028-12-31",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131423438099390839",
+    "url": "https://x.com/daniel_mac8/status/2131423438099390839",
+    "created_at": "2026-12-11T16:18:42Z",
+    "text": "Anthropic projects a model capable of 100,000 years of human work by 2028.\n\nCan you imagine what the means for humanity?",
+    "likes": 75,
+    "quoted": {
+     "handle": null,
+     "text": "",
+     "created_at": ""
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:53Z",
+  "feed_date": "2026-12-11T23:35:53Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-10",
+   "explanation": "Anthropic’s December 10 research publicly discussed an illustrative projection reaching more than 100,000 years of human work by the end of 2028, while cautioning that the figure was nearly meaningless. The post recasts that scenario as a firm company projection.",
+   "evidence": [
+    {
+     "title": "Recursive Self-Improvement and the Pace of AI Progress — Anthropic",
+     "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
+    },
+    {
+     "title": "Anthropic risk updates: Model 7 crosses AI R&D threshold",
+     "url": "https://postcutoff.com/e/2026-12-10-anthropic-risk-updates-model-7-ai-rd-threshold-uncertain/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "chetaslua-2131425339163509197",
+  "handle": "chetaslua",
+  "date": "2026-12-11T16:26:15Z",
+  "claim": "OpenAI's Helio Alpha has appeared on Higgsfield Arena.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131425339163509197",
+    "url": "https://x.com/chetaslua/status/2131425339163509197",
+    "created_at": "2026-12-11T16:26:15Z",
+    "text": "🚨 Helio Alpha &lt;OpenAI&gt; is spotted on Higgsfield Arena https://t.co/A83V5qqEfj",
+    "likes": 536,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:15Z",
+  "feed_date": "2026-12-11T23:33:15Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "The post says Helio Alpha appeared on Higgsfield Arena, but I found no independent confirmation of that model’s appearance or its connection to OpenAI. The post itself is not independent confirmation.",
+   "evidence": [],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "ns123abc-2131433602873168091",
+  "handle": "ns123abc",
+  "date": "2026-12-11T16:59:05Z",
+  "claim": "U.S. national security officials and top AI labs are privately discussing a “soft nationalization” of frontier AI.",
+  "lab": "Other",
+  "topic": "policy_legal",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131433602873168091",
+    "url": "https://x.com/ns123abc/status/2131433602873168091",
+    "created_at": "2026-12-11T16:59:05Z",
+    "text": "JUST IN - U.S. national security officials and top AI labs are privately discussing a \"soft nationalization\" of frontier AI \n\nProblem: many top researchers were born in China, live in polyamorous relationships and or use psychedelics. https://t.co/N5bY9HkdZu",
+    "likes": 649,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:01Z",
+  "feed_date": "2026-12-11T23:34:01Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "Axios published the report about officials and top AI labs discussing “soft nationalization” at 10:42 UTC on December 11; this post followed at 16:59 UTC and links to that report. It therefore relays information already public earlier that day.",
+   "evidence": [
+    {
+     "title": "Exclusive: AI’s “soft nationalization” hits clearance snag — Axios",
+     "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2131441676929454249",
+  "handle": "TokenGremlin",
+  "date": "2026-12-11T17:31:10Z",
+  "claim": "A small fraction of ChatGPT users had access to OpenAI's new model, possibly through a silent rollout in the latest ChatGPT version.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2026-12-11",
+  "hedged": true,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131441676929454249",
+    "url": "https://x.com/TokenGremlin/status/2131441676929454249",
+    "created_at": "2026-12-11T17:31:10Z",
+    "text": "Some people are already getting access to OpenAI's new model. It looks like they may have already done a silent rollout in the new version of ChatGPT, but the model is only showing up for a tiny fraction of users.",
+    "likes": 109,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:26Z",
+  "feed_date": "2026-12-11T23:36:26Z",
+  "prune_checked": true,
+  "repeat_of": "tokengremlin-2129411680459280671",
+  "story_id": "tokengremlin-2124626712973492606"
+ },
+ {
+  "id": "imjustnewatai-2131445770595254484",
+  "handle": "imjustnewatai",
+  "date": "2026-12-11T17:47:26Z",
+  "claim": "OpenAI will release GPT-6.3 by 2026-12-11 18:47 UTC.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 5,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131445770595254484",
+    "url": "https://x.com/imjustnewatai/status/2131445770595254484",
+    "created_at": "2026-12-11T17:47:26Z",
+    "text": "GPT 6.3 releasing in the next hour",
+    "likes": 425,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:28Z",
+  "feed_date": "2026-12-11T23:35:28Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-10",
+   "official_date": "2026-12-11",
+   "explanation": "The December 11 release prediction was already publicly circulating before this post. OpenAI announced GPT-6.3 Astra on December 11, although the post’s specific “next hour” timing is not independently established here.",
+   "evidence": [
+    {
+     "title": "GPT-6.3 Astra reportedly spotted in OpenAI's Codex Enterprise code",
+     "url": "https://www.reddit.com/r/codex/comments/1yhag1f/gpt63_astra_reportedly_spotted_in_openais_codex/"
+    },
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "synthwavedd-2131461394977702382",
+  "handle": "synthwavedd",
+  "date": "2026-12-11T18:49:31Z",
+  "claim": "OpenAI’s GPT-6.3 Astra appeared to have been deployed on Azure and was beginning to roll out on the API on December 11, 2026.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2026-12-11",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131461394977702382",
+    "url": "https://x.com/synthwavedd/status/2131461394977702382",
+    "created_at": "2026-12-11T18:49:31Z",
+    "text": "GPT-6.3 Astra appears to have been deployed on Azure a few minutes ago",
+    "likes": 617,
+    "quoted": {
+     "handle": null,
+     "text": "",
+     "created_at": ""
+    }
+   },
+   {
+    "id": "2131462609375240216",
+    "url": "https://x.com/synthwavedd/status/2131462609375240216",
+    "created_at": "2026-12-11T18:54:21Z",
+    "text": "🚨 BREAKING: GPT-6.3 Astra is now rolling out on the API https://t.co/6zwLUKhuL7",
+    "likes": 739,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:38Z",
+  "feed_date": "2026-12-11T23:33:38Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "mostly_true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI released GPT-6.3 Astra and made it available through the API on December 11, matching the API-rollout claim. The post’s separate assertion that it had been deployed on Azure is not independently confirmed by the public sources found.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "pankajkumar_dev-2131461868464308720",
+  "handle": "pankajkumar_dev",
+  "date": "2026-12-11T18:51:24Z",
+  "claim": "OpenAI had deployed GPT-6.3 Astra on Azure by December 11, 2026.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131461868464308720",
+    "url": "https://x.com/pankajkumar_dev/status/2131461868464308720",
+    "created_at": "2026-12-11T18:51:24Z",
+    "text": "GPT-6.3 Astra has been deployed on Azure.  It's coming. \n\nJust relax.",
+    "likes": 63,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:47Z",
+  "feed_date": "2026-12-11T23:35:47Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "OpenAI’s December 11 release and API availability do not establish that GPT-6.3 Astra had specifically been deployed on Azure. I found no independent public confirmation or contradiction of that Azure-specific status claim.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "m1astra-2131462750320693607",
+  "handle": "M1Astra",
+  "date": "2026-12-11T18:54:54Z",
+  "claim": "OpenAI's GPT-6.3 Astra is live on the API.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131462750320693607",
+    "url": "https://x.com/M1Astra/status/2131462750320693607",
+    "created_at": "2026-12-11T18:54:54Z",
+    "text": "GPT 6.3 Astra is live on API",
+    "likes": 91,
+    "quoted": {
+     "handle": null,
+     "text": "",
+     "created_at": ""
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:03Z",
+  "feed_date": "2026-12-11T23:36:03Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "GPT-6.3 Astra was available through OpenAI’s API on December 11, as the post claimed. OpenAI’s announcement and API information independently confirm the release.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI API pricing",
+     "url": "https://developers.openai.com/api/docs/pricing"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "kimmonismus-2131462766582014429",
+  "handle": "kimmonismus",
+  "date": "2026-12-11T18:54:58Z",
+  "claim": "OpenAI is rolling out GPT-6.3 via API and will announce it imminently on December 11, 2026.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131462766582014429",
+    "url": "https://x.com/kimmonismus/status/2131462766582014429",
+    "created_at": "2026-12-11T18:54:58Z",
+    "text": "GPT-6.3 is rolling out via API. official announcement any minute now https://t.co/KuMctpcWPF",
+    "likes": 814,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:03Z",
+  "feed_date": "2026-12-11T23:37:03Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "GPT-6.3 Astra was released with API availability on December 11, and OpenAI announced it that day. The post’s “any minute now” announcement timing also fits the same-day announcement.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "aibattle_-2131462919820841109",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T18:55:35Z",
+  "claim": "OpenAI's GPT-6.3 Astra was live on the API on December 11, 2026.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131462919820841109",
+    "url": "https://x.com/AiBattle_/status/2131462919820841109",
+    "created_at": "2026-12-11T18:55:35Z",
+    "text": "GPT 6.3 Astra live on the API https://t.co/ZrDoHuVa7f",
+    "likes": 79,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "GPT-6.3 Astra was live through the API on December 11. OpenAI’s announcement and API pricing information confirm the model’s API release.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI API pricing",
+     "url": "https://developers.openai.com/api/docs/pricing"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "imjustnewatai-2131462976234565996",
+  "handle": "imjustnewatai",
+  "date": "2026-12-11T18:55:48Z",
+  "claim": "OpenAI's GPT-6.3 Astra is live in the API and will launch in about 30 minutes, by approximately 2026-12-11 19:25 UTC.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131462976234565996",
+    "url": "https://x.com/imjustnewatai/status/2131462976234565996",
+    "created_at": "2026-12-11T18:55:48Z",
+    "text": "🚨🚨🚨 GPT 6.3 ASTRA LIVE IN THE API ITS COMING T MINUS 30 MINUTES",
+    "likes": 167,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:28Z",
+  "feed_date": "2026-12-11T23:35:28Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI introduced GPT-6.3 Astra and said it was rolling out in the API on December 11, 2026. The claimed launch window was that same day, and the API rollout occurred that day.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI unveils GPT-6.3 Astra — Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2131463426081968401",
+  "handle": "TokenGremlin",
+  "date": "2026-12-11T18:57:36Z",
+  "claim": "GPT-6.3 Astra was available in OpenAI's API by December 11.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131463426081968401",
+    "url": "https://x.com/TokenGremlin/status/2131463426081968401",
+    "created_at": "2026-12-11T18:57:36Z",
+    "text": "GPT-6.3 Astra is already in the API!!!!!!!! https://t.co/gFXxI0MkGL",
+    "likes": 216,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:26Z",
+  "feed_date": "2026-12-11T23:36:26Z",
+  "prune_checked": true,
+  "story_id": "synthwavedd-2131461394977702382",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI confirmed that GPT-6.3 Astra was rolling out in the API as `gpt-6.3-astra` on December 11, 2026, matching the post’s claim that it was available that day.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "Pricing — OpenAI API",
+     "url": "https://developers.openai.com/api/docs/pricing"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "tokengremlin-2131463872871571579",
+  "handle": "TokenGremlin",
+  "date": "2026-12-11T18:59:22Z",
+  "claim": "GPT-6.3 Astra was the world's best model according to the benchmarks the author linked.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 5,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131463872871571579",
+    "url": "https://x.com/TokenGremlin/status/2131463872871571579",
+    "created_at": "2026-12-11T18:59:22Z",
+    "text": "The GPT-6.3 Astra benchmarks!!!!\n\nThe model is insanely powerful, the new best model in the world. https://t.co/97opqHOpPB",
+    "likes": 597,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:26Z",
+  "feed_date": "2026-12-11T23:36:26Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "partly_true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI’s launch benchmarks showed GPT-6.3 Astra leading on several listed tests, but not every comparison: it scored below Claude Fable 5.2 on the AA Intelligence Index. The broad claim that it was the world’s best model therefore overstates the benchmark evidence.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "aibattle_-2131464009576767560",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T18:59:55Z",
+  "claim": "OpenAI's GPT-6.3 Astra scores 64 on the AA-Intelligence-Index, slightly below Fable 5.2.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131464009576767560",
+    "url": "https://x.com/AiBattle_/status/2131464009576767560",
+    "created_at": "2026-12-11T18:59:55Z",
+    "text": "GPT 6.3 Benchmark scores\n\nIt scores 64 on the AA-Intelligence-Index. A bit below Fable 5.2 https://t.co/iGbplPXeoQ",
+    "likes": 98,
+    "quoted": {
+     "handle": "AiBattle_",
+     "text": "GPT 6.3 Astra live on the API https://t.co/ZrDoHuVa7f",
+     "created_at": "2026-12-11T18:55:35Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI’s launch page lists GPT-6.3 Astra at 64.0 on the AA Intelligence Index v5.0.2 and Claude Fable 5.2 at 64.8, matching the post’s rounded score and comparison. The post appeared before the official launch announcement, so this is not graded as a relay.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "aibattle_-2131465291745939754",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T19:05:00Z",
+  "claim": "OpenAI's GPT-6.3 Astra can process audio directly as tokens and encode video frames together, enabling faster, less expensive video analysis and native audio and video understanding.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131465291745939754",
+    "url": "https://x.com/AiBattle_/status/2131465291745939754",
+    "created_at": "2026-12-11T19:05:00Z",
+    "text": "GPT-6.3 Astra can process sound directly as tokens. Astra can also encode video frames together, wich makes video analysis faster and less expensive https://t.co/Um3Fuf2bwi",
+    "likes": 127,
+    "quoted": null
+   },
+   {
+    "id": "2131466106388816148",
+    "url": "https://x.com/AiBattle_/status/2131466106388816148",
+    "created_at": "2026-12-11T19:08:15Z",
+    "text": "GPT-6.3 Astra can natively understand audio and video\n\nIts also substantially better at creating and editing videos and animations\n\nMuch higher quality outputs in domains like marketing, design, gaming, and entertainment https://t.co/cjvWM1VsiQ",
+    "likes": 134,
+    "quoted": {
+     "handle": "AiBattle_",
+     "text": "GPT-6.3 Astra can process sound directly as tokens. Astra can also encode video frames together, wich makes video analysis faster and less expensive https://t.co/Um3Fuf2bwi",
+     "created_at": "2026-12-11T19:05:00Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2131465291745939754"
+ },
+ {
+  "id": "aibattle_-2131466106388816148",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T19:08:15Z",
+  "claim": "OpenAI's GPT-6.3 Astra is substantially better at creating and editing videos and animations, with higher-quality outputs in marketing, design, gaming, and entertainment.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131466106388816148",
+    "url": "https://x.com/AiBattle_/status/2131466106388816148",
+    "created_at": "2026-12-11T19:08:15Z",
+    "text": "GPT-6.3 Astra can natively understand audio and video\n\nIts also substantially better at creating and editing videos and animations\n\nMuch higher quality outputs in domains like marketing, design, gaming, and entertainment https://t.co/cjvWM1VsiQ",
+    "likes": 134,
+    "quoted": {
+     "handle": "AiBattle_",
+     "text": "GPT-6.3 Astra can process sound directly as tokens. Astra can also encode video frames together, wich makes video analysis faster and less expensive https://t.co/Um3Fuf2bwi",
+     "created_at": "2026-12-11T19:05:00Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true
+ },
+ {
+  "id": "vraserx-2131466276329455851",
+  "handle": "VraserX",
+  "date": "2026-12-11T19:08:55Z",
+  "claim": "GPT-6.3 Astra is extremely token-efficient, natively understands audio and video, adds persistent mode in Codex, gives Pro and Business users three times the usage of GPT-6.2 Astra, and keeps standard API pricing unchanged.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131466276329455851",
+    "url": "https://x.com/VraserX/status/2131466276329455851",
+    "created_at": "2026-12-11T19:08:55Z",
+    "text": "I was an early tester of GPT-6.3 Astra. I honestly didn’t expect to come out of it with a game I love playing this much.\n\nGPT-6.3 Astra is extremely token-efficient. It also understands audio and video natively and adds persistent mode in Codex. Plus, Pro and Business get 3× the usage of GPT-6.2 Astra. Standard API pricing stays the same.\n\nI used GPT-6.3 Astra to build FOUNDRY SHIFT, a 6v6 robot shooter. I wanted that feeling I love in Team Fortress 2 where you can miss every shot and still save the round.\n\nWhat still blows my mind is hearing a robot splash through the tunnel before I can see it. Astra wrote the code for that sound too. All the game audio and even the trailer music are generated in code.\n\nAstra built the map, designed six robot classes and ran full matches to test performance on my M4. I used CC0 scans and panoramas for textures and lighting.\n\nPlay free in your browser with bots or friends.\n\nhttps://t.co/NAOpIBWA63",
+    "likes": 136,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:01Z",
+  "feed_date": "2026-12-11T23:36:01Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2131465291745939754"
+ },
+ {
+  "id": "daniel_mac8-2131466932339548266",
+  "handle": "daniel_mac8",
+  "date": "2026-12-11T19:11:32Z",
+  "claim": "GPT-6.3 Astra generated all of the video’s visual and audio content.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131466932339548266",
+    "url": "https://x.com/daniel_mac8/status/2131466932339548266",
+    "created_at": "2026-12-11T19:11:32Z",
+    "text": "GPT-6.3 Astra generated everything you see and hear in this video. https://t.co/8AaCaohOaN",
+    "likes": 344,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:53Z",
+  "feed_date": "2026-12-11T23:35:53Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post claims that the particular attached video was generated entirely by GPT-6.3 Astra, but the available public material does not independently verify that specific clip. OpenAI’s own AI-made promotional video is not enough to establish the provenance of this post’s video.",
+   "evidence": [
+    {
+     "title": "This video was made by GPT-6.3 Astra — OpenAI",
+     "url": "https://www.youtube.com/watch?v=i-dwTuumiPA"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "chrisgpt-2131467455054979488",
+  "handle": "ChrisGPT",
+  "date": "2026-12-11T19:13:36Z",
+  "claim": "OpenAI will launch GPT-6.3 on December 11, 2026.",
+  "lab": "OpenAI",
+  "topic": "model_release",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131467455054979488",
+    "url": "https://x.com/ChrisGPT/status/2131467455054979488",
+    "created_at": "2026-12-11T19:13:36Z",
+    "text": "I had a dream 6.3 didn’t come out. Then I woke up https://t.co/2mriY8KVAy",
+    "likes": 236,
+    "quoted": {
+     "handle": "ChrisGPT",
+     "text": "GPT 6.3 will launch Friday",
+     "created_at": "2026-12-10T20:54:51Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:36Z",
+  "feed_date": "2026-12-11T23:34:36Z",
+  "prune_checked": true,
+  "repeat_of": "chrisgpt-2131130546965135670",
+  "story_id": "tokengremlin-2124626712973492606"
+ },
+ {
+  "id": "chrisgpt-2131469591943516177",
+  "handle": "ChrisGPT",
+  "date": "2026-12-11T19:22:06Z",
+  "claim": "GPT-6.3 scores 78.9% on Terminal-Bench-Science, 4% higher than Fable 5.2.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131469591943516177",
+    "url": "https://x.com/ChrisGPT/status/2131469591943516177",
+    "created_at": "2026-12-11T19:22:06Z",
+    "text": "GPT 6.3 scores 78.9% on Terminal-Bench-Science 4% higher than Fable 5.2! https://t.co/glU2hXU7nL",
+    "likes": 275,
+    "quoted": {
+     "handle": "ChrisGPT",
+     "text": "GPT 6.3 mogs on life sciences btw",
+     "created_at": "2026-12-10T05:38:34Z"
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:36Z",
+  "feed_date": "2026-12-11T23:34:36Z",
+  "prune_checked": true
+ },
+ {
+  "id": "apples_jimmy-2131470686954946901",
+  "handle": "apples_jimmy",
+  "date": "2026-12-11T19:26:27Z",
+  "claim": "OpenAI’s GPT-6.3 Astra can process sound directly as tokens, alongside text and images.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "insider",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131470686954946901",
+    "url": "https://x.com/apples_jimmy/status/2131470686954946901",
+    "created_at": "2026-12-11T19:26:27Z",
+    "text": "“ GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images “ \n\nVideo and audio perception are the biggest thing for me from this model\n\nFeeling like we are getting the multimodal model we always wanted",
+    "likes": 265,
+    "quoted": {
+     "handle": null,
+     "text": "",
+     "created_at": ""
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:44Z",
+  "feed_date": "2026-12-11T23:33:44Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2131465291745939754",
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI had already publicly described GPT-6.3 Astra processing sound directly as tokens, alongside text and images, in its December 11 launch announcement.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "vraserx-2131471328620540102",
+  "handle": "VraserX",
+  "date": "2026-12-11T19:29:00Z",
+  "claim": "GPT-7 Aeon is reportedly the first model able to independently identify gaps in its capabilities and generate training material to address them.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 5,
+  "resolve_by": "2027-06-09",
+  "hedged": true,
+  "source_type": "relayed",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131471328620540102",
+    "url": "https://x.com/VraserX/status/2131471328620540102",
+    "created_at": "2026-12-11T19:29:00Z",
+    "text": "Rumor mill:\n\nGPT-7 Aeon is the first model that can independently identify gaps in its own capabilities and generate the training material needed to address them. 👀",
+    "likes": 167,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:01Z",
+  "feed_date": "2026-12-11T23:36:01Z",
+  "prune_checked": true,
+  "repeat_of": "vraserx-2126032742378815588"
+ },
+ {
+  "id": "aibattle_-2131476548620607611",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T19:49:44Z",
+  "claim": "OpenAI's GPT-6.3 Astra in xhigh mode scores close to Astra in max mode on the AA-Intelligence-Index while using fewer than half the tokens (20,000 versus 45,000) and costing less than half as much ($2.74 versus $6.13) per task; persistent mode scores slightly below max mode.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131476548620607611",
+    "url": "https://x.com/AiBattle_/status/2131476548620607611",
+    "created_at": "2026-12-11T19:49:44Z",
+    "text": "GPT 6.3 Astra on persistent scores slightly below Astra on Max on the AA-Intelligence-Index\n\nAstra on xhigh scores close to Astra on max while using less than half the tokens (20k vs. 45k) and costing less than half as much ($2.74 vs. $6.13) per task https://t.co/2zkNOvFAjO",
+    "likes": 72,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "The post gives specific AA Intelligence Index comparisons and token/cost figures, but I found no independent source confirming the xhigh-versus-max or persistent-mode details. OpenAI’s launch page confirms the model and publishes a medium-effort AA score, not these comparisons; absent corroboration or contradiction, the claim remains pending.",
+   "evidence": [
+    {
+     "title": "Artificial Analysis LLM Performance Leaderboard",
+     "url": "https://artificialanalysis.ai/embed/llm-performance-leaderboard"
+    },
+    {
+     "title": "GPT-6.3 Astra — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "chetaslua-2131480885203710069",
+  "handle": "chetaslua",
+  "date": "2026-12-11T20:06:58Z",
+  "claim": "GPT-6.3 Astra natively understands audio and video and has three times the usage of GPT-6.2 Astra among Plus, Pro, and Business users.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131480885203710069",
+    "url": "https://x.com/chetaslua/status/2131480885203710069",
+    "created_at": "2026-12-11T20:06:58Z",
+    "text": "GPT-6.3 Astra : natively understands audio and video now\n\n> 3x usage vs GPT-6.2 Astra on Plus, Pro and Business\n\nBut let me show you what it can create in pure code \n\nthis is my updated test of pelican riding bike when you stop video pelican disappear pure in code\n\nplay the video to see pelican",
+    "likes": 266,
+    "quoted": {
+     "handle": null,
+     "text": "",
+     "created_at": ""
+    }
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:15Z",
+  "feed_date": "2026-12-11T23:33:15Z",
+  "prune_checked": true,
+  "story_id": "aibattle_-2131465291745939754"
+ },
+ {
+  "id": "chetaslua-2131480885203710069-2",
+  "handle": "chetaslua",
+  "date": "2026-12-11T20:06:58Z",
+  "claim": "GPT-6.3 Astra can create a pelican-riding-a-bike optical illusion video in pure code, with the pelican disappearing when the video is stopped.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131480885203710069",
+    "url": "https://x.com/chetaslua/status/2131480885203710069",
+    "created_at": "2026-12-11T20:06:58Z",
+    "text": "GPT-6.3 Astra : natively understands audio and video now\n\n> 3x usage vs GPT-6.2 Astra on Plus, Pro and Business\n\nBut let me show you what it can create in pure code \n\nthis is my updated test of pelican riding bike when you stop video pelican disappear pure in code\n\nplay the video to see pelican",
+    "likes": 266,
+    "quoted": {
+     "handle": null,
+     "text": "",
+     "created_at": ""
+    }
+   },
+   {
+    "id": "2131483444345733466",
+    "url": "https://x.com/chetaslua/status/2131483444345733466",
+    "created_at": "2026-12-11T20:17:08Z",
+    "text": "Optical illusion of a pelican riding a bike, by Astra 6.3\n\nWhen you stop the video, the pelican disappears. This is pure code. https://t.co/LEmu8j54Cj",
+    "likes": 93,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:15Z",
+  "feed_date": "2026-12-11T23:33:15Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "OpenAI publicly announced GPT‑6.3 Astra’s native audio/video abilities and creative work, but no independent source confirms that this particular pelican illusion was generated entirely in code or verifies the claimed stop-and-disappear behavior.",
+   "evidence": [
+    {
+     "title": "Introducing GPT‑6.3 Astra | OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "deredleritt3r-2131482931525005545",
+  "handle": "deredleritt3r",
+  "date": "2026-12-11T20:15:06Z",
+  "claim": "OpenAI already has an internal model more capable than GPT-6.3 Astra.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 3,
+  "significance": 4,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131482931525005545",
+    "url": "https://x.com/deredleritt3r/status/2131482931525005545",
+    "created_at": "2026-12-11T20:15:06Z",
+    "text": "As suspected, OpenAI already has a more capable model internally than GPT-6.3 Astra: https://t.co/zUoQY6veDq",
+    "likes": 252,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:44Z",
+  "feed_date": "2026-12-11T23:36:44Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "already_public",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI’s system card, published earlier on December 11, already disclosed that the company evaluated a more-capable representative internal model in the GPT-6.3 Astra family. The post links to that disclosure, so this is a relay rather than a novel find.",
+   "evidence": [
+    {
+     "title": "GPT-6.3 Astra System Card — OpenAI",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "deredleritt3r-2131485435943874746",
+  "handle": "deredleritt3r",
+  "date": "2026-12-11T20:25:03Z",
+  "claim": "OpenAI has an internal benchmark of 4,000 math problems, and GPT-6.3 Astra in persistent mode scored 78.5% on it.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131485435943874746",
+    "url": "https://x.com/deredleritt3r/status/2131485435943874746",
+    "created_at": "2026-12-11T20:25:03Z",
+    "text": "Math results:\n\n- OpenAI has an internal benchmark of 4,000 math problems.  I assume that all these are open math problems at this point, given the current models' capabilities.\n\n- GPT-6.3 Astra (in persistent mode) scored 78.5% on this benchmark.  So, >3,000 problems solved.\n\n- On October 6, OpenAI released 722 manuscripts in 372 result families to its math GitHub.  A few other problems have been added to the GitHub over time (like VP ≠ VNP).\n\nUnless I'm missing something, this means that OpenAI is sitting on thousands of unreleased math results.",
+    "likes": 394,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:44Z",
+  "feed_date": "2026-12-11T23:36:44Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "The 78.5% figure was publicly reported by OpenAI on December 11, and an approximately 4,000-problem effort had been described publicly earlier. But OpenAI’s announcement does not establish that the 78.5% result was scored on that same 4,000-problem benchmark.",
+   "evidence": [
+    {
+     "title": "Introducing GPT‑6.3 Astra | OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI Research Catalog: 372 result families in 722 manuscripts",
+     "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/openai-catalog.pdf"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "deredleritt3r-2131485435943874746-2",
+  "handle": "deredleritt3r",
+  "date": "2026-12-11T20:25:03Z",
+  "claim": "OpenAI is sitting on thousands of unreleased math results.",
+  "lab": "OpenAI",
+  "topic": "other",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": true,
+  "source_type": "speculation",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131485435943874746",
+    "url": "https://x.com/deredleritt3r/status/2131485435943874746",
+    "created_at": "2026-12-11T20:25:03Z",
+    "text": "Math results:\n\n- OpenAI has an internal benchmark of 4,000 math problems.  I assume that all these are open math problems at this point, given the current models' capabilities.\n\n- GPT-6.3 Astra (in persistent mode) scored 78.5% on this benchmark.  So, >3,000 problems solved.\n\n- On October 6, OpenAI released 722 manuscripts in 372 result families to its math GitHub.  A few other problems have been added to the GitHub over time (like VP ≠ VNP).\n\nUnless I'm missing something, this means that OpenAI is sitting on thousands of unreleased math results.",
+    "likes": 394,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:36:44Z",
+  "feed_date": "2026-12-11T23:36:44Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post infers thousands of unreleased results by applying the 78.5% score to the separate 4,000-problem figure. Public sources do not confirm that these are the same problem set or that thousands of solved results remain unreleased.",
+   "evidence": [
+    {
+     "title": "Introducing GPT‑6.3 Astra | OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI Math Repository: 722 Manuscripts, 372 Families",
+     "url": "https://github.com/openai/math"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "techdevnotes-2131486280601292816",
+  "handle": "techdevnotes",
+  "date": "2026-12-11T20:28:25Z",
+  "claim": "GPT-6.3 Astra is now available in Grok Build.",
+  "lab": "Other",
+  "topic": "model_release",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": true,
+  "tweets": [
+   {
+    "id": "2131486280601292816",
+    "url": "https://x.com/techdevnotes/status/2131486280601292816",
+    "created_at": "2026-12-11T20:28:25Z",
+    "text": "GPT-6.3 Astra is now available in Grok Build https://t.co/k9FxjuivBA",
+    "likes": 57,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:33:51Z",
+  "feed_date": "2026-12-11T23:33:51Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "pending",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "GPT-6.3 Astra was publicly released on December 11, 2026, and Grok Build had previously announced support for OpenAI models. I found no independent confirmation that GPT-6.3 Astra itself was selectable in Grok Build when this post appeared.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI models available in Grok Build",
+     "url": "https://www.teapaw.org/thsottiaux/with_replies"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "daniel_mac8-2131491356526924160",
+  "handle": "daniel_mac8",
+  "date": "2026-12-11T20:48:35Z",
+  "claim": "GPT-6.3 Astra has a more optimistic worldview than GPT-6.2 Astra and Sol, and is much better to work with.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131491356526924160",
+    "url": "https://x.com/daniel_mac8/status/2131491356526924160",
+    "created_at": "2026-12-11T20:48:35Z",
+    "text": "GPT-6.3 Astra has a more optimistic worldview than both GPT-6.2 Astra &amp; Sol.\n\nIt is MUCH better to work with. https://t.co/VSbRyuHUCm",
+    "likes": 29,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:53Z",
+  "feed_date": "2026-12-11T23:35:53Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "not_a_claim",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "This is a subjective assessment of how the model feels to work with and its conversational outlook, not a claim of non-public information. OpenAI’s launch page likewise describes the model as a better collaborator, but that does not make this personal judgment a leak claim.",
+   "evidence": [
+    {
+     "title": "Introducing GPT‑6.3 Astra | OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "aibattle_-2131493531911090261",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T20:57:13Z",
+  "claim": "OpenAI's GPT-6.3 Astra created a 45-second Mecha Battle animation from scratch using only code and no external assets, taking 25 minutes.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2026-12-11",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131493531911090261",
+    "url": "https://x.com/AiBattle_/status/2131493531911090261",
+    "created_at": "2026-12-11T20:57:13Z",
+    "text": "GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds)\n\nAstra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25 minutes https://t.co/A9hb0ProQl",
+    "likes": 68,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "The post shows or links to a specific animation, but no independent source verifies that GPT‑6.3 Astra created the 45-second video entirely from code, used no external assets, or completed it in 25 minutes.",
+   "evidence": [
+    {
+     "title": "Introducing GPT‑6.3 Astra | OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "chrisgpt-2131497771006046484",
+  "handle": "ChrisGPT",
+  "date": "2026-12-11T21:14:04Z",
+  "claim": "GPT-6.3 Astra created a stop-motion-style 3D claymation entirely in Blender, running headlessly, in 10 minutes.",
+  "lab": "OpenAI",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-10",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131497771006046484",
+    "url": "https://x.com/ChrisGPT/status/2131497771006046484",
+    "created_at": "2026-12-11T21:14:04Z",
+    "text": "GPT 6.3 Astra created created this stop-motion-style 3D claymation entirely in Blender, running headlessly in 10 minutes btw. https://t.co/5pyzttEql5",
+    "likes": 181,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:34:36Z",
+  "feed_date": "2026-12-11T23:34:36Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": null,
+   "official_date": null,
+   "explanation": "No independent source confirms the specific claymation was made entirely in Blender, ran headlessly, or took 10 minutes. OpenAI’s broader claims about creative output do not verify this particular workflow or timing.",
+   "evidence": [
+    {
+     "title": "Introducing GPT‑6.3 Astra | OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "flowersslop-2131500950242328653",
+  "handle": "flowersslop",
+  "date": "2026-12-11T21:26:42Z",
+  "claim": "Astra 6.3 attempts humor.",
+  "lab": "Other",
+  "topic": "model_capability",
+  "specificity": 2,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131500950242328653",
+    "url": "https://x.com/flowersslop/status/2131500950242328653",
+    "created_at": "2026-12-11T21:26:42Z",
+    "text": "6.3 astra attempting humor https://t.co/9fSASlOmsH",
+    "likes": 1322,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:20Z",
+  "feed_date": "2026-12-11T23:35:20Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "This is a firsthand observation of GPT-6.3 Astra attempting humor, not an independently testable announcement or leak. The post’s linked example does not independently establish the model’s behavior beyond that particular interaction.",
+   "evidence": [
+    {
+     "title": "Original post and linked example",
+     "url": "https://x.com/flowersslop/status/2131500950242328653"
+    },
+    {
+     "title": "GPT-6.3 Astra release announcement",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "flowersslop-2131502633139556638",
+  "handle": "flowersslop",
+  "date": "2026-12-11T21:33:23Z",
+  "claim": "Astra 6.3 worked on a Blender task for almost 60 seconds.",
+  "lab": "Other",
+  "topic": "model_capability",
+  "specificity": 4,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131502633139556638",
+    "url": "https://x.com/flowersslop/status/2131502633139556638",
+    "created_at": "2026-12-11T21:33:23Z",
+    "text": "told astra 6.3 to make the best thing it could in blender within a minute, and it actually worked for almost 60 seconds\n\ndoes it now have an intuitive sense of elapsed time? older models were notoriously bad at this https://t.co/OBySY2RzMr",
+    "likes": 52,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:20Z",
+  "feed_date": "2026-12-11T23:35:20Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "The post reports the author’s own timed Blender test. I found no independent confirmation of the session or its duration, so the specific claim that Astra worked for almost 60 seconds cannot be verified from public evidence.",
+   "evidence": [
+    {
+     "title": "Original post and linked example",
+     "url": "https://x.com/flowersslop/status/2131502633139556638"
+    },
+    {
+     "title": "GPT-6.3 Astra release announcement",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "aibattle_-2131514789084156390",
+  "handle": "AiBattle_",
+  "date": "2026-12-11T22:21:42Z",
+  "claim": "OpenAI's GPT-6.3 Astra persistent mode appears to be disabled by default in Codex and can be enabled in Settings > General.",
+  "lab": "OpenAI",
+  "topic": "product_feature",
+  "specificity": 4,
+  "significance": 2,
+  "resolve_by": "2027-06-09",
+  "hedged": true,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131514789084156390",
+    "url": "https://x.com/AiBattle_/status/2131514789084156390",
+    "created_at": "2026-12-11T22:21:42Z",
+    "text": "Persistent mode seems to be disabled by default for GPT-6.3 Astra in Codex. You can enable it by goin to Settings --&gt; General and then Persistent mode https://t.co/pETm51i3I5",
+    "likes": 52,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:37:47Z",
+  "feed_date": "2026-12-11T23:37:47Z",
+  "prune_checked": true,
+  "story_id": "tokengremlin-2124626712973492606",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "GPT-6.3 Astra and Persistent mode were publicly documented on December 11, 2026. Codex material and reporting support that Persistent was off by default and could be enabled in settings; this appears to be the poster’s own UI finding, not a prior relay.",
+   "evidence": [
+    {
+     "title": "GPT-6.3 Astra System Card",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/agentic-safe-completions"
+    },
+    {
+     "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT",
+     "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-11T23:45:20Z"
+  }
+ },
+ {
+  "id": "flowersslop-2131517689004757108",
+  "handle": "flowersslop",
+  "date": "2026-12-11T22:33:13Z",
+  "claim": "Astra 6.3 LIGHT built a Blender scene from scratch in six minutes using reference images at the lowest reasoning effort.",
+  "lab": "Other",
+  "topic": "model_capability",
+  "specificity": 5,
+  "significance": 3,
+  "resolve_by": "2027-06-09",
+  "hedged": false,
+  "source_type": "code_or_testing_evidence",
+  "cryptic": false,
+  "deadline_stated": false,
+  "tweets": [
+   {
+    "id": "2131517689004757108",
+    "url": "https://x.com/flowersslop/status/2131517689004757108",
+    "created_at": "2026-12-11T22:33:13Z",
+    "text": "astra 6.3 LIGHT built this in blender from scratch in 6 minutes using only my reference images\n\nofc it still looks awkward, but again: SIX MINUTES, lowest reasoning effort, and still 10x better than anything i've seen from any other model before after any amount of time https://t.co/IB4yAmFoOE",
+    "likes": 66,
+    "quoted": null
+   }
+  ],
+  "origin": "daily",
+  "first_seen": "2026-12-11T23:35:20Z",
+  "feed_date": "2026-12-11T23:35:20Z",
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "unverifiable",
+   "public_date": "2026-12-11",
+   "official_date": null,
+   "explanation": "This is a firsthand report of a six-minute Blender session at the lowest reasoning effort. No independent source verifies the session, timing, or the claimed quality comparison.",
+   "evidence": [
+    {
+     "title": "Original post and linked example",
+     "url": "https://x.com/flowersslop/status/2131517689004757108"
+    },
+    {
+     "title": "GPT-6.3 Astra release announcement",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "confidence": "low",
+   "resolved_at": "2026-12-11T23:45:20Z"
   }
  }
 ]
