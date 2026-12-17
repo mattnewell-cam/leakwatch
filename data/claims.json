@@ -213786,23 +213786,24 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-09-29",
    "official_date": "2026-09-29",
-   "explanation": "The post explicitly relays strings attributed to @M1Astra; that account’s Dots strings appeared earlier on September 29, before this post. OpenAI officially introduced dots that day, confirming the name and agent product, but the relay was already public.",
+   "explanation": "OpenAI announced dots on September 29, confirming the name and their role as agents. The announcement also supports the described messaging channels and customizable dot identities; no valid earlier public source for this post’s specific claim was found.",
    "evidence": [
-    {
-     "title": "OpenAI Code Strings: Surprising Clues to Smart Dots Agents",
-     "url": "https://www.progressiverobot.com/2026/09/29/openai-code-strings-dots-ai-agents/"
-    },
     {
      "title": "Introducing dots — OpenAI",
      "url": "https://openai.com/index/introducing-dots/"
+    },
+    {
+     "title": "OpenAI launches dots — TechCrunch",
+     "url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-10-11T01:29:38Z"
-  }
+   "resolved_at": "2026-12-17T13:12:14Z"
+  },
+  "feed_date": "2026-12-17T13:12:14Z"
  },
  {
   "id": "mark_k-2104808156790489451",
@@ -230206,17 +230207,21 @@
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-10-13",
    "official_date": null,
-   "explanation": "The post claimed Fable 5.5 had appeared in provider configurations, but no independent evidence confirms those specific sightings. Anthropic later announced Fable 5.2, which neither confirms nor rules out earlier private or temporary configuration entries.",
+   "explanation": "The post claims Fable 5.5 appeared in provider configurations, but the sightings were not independently verified; later coverage described the Azure listing and partner-access claims as unconfirmed. Anthropic’s documented follow-on was Fable 5.2, not Fable 5.5, which does not establish whether a configuration entry appeared.",
    "evidence": [
     {
-     "title": "Anthropic models announcements",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "Claude Fable 5.5: Leak Claims vs What Anthropic Confirms",
+     "url": "https://www.explainx.ai/blog/claude-fable-5-5-partner-access-azure-listing-claimed-vs-verified-2026"
+    },
+    {
+     "title": "Anthropic Model System Cards",
+     "url": "https://www.anthropic.com/system-cards"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -235415,22 +235420,22 @@
   "prune_checked": true,
   "story_id": "imjustnewatai-2111651488531677664",
   "resolution": {
-   "verdict": "true",
+   "verdict": "unverifiable",
    "public_date": "2026-10-18",
    "official_date": null,
-   "explanation": "The three Aurora model references were reported in OpenAI’s API on October 18, and a separate authenticated model-list check also found them. Reports differed on whether the entries remained visible to every user, so the claim that they were removed shortly after is best understood as the poster’s observed view rather than a universal API state.",
+   "explanation": "The three Aurora identifiers had already been publicly posted earlier on October 18. The additional claim that OpenAI removed them shortly afterward is an ephemeral API-state report; the later coverage found repeats TestingCatalog’s account, not independent confirmation of the removal.",
    "evidence": [
     {
-     "title": "OpenAI Aurora Models: What the API Leak Shows and Doesn't",
-     "url": "https://vandatateam.com/blog/openai-aurora-models"
+     "title": "Advance Intelligence: AI on X, Saturday, October 17",
+     "url": "https://www.advanceintelligence.ai/2026-10-17"
     },
     {
-     "title": "OpenAI Aurora Image Models Spotted in API and Arena Tests",
-     "url": "https://www.llms.blog/posts/openai-aurora-image-models-spotted-in-api-and-arena-tests-what-is-reported-and-what-is-not"
+     "title": "AI Insiders: Three unannounced OpenAI model names briefly surfaced in its API",
+     "url": "https://www.aiinsiders.net/article/three-unannounced-openai-model-names-briefly-surfaced-in"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -238873,21 +238878,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-22T11:55:41Z",
-  "feed_date": "2026-10-22T11:55:41Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "The post states that Google DeepMind has a larger image model in the works, but I found no independent confirmation of that project. Its stated deadline is April 19, 2027, which has not passed as of December 3, 2026.",
+   "verdict": "true",
+   "public_date": "2026-10-21",
+   "official_date": "2026-12-08",
+   "explanation": "Google announced Nano Banana 3, a new and more capable image model, on December 8, 2026—within the stated deadline. The post’s vague description of it as a “bigger” model is not a disclosed technical size claim, but the core claim that a stronger image model was in development and coming soon was borne out.",
    "evidence": [
     {
-     "title": "Nano Banana 2.1 Model Card — Google DeepMind",
-     "url": "https://deepmind.google/models/model-cards/nano-banana-2-1/"
+     "title": "Introducing Nano Banana 3 — Google DeepMind",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "title": "Create and edit images in Search with Nano Banana 3 — Google",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -247664,17 +247673,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-10-29",
    "official_date": null,
-   "explanation": "The post claims a Fable checkpoint produced a detailed SVG from an ordinary prompt, but the displayed example and attribution do not independently establish which model generated it or verify the prompting conditions. Anthropic later documented Fable 5.2’s 3D-design capabilities, but did not confirm this specific SVG claim.",
+   "explanation": "The post presents an SVG output as evidence of a newly spotted Fable checkpoint and describes its detail, but there is no independent public confirmation identifying the checkpoint or verifying the claimed prompt and model provenance. The artifact was shared publicly in the post, but the underlying model-specific claim remains unsettled.",
    "evidence": [
     {
-     "title": "Claude Fable — Anthropic",
-     "url": "https://www.anthropic.com/claude/fable"
+     "title": "Claude Fable 5.1 and Claude Mythos 5.1 — Anthropic",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-15T14:08:45Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   },
   "story_id": "chetaslua-2115805597887348879-2"
  },
@@ -256365,25 +256374,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-04T14:36:21Z",
-  "feed_date": "2026-11-04T14:36:21Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "BenchCAD 2.0 published GPT-6 Astra’s score of about 0.59 on October 12, 2026, but its public results do not report the claimed internal-model scores of 0.875 and 0.758. OpenAI has confirmed an internal model more capable than Astra, but these specific benchmark results have no independent confirmation.",
+   "verdict": "true",
+   "public_date": "2026-11-03",
+   "official_date": "2026-11-03",
+   "explanation": "OpenAI’s November 3 engineering post later reported an unnamed internal model averaging 0.875 on BenchCAD 2.0 versus 0.594 for GPT-6 Astra at its highest reasoning setting. The post’s comparison of the internal model’s lowest setting to Astra’s highest is also reflected in the published chart.",
    "evidence": [
     {
-     "title": "Introducing BenchCAD 2.0 — BenchCAD",
-     "url": "https://benchcad.com/blog/benchcad-2"
+     "title": "Accelerating engineering for the physical world — OpenAI",
+     "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
     },
     {
-     "title": "On the Navier–Stokes Millennium Prize Problem — OpenAI",
-     "url": "https://openai.com/index/navier-stokes-solution/"
+     "title": "BenchCAD news",
+     "url": "https://benchcad.com/news.html"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-04T14:53:57Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   },
   "story_id": "chetaslua-2117718097289502835"
  },
@@ -258223,26 +258232,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-05T14:43:05Z",
-  "feed_date": "2026-11-05T14:43:05Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "true",
    "public_date": "2026-11-04",
-   "official_date": null,
-   "explanation": "The post says GPT-6.2 Astra and Sol appeared on the Google Cloud Console quotas page and were coming soon, with a stated deadline of December 4, 2026. The quoted AiBattle post was timestamped one minute after TestingCatalog’s post, and no independent confirmation or official launch has established the claim yet; the deadline has not passed.",
+   "official_date": "2026-11-17",
+   "explanation": "The post reported GPT-6.2 Astra and Sol on Google Cloud Console quotas and said they were coming soon; Google’s model documentation lists GPT-6.2 Astra with fixed-quota support, and OpenAI released both models on November 17—within the stated December 4 deadline.",
    "evidence": [
     {
-     "title": "TechBooky report on the Google Cloud quota-page screenshot",
-     "url": "https://www.techbooky.com/gpt-6-2-astra-and-sol-names-surface-in-google-cloud-quotas/"
+     "title": "GPT 6.2 Astra — Google Cloud Documentation",
+     "url": "https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-2-astra"
     },
     {
-     "title": "AiBattle post timestamp and screenshot reference",
-     "url": "https://xitter.gq/alexmichael/status/2118125666185122173"
+     "title": "Introducing GPT-6.2 Astra and Sol — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-09T16:39:37Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -271622,25 +271631,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-14T13:40:24Z",
-  "feed_date": "2026-11-14T13:40:24Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
    "verdict": "true",
    "public_date": "2026-11-13",
-   "official_date": null,
-   "explanation": "The post makes a concrete code-discovery claim, not a claim that DeepSeek had launched subscriptions. IT Home independently reported on November 14 that DeepSeek’s web front end contained quota polling, exhaustion alerts, and quota-recovery notices; DeepSeek had not officially announced a related plan.",
+   "official_date": "2026-11-16",
+   "explanation": "The post reports a specific quota-exhaustion notification in DeepSeek’s web code; subsequent reporting described quota-management code with exhaustion banners, and users encountered quota limits from November 16. The quoted post mentioned quota code more generally, but not this specific notification detail.",
    "evidence": [
     {
-     "title": "DeepSeek 前端代码出现“额度耗尽”提示，开发者猜测将首次推出 C 端付费方案",
-     "url": "https://www.ithome.com/1/027/038.htm"
+     "title": "DeepSeek web code shows quota management — Pandaily",
+     "url": "https://pandaily.com/deepseek-web-frontend-code-quota-management-coding-plan-unannounced/"
     },
     {
-     "title": "DeepSeek’s chat site carries quota code, and DeepSeek hasn’t announced a plan",
+     "title": "DeepSeek chat site code shows quotas, no plan announced",
      "url": "https://news.sulat.com/2026/11/14/deepseek-chat-quota-code/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -274465,21 +274474,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-17T16:03:53Z",
-  "feed_date": "2026-11-17T16:03:53Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "Anthropic lists Fable and Opus as distinct model names, but public information does not establish whether Fable is internally Opus rebranded. The post’s claim about their underlying identity cannot be independently confirmed or refuted from available public evidence.",
+   "explanation": "Anthropic describes Fable 5.1 as succeeding Fable 5, while its public model releases list Fable and Opus as distinct model lines; the post’s claim that Fable is simply Opus rebranded is contradicted by that product history.",
    "evidence": [
     {
-     "title": "Anthropic models",
+     "title": "Claude Fable 5.1 and Claude Mythos 5.1 — Anthropic",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+    },
+    {
+     "title": "Anthropic models and announcements",
      "url": "https://www.anthropic.com/news/models"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -275002,21 +275015,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-17T16:06:16Z",
-  "feed_date": "2026-11-17T16:06:16Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "mostly_true",
    "public_date": "2026-11-16",
-   "official_date": null,
-   "explanation": "The quoted code sighting disclosed a Gemini 4 Neon reference, but the claims that it is a faster Flash model, has about 30B parameters, and reaches GPT-6-level capability were not independently confirmed. These specifications remain unverified.",
+   "official_date": "2026-11-18",
+   "explanation": "Gemini 4 Neon launched on November 18, described as delivering Carbon-level capability at Flash speeds, broadly supporting the speed claim. Google has not disclosed a roughly 30B parameter count or independently established the GPT-6-level comparison.",
    "evidence": [
     {
-     "title": "AI Tracker Bot’s Gemini 4 Neon code-reference post",
-     "url": "https://www.teapawt.org/aitrackerbot/status/2122421307656602040"
+     "title": "Introducing Gemini 4 Neon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    },
+    {
+     "title": "Gemini 4 Neon launches: Carbon quality at Flash speeds, for AI Pro",
+     "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   },
   "story_id": "imjustnewatai-2122427426751869237"
  },
@@ -275084,17 +275101,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-11-16",
    "official_date": null,
-   "explanation": "This is a specific observation about what was highlighted in the SpaceXSI console on November 16. Grok 4.3 is publicly documented, but I found no independent evidence confirming that it was still highlighted in that console then.",
+   "explanation": "Grok 4.3 was already documented as an available SpaceXSI model, but the available public evidence does not independently establish that it was still highlighted in the console on November 16. That precise UI-state claim remains unverified.",
    "evidence": [
     {
-     "title": "Grok 4.3 — SpaceXSI Docs",
-     "url": "https://docs.x.ai/developers/models/grok-4.3"
+     "title": "SpaceXSI Docs: Grok 4.3",
+     "url": "https://docs.grok.com/developers/models/grok-4.3"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -275277,21 +275294,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-17T16:05:37Z",
-  "feed_date": "2026-11-17T16:05:37Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-11-17",
+   "verdict": "false",
+   "public_date": null,
    "official_date": null,
-   "explanation": "Earlier Krypton Arena rumors involved the Hydrogen label, not the claimed gemini-4-carbon alias. I found no independent confirmation that a Krypton checkpoint was available on Arena under that alias or that a new checkpoint had appeared.",
+   "explanation": "The post says a Gemini 4 Krypton checkpoint was on Arena under `gemini-4-carbon`; the available reporting instead describes earlier Krypton sightings under the Hydrogen label, with a prominent Arena attribution later retracted as Hydrogen at higher reasoning effort. I found no independent confirmation of a Krypton checkpoint on Arena under the Carbon name.",
    "evidence": [
     {
      "title": "Gemini 4 Krypton Release Date: What We Actually Know",
      "url": "https://cellcog.ai/blog/gemini-4-krypton-release-date/"
+    },
+    {
+     "title": "Gemini 4 Krypton Leak: No Model ID, No Price, No Row",
+     "url": "https://www.orcarouter.ai/blog/gemini-4-krypton-leak"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-17T16:13:56Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -277393,21 +277414,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-19T16:10:11Z",
-  "feed_date": "2026-11-19T16:10:11Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "partly_true",
    "public_date": "2026-11-18",
-   "official_date": null,
-   "explanation": "Google officially launched Gemini 4 Neon on November 18, 2026, but that does not establish the post’s separate, unnamed claim that other models outside the usual lineup were close to launch. Its stated December 18 deadline has not passed as of December 3.",
+   "official_date": "2026-11-18",
+   "explanation": "Google launched Gemini 4 Neon on November 18, the same day as the post, supporting the claim that a model was close to launch. The post’s suggestion that it did not fit the usual lineup is unclear: Neon was presented as another Gemini 4 model in Google’s existing lineup.",
    "evidence": [
     {
-     "title": "Introducing Gemini 4 Neon — Google",
+     "title": "Introducing Gemini 4 Neon",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    },
+    {
+     "title": "Gemini 4 Neon launches: Carbon quality at Flash speeds, for AI Pro",
+     "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -277530,22 +277555,22 @@
   "feed_date": "2026-11-19T16:14:59Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "true",
    "public_date": "2026-11-18",
    "official_date": null,
-   "explanation": "Gemini 4 Neon was officially announced, but the specific claim that AI Studio source code listed it alongside a related “Cobalt” model rests on an unverified code screenshot; Google has not confirmed Cobalt. The post appears to have made that specific code claim before the later report of the same screenshot.",
+   "explanation": "The AI Studio code listing naming Neon alongside Cobalt was posted by AiBattle on November 18 and was independently reported later that day by TestingCatalog. Neon subsequently launched, but Google has not officially confirmed that Cobalt is a model or explained its status.",
    "evidence": [
     {
-     "title": "Gemini 4 Neon and the New “Cobalt” Name: What Google AI Studio’s Code Actually Reveals",
+     "title": "Gemini 4 Cobalt Leak: What AI Studio's Code Reveals",
      "url": "https://www.orcarouter.ai/blog/gemini-4-cobalt-neon-ai-studio-leak"
     },
     {
-     "title": "Introducing Gemini 4 Neon — Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+     "title": "TestingCatalog post reporting Neon and Cobalt in AI Studio code",
+     "url": "https://x.com/testingcatalog"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   },
   "story_id": "chrisgpt-2108655565761020169"
  },
@@ -278396,18 +278421,18 @@
   "feed_date": "2026-11-19T15:58:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "unverifiable",
    "public_date": "2026-11-19",
    "official_date": null,
-   "explanation": "TestingCatalog reported that the three writing modes appeared in Gemini Notebook’s note editor, but Google had not announced or released them, and the report does not independently confirm the underlying code find. The stated deadline, May 18, 2027, remains in the future.",
+   "explanation": "The post is a specific code-based finding about three Gemini Notebook writing modes. Its own outlet’s later coverage describes the same finding, but I found no independent confirmation that Google was working on these modes or an official release by the stated May 18, 2027 deadline.",
    "evidence": [
     {
-     "title": "Google prepares Writing Modes for Gemini Notebook notes — TestingCatalog",
+     "title": "Google prepares Writing Modes for Gemini Notebook notes",
      "url": "https://www.testingcatalog.com/google-prepares-writing-modes-for-gemini-notebook-notes/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "resolved_at": "2026-12-17T13:12:14Z"
   }
  },
  {
@@ -292975,22 +293000,26 @@
   "feed_date": "2026-12-03T07:28:01Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "partly_true",
    "public_date": "2026-12-02",
    "official_date": null,
-   "explanation": "The Antigravity insiders build is publicly identifiable, but I found no independent verification that it contains the full list of features in the post. With no deadline stated, the code claim remains pending rather than false.",
+   "explanation": "Independent reporting and Google’s later Antigravity documentation support several listed capabilities, including native computer use, remote agent work, and Drive connections. I could not verify the full list of features or that every item was present in the cited Insiders build, so the broad code-inventory claim is only partly substantiated.",
    "evidence": [
     {
-     "title": "Insiders build 1.0.20261201222332 referenced in a public post",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=217253&page=1"
+     "title": "Google prepares Computer Use for Antigravity on macOS",
+     "url": "https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos/"
     },
     {
-     "title": "Google Antigravity documentation",
-     "url": "https://antigravity.google/docs/overview"
+     "title": "Google Antigravity Remote Agents documentation",
+     "url": "https://antigravity.google/docs/remote-agents/"
+    },
+    {
+     "title": "Google Antigravity documentation: Working remotely",
+     "url": "https://antigravity.google/docs/learn/working-remotely/"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-17T13:12:14Z"
   },
   "story_id": "statswire-2128076681046876594"
  },
@@ -293250,21 +293279,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-03T07:27:02Z",
-  "feed_date": "2026-12-03T07:27:02Z",
+  "feed_date": "2026-12-17T13:12:14Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "mostly_true",
    "public_date": "2026-12-02",
-   "official_date": null,
-   "explanation": "I found no independent confirmation of Nano Banana 3 or the specific interactive sticker feature. The stated May 31, 2027 deadline has not passed; Google’s available public model information does not confirm this feature.",
+   "official_date": "2026-12-08",
+   "explanation": "Nano Banana 3 launched in the Gemini app on December 8, before the stated May 31, 2027 deadline, and Google documented interactive image editing and custom stickers. The post’s distinctive “interactive popping banana stickers” description is not an exact description of the announced sticker feature.",
    "evidence": [
     {
-     "title": "Nano Banana 3 & Next: Still Unreleased, Leaks Explained",
-     "url": "https://aireiter.com/blog/nano-banana-3-next-release-status"
+     "title": "Introducing Nano Banana 3",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "title": "Nano Banana 3 — Google DeepMind",
+     "url": "https://deepmind.google/models/nano-banana/nano-banana-3/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-03T07:33:34Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-17T13:12:14Z"
   },
   "story_id": "pankajkumar_dev-2128088523026890795-3"
  },
@@ -309280,7 +309313,25 @@
   "first_seen": "2026-12-11T23:33:15Z",
   "feed_date": "2026-12-11T23:33:15Z",
   "prune_checked": true,
-  "story_id": "aibattle_-2131465291745939754"
+  "story_id": "aibattle_-2131465291745939754",
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "OpenAI released GPT-6.3 Astra on December 11 and confirmed native audio/video understanding and three times the GPT-6.2 Astra usage for Plus, Pro, and Business users, as claimed.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.3 Astra — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "GPT-6.3 Astra system card — OpenAI",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-17T13:12:14Z"
+  }
  },
  {
   "id": "chetaslua-2131480885203710069-2",
