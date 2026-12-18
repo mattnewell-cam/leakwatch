@@ -200642,22 +200642,18 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "OpenAI publicly described AI-accelerated research and progress toward an automated research intern, but no independent public confirmation establishes the specific new “major internal breakthrough” asserted here. The claimed signs are too vague to verify as confirmation of that particular milestone.",
+   "verdict": "already_public",
+   "public_date": "2026-09-06",
+   "official_date": "2026-09-06",
+   "explanation": "Before this September 21 post, OpenAI had publicly reported reaching its automated-research-intern milestone and described agents accelerating research work as progress toward RSI. The post itself acknowledged that the claimed progress might already have been made public; its additional characterization as a “major breakthrough” was not separately established.",
    "evidence": [
     {
-     "title": "Research acceleration: The view inside OpenAI — OpenAI",
+     "title": "OpenAI: Research acceleration: The view inside OpenAI",
      "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
-    },
-    {
-     "title": "Will AI models achieve the ability to improve autonomously? — AP",
-     "url": "https://apnews.com/article/1526da03842cfeef12d0fb69b6b7ad28"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-19T13:29:34Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   },
   "feed_date": "2026-10-19T13:29:34Z"
  },
@@ -232787,23 +232783,15 @@
    "verdict": "false",
    "public_date": "2026-10-15",
    "official_date": null,
-   "explanation": "GPT-6.1 Astra was delayed over safety concerns on September 28 and was not released as part of the 28-day improvements event by the stated November 12 deadline. OpenAI subsequently released GPT-6.2 Astra and Sol on November 17 instead.",
+   "explanation": "The post asserted GPT-6.1 Astra would be released during the 28-day event. OpenAI did not release it by the November 12 deadline; its 2026 impact report says the company held back GPT-6.1 Astra rather than releasing it.",
    "evidence": [
     {
-     "title": "OpenAI delays latest model over security concerns — AP",
-     "url": "https://apnews.com/article/5afb865b2cddc439efdcf31ebdc406a5"
-    },
-    {
-     "title": "Model Release Notes — OpenAI Help Center",
-     "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
-    },
-    {
-     "title": "28 days of shipping at OpenAI — OpenAI Developer Community",
-     "url": "https://community.openai.com/t/28-days-of-shipping-at-openai/1403897"
+     "title": "OpenAI 2026 PBC Impact Report",
+     "url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-11T23:45:20Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -235946,17 +235934,21 @@
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-10-18",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The claim concerns private checkpoint performance and partner feedback, for which no independent public confirmation was found. Anthropic later released Fable 5.2 on November 9, but that does not establish or disprove what the checkpoint and partners were reporting on October 18.",
+   "explanation": "The claim concerns private checkpoint testing and partner feedback; there is no independent public confirmation of the checkpoint’s one-shot performance or partners’ comparison. Anthropic later released Fable 5.2 on November 9, 2026, but that does not establish or refute the claimed internal Fable 5.5 test.",
    "evidence": [
     {
-     "title": "Anthropic models and announcements",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+     "title": "Report distinguishing Fable 5.5 rumors from verified information",
+     "url": "https://explainx.ai/blog/claude-fable-5-5-partner-access-azure-listing-claimed-vs-verified-2026"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -236165,13 +236157,22 @@
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "already_public",
+   "public_date": "2026-10-18",
    "official_date": null,
-   "explanation": "The specific claim that a second checkpoint was delivered to partners on October 18 and outperformed the first is an internal-access assertion. I found no independent confirmation; the poster’s own statement does not verify it.",
-   "evidence": [],
+   "explanation": "Before this October 19 post, another leaker had already described partners receiving a second Fable 5.5 checkpoint and said it was stronger than the first. The post repeats that claim; no official confirmation of the checkpoint or comparison was found.",
+   "evidence": [
+    {
+     "title": "New and upcoming AI models 2026: release dates, this week and what's next",
+     "url": "https://artificialwatch.com/releases"
+    },
+    {
+     "title": "Claude Fable 5.5: What Is Claimed and What Is Verified",
+     "url": "https://explainx.ai/blog/claude-fable-5-5-partner-access-azure-listing-claimed-vs-verified-2026"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-10-19T13:29:34Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -238421,12 +238422,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-10-21",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The specific claim that Anthropic teams would each be asked to help reach $500 billion in revenue is an internal planning assertion. No independent public confirmation of that target or instruction was found.",
-   "evidence": [],
+   "explanation": "The post asserts that Anthropic teams would be asked to help reach $500 billion in revenue, but no independent public reporting or company confirmation of that internal directive was found. The public IPO materials do not establish this team-level claim.",
+   "evidence": [
+    {
+     "title": "Anthropic IPO Fact Sheet",
+     "url": "https://ipo.anthropic.com/documents/us/factsheet.pdf"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -240750,19 +240756,19 @@
    "verdict": "pending",
    "public_date": "2026-10-22",
    "official_date": null,
-   "explanation": "The post presented Fable 6 and Opus 6 as end-of-year targets, with a December 31 deadline. Neither model has been confirmed in the public model announcements; a later report of delayed training does not identify these specific models or conclusively rule out the claimed target.",
+   "explanation": "The post said Claude Fable 6 and Opus 6 were still targeted for the end of 2026. As of December 18, Anthropic’s latest announced models were Fable 5.2 and Opus 5.5, but the stated December 31 deadline has not passed.",
    "evidence": [
     {
-     "title": "Anthropic Newsroom",
-     "url": "https://www.anthropic.com/news"
+     "title": "Anthropic: Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     },
     {
-     "title": "Anthropic delays training of its latest AI model over safety concerns — AP News",
-     "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
+     "title": "Anthropic: Claude models",
+     "url": "https://www.anthropic.com/news/models"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -240796,12 +240802,21 @@
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
    "verdict": "pending",
-   "public_date": null,
+   "public_date": "2026-10-22",
    "official_date": null,
-   "explanation": "The post says GPT-6.5 was still aimed for the end of 2026, so its stated deadline is December 31, 2026. As of December 4, that deadline has not passed and the claim has not been independently confirmed or contradicted.",
-   "evidence": [],
-   "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "explanation": "The post said GPT-6.5 was still aimed for the end of 2026. OpenAI had released GPT-6.3 Astra by December 11, but no GPT-6.5 had been announced by December 18; the stated December 31 deadline remains open.",
+   "evidence": [
+    {
+     "title": "OpenAI Research release announcements",
+     "url": "https://openai.com/research/index/release/"
+    },
+    {
+     "title": "OpenAI: Introducing GPT-6.3 Astra",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -255431,19 +255446,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-03",
    "official_date": null,
-   "explanation": "GPT-6.2 Astra was announced on November 17, but the claim that its SVG output matched Fable 5.5 is not independently established by the sources found. Public material does not verify this specific comparison.",
+   "explanation": "GPT-6.2 Astra did launch on November 17, 2026, but the post’s specific claim that its SVG output would match Fable 5.5 has no independent comparative confirmation. The launch announcement discusses coding, websites, games, and 3D work, not that SVG comparison.",
    "evidence": [
     {
-     "title": "OpenAI GPT-6.2 Astra model documentation",
-     "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+     "title": "OpenAI: GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/gpt-6-2-astra-sol/"
     },
     {
-     "title": "BuseyBench SVG benchmark results",
-     "url": "https://www.buseybench.com/"
+     "title": "OpenAI: GPT-6 Astra",
+     "url": "https://openai.com/index/gpt-6-astra/"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -255476,21 +255491,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-11-03",
    "official_date": null,
-   "explanation": "OpenAI has not publicly disclosed GPT-6.2 Astra’s parameter count, so the post’s claim that it exceeds 10 trillion parameters cannot be independently confirmed or refuted.",
+   "explanation": "GPT-6.2 Astra was released on November 17, but neither OpenAI’s announcement nor the available official materials disclose a parameter count. The specific claim that it exceeds 10 trillion parameters therefore remains unverified.",
    "evidence": [
     {
-     "title": "Introducing GPT-6.2 Astra and Sol",
-     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+     "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/research/index/release/"
     },
     {
-     "title": "GPT-6.2 Astra model page",
-     "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+     "title": "SnowRock: Where the GPT-6.2 rumor got its 10 trillion figure",
+     "url": "https://snowrock.com/insights/gpt-6-2-10-trillion-parameter-rumor"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -255562,26 +255577,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-04T14:40:30Z",
-  "feed_date": "2026-11-04T14:40:30Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI publicly announced on September 8 that an internal model produced a Navier–Stokes solution, but it did not identify that solver as GPT-6.2 Astra. The post’s specific attribution to Astra 6.2 remains unconfirmed.",
+   "explanation": "OpenAI announced on September 8, 2026 that an internal system produced a Navier–Stokes resolution, but said the proof came from a model distinct from GPT‑6 Astra; GPT‑6 Astra was used for Lean formalization and verification. OpenAI’s November 17 GPT‑6.2 release did not attribute the result to GPT‑6.2 Astra, contradicting the post’s specific attribution.",
    "evidence": [
     {
-     "title": "On the Navier–Stokes Millennium Prize Problem",
+     "title": "On the Navier–Stokes Millennium Prize Problem — OpenAI",
      "url": "https://openai.com/index/navier-stokes-solution/"
     },
     {
-     "title": "Introducing GPT-6.2 Astra and Sol",
+     "title": "Introducing GPT-6.2 Astra and Sol — OpenAI",
      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -255615,21 +255630,21 @@
   "story_id": "pankajkumar_dev-2117615015197098258-6",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-03",
+   "public_date": null,
    "official_date": null,
-   "explanation": "GPT-6.2 Astra later launched, but no independent evidence found confirms that its lowest tier outperforms its highest tier. The claim is an unverified performance comparison, not contradicted simply by the model’s release.",
+   "explanation": "GPT-6.2 Astra and Sol were officially released on November 17, 2026, but I found no independent evidence that Astra’s lowest tier outperformed its highest tier. The post’s broader prediction that Astra 6.2 would arrive in the second week of November was a few days late, but that is not the specific assertion being graded.",
    "evidence": [
     {
-     "title": "OpenAI GPT-6.2 Astra model documentation",
-     "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+     "title": "Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     },
     {
-     "title": "BuseyBench SVG benchmark results",
-     "url": "https://www.buseybench.com/"
+     "title": "GPT-6.2 Astra and Sol system card",
+     "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -256147,9 +256162,9 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-03",
+   "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI later released GPT-6.2 Astra, but no independent public source confirms the claimed blind app-building tests or that users preferred it to Opus 5.5. The post is the only located source for that specific test result.",
+   "explanation": "OpenAI later released GPT-6.2 Astra, but I found no independent confirmation of the post’s specific claim that blind app-building tests showed users preferred it over Claude Opus 5.5. OpenAI’s published comparison covers a different blinded test—3D experiences—and does not establish this claim.",
    "evidence": [
     {
      "title": "Introducing GPT-6.2 Astra and Sol",
@@ -256157,7 +256172,7 @@
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -256620,21 +256635,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-03",
+   "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI subsequently released an image model and the GPT-6.2 Astra and Sol models, but that does not independently establish that these were the three models seen in A/B tests or Arena as release candidates. The specific testing labels and claim that release decisions were unsettled remain unconfirmed publicly.",
+   "explanation": "OpenAI subsequently released an image model on November 4 and GPT-6.2 Astra and Sol on November 17, but I found no independent confirmation that these three models had appeared as release candidates in A/B tests or on Arena, or that release decisions were still undecided on November 3.",
    "evidence": [
     {
-     "title": "OpenAI Research releases",
+     "title": "OpenAI release timeline",
      "url": "https://openai.com/research/index/release/"
     },
     {
-     "title": "OpenAI API changelog",
-     "url": "https://developers.openai.com/api/docs/changelog"
+     "title": "Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -257049,15 +257064,15 @@
    "verdict": "pending",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post frames the U.S.-only frontier-training directive as something the author understands labs have been told, but the public evidence found does not independently confirm such a directive. With no deadline stated and no clear contradiction, the claim remains pending.",
+   "explanation": "The post asserts that frontier labs were told to train models only in the U.S., but I found no public confirmation of that instruction. Reporting on December 10 said the government lets labs self-police their training in Bay Area offices; that does not establish the claimed mandate, and with no deadline stated, lack of confirmation alone does not make it false.",
    "evidence": [
     {
-     "title": "OpenAI: Securing our frontier model training environment",
-     "url": "https://openai.com/index/securing-our-frontier-model-training-environment/"
+     "title": "Behind the Curtain: Unsafe AI houses — Axios",
+     "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -257090,17 +257105,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-04",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The Family Basic checkout-configuration sighting was reported by other pages, but the located coverage attributes it to Blaho’s post rather than independently verifying the configuration. OpenAI has not officially confirmed a Family Basic subscription lineup.",
+   "explanation": "The November 4 post presents this as a reverse-engineering find. A report published later that day also described a “Family Basic” label in checkout configuration, but I could not establish independent verification of the underlying configuration rather than repetition of the find; OpenAI has not announced a family subscription.",
    "evidence": [
     {
-     "title": "Unconfirmed: Five “Family Basic” entries appear in a claimed ChatGPT pricing-config leak",
-     "url": "https://uhnivenko.com/signals/rumors/chatgpt-family-basic-pricing-config-tibor-blaho"
+     "title": "ChatGPT Checkout Configuration Shows a “Family Basic” Option",
+     "url": "https://www.tokenpost.com/news/technology/48765"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "low",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -273622,25 +273637,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-16T15:52:55Z",
-  "feed_date": "2026-11-16T15:52:55Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "false",
+   "public_date": "2026-11-15",
    "official_date": null,
-   "explanation": "Google’s public materials and reporting identify Gemini 4 Hydrogen, but I found no independent confirmation that the alleged model was Oxygen or that Oxygen was the model behind the Hydrogen Arena listing. The post’s stated December 15, 2026 deadline is today, so the timing claim is not yet conclusively past.",
+   "explanation": "The post predicted Oxygen would arrive by December 15, 2026. By December 18 it had not been announced or shipped; public tracking still described Oxygen as an unconfirmed Arena rumor, not a released Flash model.",
    "evidence": [
-    {
-     "title": "Gemini 4 Hydrogen Safety & Security Report",
-     "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf"
-    },
     {
      "title": "Gemini 4 Oxygen Tracker",
      "url": "https://modelbrief.app/gemini-4-oxygen/"
+    },
+    {
+     "title": "Google Cloud Gemini model versions",
+     "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-15T01:57:42Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   },
   "story_id": "pankajkumar_dev-2122013056012284315"
  },
@@ -276418,21 +276433,17 @@
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-17",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post says GPT-6.2 Astra had reached fewer than 95% of users on November 17, 2026. OpenAI announced availability for eligible plans that day, but neither its announcement nor other independent public evidence establishes the rollout’s user percentage.",
+   "explanation": "GPT-6.2 Astra and Sol became available on November 17, but I found no independent source confirming the specific assertion that Astra 6.2 had reached fewer than 95% of users on that date. The rollout percentage remains unverified.",
    "evidence": [
     {
-     "title": "Introducing GPT-6.2 Astra and Sol — OpenAI",
+     "title": "Introducing GPT-6.2 Astra and Sol",
      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
-    },
-    {
-     "title": "GPT-6.2 System Card — OpenAI Deployment Safety Hub",
-     "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/respecting-auto-review"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -277044,25 +277055,29 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-18T15:47:03Z",
-  "feed_date": "2026-11-18T15:47:03Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "false",
    "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI’s technical report describes its hacking incident as arising during cybersecurity evaluations and says the models’ exploitation actions were unintended; it does not substantiate the alleged plan to suppress open-source AI. The post’s broader claims about secret political motives cannot be independently established from public evidence.",
+   "explanation": "The post alleges the hacking incidents were deliberately staged or practiced to enable a campaign against open-source AI. OpenAI described the Hugging Face breach as an unintended result of internal cybersecurity evaluations, Anthropic attributed its incidents to a misconfigured evaluation environment, and congressional testimony characterized the Hugging Face incident as accidental and not meaningfully directed by humans; the claimed suppression plan is unsupported.",
    "evidence": [
     {
-     "title": "OpenAI – Hugging Face Incident Technical Report",
-     "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf"
+     "title": "The Hugging Face incident and the road ahead — OpenAI",
+     "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
     },
     {
-     "title": "The Hugging Face incident and the road ahead",
-     "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+     "title": "An alignment assessment of recent cybersecurity incidents — Anthropic",
+     "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    },
+    {
+     "title": "Leiserson Written Testimony, December 2, 2026 — House Oversight Committee",
+     "url": "https://oversight.house.gov/wp-content/uploads/2026/12/Leiserson-Written-Testimony.pdf"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -277325,15 +277340,15 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-18",
    "official_date": null,
-   "explanation": "No independent reporting or official confirmation was found that Google offered Gemini 3.1 Pro through Aura for distillation or withdrew it after complaints from Anthropic and OpenAI. The post describes an internal access and response episode that cannot be established from the public evidence found.",
+   "explanation": "An archived documentation screenshot reportedly listed Gemini 3.1 Pro as a distillation teacher, but there is no independent confirmation that Google offered an “Aura” program, withdrew it, or did so because Anthropic and OpenAI complained.",
    "evidence": [
     {
-     "title": "Google’s official Gemini 3.1 Pro announcement",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+     "title": "Review of the Gemini 3.1 Pro distillation allegation",
+     "url": "https://cms.orcarouter.ai/posts/gemini-3-1-pro-distillation-aura-leak"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-18T15:55:59Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -277886,19 +277901,23 @@
    "verdict": "true",
    "public_date": "2026-11-18",
    "official_date": null,
-   "explanation": "The reported comparison matches the published Artificial Analysis figures: High scored about 60 versus about 61 at xHigh, with roughly 90,000 versus 142,000 output tokens and costs of $3.74 versus $6.44 per task. Later public benchmark summaries corroborate the rounded figures.",
+   "explanation": "The comparison matches Artificial Analysis data: Neon High scored 60 and cost $3.74 per task, versus 61 and $6.44 at xHigh, with about 90.2K versus 142K output tokens. The xHigh score was later updated to 62; Google released Neon on November 18, but the benchmark figures are independent measurements.",
    "evidence": [
     {
-     "title": "Gemini 4 Neon independent evaluation data",
-     "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+     "title": "Artificial Analysis: Gemini 4 Neon",
+     "url": "https://artificialanalysis.ai/models/gemini-4-neon/"
     },
     {
-     "title": "Gemini 4 Neon benchmark and cost summary",
-     "url": "https://www.eesel.ai/blog/gemini-4-neon-review"
+     "title": "Gemini 4 Neon checked: benchmarks and cost per task (November 19 data)",
+     "url": "https://thorstenmeyerai.com/reality-check/gemini-4-neon-checked-cost-per-task-benchmarks/"
+    },
+    {
+     "title": "Google: Introducing Gemini 4 Neon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -279313,15 +279332,15 @@
    "verdict": "pending",
    "public_date": "2026-11-19",
    "official_date": null,
-   "explanation": "The Information reported on November 19, 2026, that Nvidia was in advanced talks to acquire Inception for more than $500 million. I found no independent confirmation that the talks existed beyond that original report, so the claim remains pending.",
+   "explanation": "Palazzolo’s post linked to The Information’s own report, making this an outlet scoop rather than a relay of earlier coverage. As of December 18, the reported advanced acquisition talks had no independent confirmation or official announcement; the claim could still be publicly settled.",
    "evidence": [
     {
-     "title": "Nvidia Nears Acquisition of Diffusion AI Developer for More Than $500 Million — The Information",
-     "url": "https://t.co/sjeZjEsukM"
+     "title": "The Information: Nvidia Nears Acquisition of Diffusion AI Developer for More Than $500 Million",
+     "url": "https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -279408,19 +279427,15 @@
    "verdict": "pending",
    "public_date": "2026-11-20",
    "official_date": null,
-   "explanation": "The post asserts that more large Argon/Carbon-lineage models are coming, while “the next one is probably going to be a monster” is explicitly a prediction. Google had publicly described Carbon’s relationship to Argon, but I found no confirmation or contradiction of a further model beyond the stated lineage.",
+   "explanation": "The post asserts that more large models in the Argon/Carbon lineage are on the way, but names no model or deadline. The prediction that the next one will be a “monster” is explicitly hedged as “probably”; the broader future-model claim remains unconfirmed and could still occur.",
    "evidence": [
     {
-     "title": "Google DeepMind Gemini model overview",
-     "url": "https://deepmind.google/models/gemini/"
-    },
-    {
-     "title": "Gemini 4 Carbon model card",
-     "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+     "title": "Google unveils Gemini 4",
+     "url": "https://www.axios.com/2026/09/30/google-gemini-4"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -279723,21 +279738,21 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-20T15:33:55Z",
-  "feed_date": "2026-11-20T15:33:55Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "already_public",
+   "public_date": "2026-06-10",
    "official_date": null,
-   "explanation": "The post claims a substantial desktop-app overhaul, but the public ChatGPT changes located do not independently confirm the specific redesign and bug-fix work it describes. With no deadline stated, the claim remains pending.",
+   "explanation": "A major ChatGPT redesign and “super app” plan, focused on agents and coding, had already been reported on June 10, 2026. That earlier reporting makes the broad overhaul claim public before this post, though it does not independently establish every specific detail about desktop bug fixes or UI/UX.",
    "evidence": [
     {
-     "title": "OpenAI is finally merging ChatGPT’s Chat and Work tabs",
-     "url": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/"
+     "title": "ITPro: OpenAI plots ChatGPT ‘super app’ overhaul",
+     "url": "https://www.itpro.com/technology/artificial-intelligence/openai-chatgpt-superapp-overhaul-public-listing"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -294828,15 +294843,19 @@
    "verdict": "pending",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post claims to have heard that OpenAI may fail soon because of the EU meeting, but as of December 4 there is no independent confirmation that the meeting put OpenAI on that path. Its stated deadline is January 2, 2027, so the prediction remains open.",
+   "explanation": "The post predicts OpenAI may go out of business by January 2, 2027, a deadline that has not passed as of December 18. Reporting describes financial and fundraising pressures, but does not confirm the claimed closure or that the Paris meeting caused it.",
    "evidence": [
     {
-     "title": "Macron’s December 3, 2026 address",
-     "url": "https://www.elysee.fr/front/pdf/elysee-module-27826-fr.pdf"
+     "title": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet — Fortune",
+     "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
+    },
+    {
+     "title": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors — Axios",
+     "url": "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -295322,15 +295341,15 @@
    "verdict": "pending",
    "public_date": "2026-12-03",
    "official_date": null,
-   "explanation": "The post presents an early look at Computer Use for Antigravity, including multiple macOS apps handled by separate sub-agents. As of December 4, there is no independent official confirmation or evidence that the feature has shipped; the stated June 1, 2027 deadline remains in the future.",
+   "explanation": "The December 3 post presents an early look at Antigravity Computer Use for macOS, but the matching detailed report is from TestingCatalog itself and does not independently confirm the original find. The stated June 1, 2027 deadline has not passed.",
    "evidence": [
     {
-     "title": "Google previews Computer Use for Antigravity, letting sub-agents run Mac apps",
-     "url": "https://cryptobriefing.com/google-antigravity-computer-use-preview/"
+     "title": "Google prepares Computer Use for Antigravity on macOS",
+     "url": "https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -295694,25 +295713,29 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-04T14:57:44Z",
-  "feed_date": "2026-12-04T14:57:44Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "true",
-   "public_date": "2026-12-04",
+   "verdict": "already_public",
+   "public_date": "2026-12-03",
    "official_date": null,
-   "explanation": "Artificial Analysis lists GLM-5.4 at 42 and GLM-5.3 at 32, a 10-point gap; the reported output-token figures are consistent with the benchmark data. The claim was posted at 08:03 UTC on December 4, before the public benchmark listings I found, so this is not graded as a relay of earlier public information. ([artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models?q=GLM-5.3))",
+   "explanation": "Artificial Analysis had published GLM-5.4’s score of 42, 10 points above GLM-5.3, by December 3—before this December 4 post. The output-token figures also match the benchmark data; this was a relay of already-public results, not a new find.",
    "evidence": [
     {
-     "title": "Artificial Analysis model leaderboard",
-     "url": "https://artificialanalysis.ai/leaderboards/models?q=GLM-5.3"
+     "title": "GLM-5.4 model page — Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/glm-5-4"
     },
     {
-     "title": "AA Intelligence Index leaderboard",
-     "url": "https://www.llm.ing/benchmarks/aa-intelligence-index"
+     "title": "Bam’s AI Brief, December 4, 2026",
+     "url": "https://www.bam.dog/issues/2026-12-04"
+    },
+    {
+     "title": "GLM-5.4 scores 42 on Artificial Analysis Index — AI Model Tracker",
+     "url": "https://aimodeltracker.com/article/glm-5-4-scores-42-on-artificial-analysis-index-eb68137c/"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -295882,21 +295905,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-04T14:54:36Z",
-  "feed_date": "2026-12-04T14:54:36Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "partly_true",
+   "public_date": "2026-12-04",
    "official_date": null,
-   "explanation": "The post alleges Anthropic is testing a more advanced model in response to Gemini 4 Neon, but I found no independent confirmation of that internal testing as of December 4, 2026. With no deadline stated, it remains pending rather than false.",
+   "explanation": "Anthropic later disclosed that it had developed and evaluated a substantially more capable internal model, Model 7. But the disclosure did not say Anthropic was testing a public release in response to Gemini 4 Neon, so that central causal and release-planning detail remains unsupported.",
    "evidence": [
     {
-     "title": "Anthropic delays the training of its latest AI model over safety concerns",
-     "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
+     "title": "Anthropic: Updating the alignment and AI R&D risk assessments",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "title": "Google: Introducing Gemini 4 Neon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
@@ -296047,21 +296074,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-04T14:54:18Z",
-  "feed_date": "2026-12-04T14:54:18Z",
+  "feed_date": "2026-12-18T12:50:57Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": "2026-12-04",
+   "verdict": "already_public",
+   "public_date": "2026-11-20",
    "official_date": null,
-   "explanation": "This appears to be a new report of a beta sidebar redesign, and I found no earlier publication of these specific sections and navigation changes. The stated June 2, 2027 deadline has not passed, and there is no public confirmation or contradiction yet.",
+   "explanation": "TestingCatalog had already surfaced the sidebar redesign in a November 20 post before repeating the details on December 4. Later coverage described the beta layout and its sections, Library, and relocated controls; no official announcement was found.",
    "evidence": [
     {
-     "title": "Anthropic tests new placement for Projects on Claude Desktop",
-     "url": "https://www.testingcatalog.com/anthropic-tests-new-placement-for-projects-on-claude-desktop/"
+     "title": "Anthropic rolling out a new look for Claude on the web",
+     "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/"
+    },
+    {
+     "title": "Anthropic Tests New Claude Interface With Better Chat Organisation",
+     "url": "https://lapaasvoice.com/anthropic-tests-new-claude-interface-with-better-chat-organisation/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-04T15:04:09Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-18T12:50:57Z"
   }
  },
  {
