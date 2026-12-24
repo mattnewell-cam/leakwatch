@@ -71826,12 +71826,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-01-20",
    "official_date": null,
-   "explanation": "The post reports an observed A/B test of an unnamed new Gemini Pro model in AI Studio on January 20, 2026. Later Gemini releases do not identify that tested model or independently establish that this specific test occurred.",
-   "evidence": [],
+   "explanation": "The post is the only located report of a new Gemini Pro model being A/B tested in AI Studio on January 20. A later Gemini Pro release does not independently confirm that specific test or its timing.",
+   "evidence": [
+    {
+     "title": "Google announcement of Gemini 3.1 Pro",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -137516,19 +137521,15 @@
    "verdict": "unverifiable",
    "public_date": "2026-07-09",
    "official_date": null,
-   "explanation": "A July 15 report documents the Honeycomb label and screenshots that circulated after the poster’s July 9 posts, but it does not independently establish the model’s claimed controls, context window, or effort setting. Anthropic has not publicly confirmed Honeycomb or issued a corresponding system card in the evidence found.",
+   "explanation": "The post presents Honeycomb EAP and its listed specifications as a Cursor discovery. Later coverage describes the sighting but says Anthropic did not confirm the model, and provides no independent verification of the claimed capabilities or routing.",
    "evidence": [
     {
      "title": "Honeycomb briefly appears in Anthropic UI",
      "url": "https://thegputrade.com/news/honeycomb-briefly-appears-in-anthropic-ui-nt5lg731/"
-    },
-    {
-     "title": "Claude “Honeycomb” spotted and pulled from Cursor — Hacker News",
-     "url": "https://news.ycombinator.com/item?id=48842904"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -143220,22 +143221,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
+   "verdict": "true",
    "public_date": "2026-07-15",
    "official_date": null,
-   "explanation": "The Kivine–Kimi K3 speculation was already circulating on July 15, including in the earlier Linux.do discussion and the 15:01 UTC TestingCatalog post. Kimi K3 was announced July 16, but Moonshot did not officially confirm the Kivine identity.",
+   "explanation": "Kivine was reported on the Arena on July 15, and independent reporting later associated it with Kimi K3; Moonshot released K3 on July 16. The Kivine-to-K3 identification was not an official confirmation, but the core claim matches the subsequent reporting.",
    "evidence": [
     {
-     "title": "Earlier Linux.do discussion of Kivine as a possible Kimi K3 test model",
-     "url": "https://linux.do/t/topic/2590808?tl=en"
+     "title": "Kimi K3: The Next Major Open-Weight Model Release?",
+     "url": "https://blog.tickertrends.io/p/kimi-k3-the-next-major-open-weight"
     },
     {
-     "title": "TestingCatalog post about Kivine potentially being Kimi K3",
-     "url": "https://www.testingcatalog.com/early-look-at-kimi-k3-generations-from-moonshot-ai-on-arena/"
+     "title": "Kimi K3 Preview: Benchmark Videos Flood Social Media as Moonshot AI New Model Approaches Fable 5 Level",
+     "url": "https://pandaily.com/kimi-k3-moonshot-ai-model-preview-jul2026/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T01:04:26Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   },
   "claim_v1": "Andrew Curran asserted on 2026-07-15 that Moonshot's unreleased Kimi K3 was currently appearing in the model arena under the alias 'Kivine'."
  },
@@ -190540,17 +190541,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-09-14",
    "official_date": null,
-   "explanation": "The post alleges internal testing and traffic routing for an Opus 5.2 model, but no independent confirmation of that specific model or routing was found. Later public model releases do not establish whether this internal test occurred.",
-   "evidence": [
-    {
-     "title": "Claude Platform release notes",
-     "url": "https://platform.claude.com/docs/en/release-notes/overview"
-    }
-   ],
+   "explanation": "The posts report an internal Opus 5.2 test and traffic routing, but I found no independent confirmation of that specific model name or test. Anthropic’s later public Opus releases do not establish what was being tested in Claude Code on September 14–15.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -216773,10 +216769,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-01",
    "official_date": null,
-   "explanation": "The post reports its own observation of web auto-routing to a supposed Fable 5.5, but no independent evidence confirms that this specific routing occurred. Anthropic had not publicly confirmed Fable 5.5 by the cutoff date, and the claim has no stated deadline.",
-   "evidence": [],
+   "explanation": "The post asserts that users were being auto-routed to Fable 5.5, but no independent evidence confirms that specific web-routing behavior. Anthropic later announced Fable 5.2, which does not establish whether a temporary Fable 5.5 routing test occurred on October 1.",
+   "evidence": [
+    {
+     "title": "Anthropic: Claude Fable model page",
+     "url": "https://www.anthropic.com/claude/fable"
+    },
+    {
+     "title": "Report discussing the Fable 5.5 routing claim",
+     "url": "https://www.bitsminds.com/news/claude-fable-5-5-leaks-videos-release-date"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   },
   "story_id": "synthwavedd-2104647832103956631"
  },
@@ -217956,21 +217961,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-24",
+   "public_date": "2026-10-02",
    "official_date": null,
-   "explanation": "Later reporting independently established that Anthropic has unreleased models more capable than publicly released ones. It does not establish the post’s specific comparison with Fable 5.5, so that precise claim remains unverified.",
+   "explanation": "The poster asserts that an unreleased Anthropic model is stronger than “Fable 5.5,” but gives no independently checkable basis for that comparison. Later Anthropic disclosures confirm internal models, but do not establish this specific comparison to Fable 5.5.",
    "evidence": [
     {
-     "title": "Scoop — AI employees sound alarm: models too powerful to ever release — Axios",
-     "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
-    },
-    {
-     "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 — METR",
-     "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+     "title": "Anthropic’s December 2026 Alignment Risk Update",
+     "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -224849,17 +224850,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-10-09",
    "official_date": null,
-   "explanation": "METR’s later assessment documented internal Anthropic models and training activity, but it did not verify that a new pretraining run began around October 2 or that it was for a future model called Fable 6. The post’s specific run date and model identity remain unsettled.",
-   "evidence": [
-    {
-     "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 — METR",
-     "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
-    }
-   ],
+   "explanation": "The post claims a new pretraining run began around October 2, but I found no independent confirmation of that start date or that the run was intended to produce Fable 6. Later reports about Anthropic’s training plans do not verify this specific October claim.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -235050,19 +235046,19 @@
    "verdict": "true",
    "public_date": "2026-10-18",
    "official_date": null,
-   "explanation": "The three Aurora identifiers were independently confirmed in an authenticated OpenAI API model-list check on October 18, and they are absent from OpenAI’s current model listing. The names and their brief appearance were first public on October 18; OpenAI has not officially confirmed what they were or announced them as models.",
+   "explanation": "The three Aurora identifiers appeared in OpenAI API listings, and independent reporting describes their brief appearance and subsequent removal. OpenAI has not officially announced or explained them.",
    "evidence": [
     {
-     "title": "OpenAI Aurora Models: Three New Alphas, No Docs Yet — CellCog",
+     "title": "CellCog's independent API-list check",
      "url": "https://cellcog.ai/blog/openai-aurora-alpha-models/"
     },
     {
-     "title": "List models — OpenAI API Reference",
-     "url": "https://developers.openai.com/api/reference/resources/models/methods/list"
+     "title": "Report on the identifiers' brief appearance and removal",
+     "url": "https://www.aiinsiders.net/article/three-unannounced-openai-model-names-briefly-surfaced-in"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-25T11:45:16Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -242649,21 +242645,21 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-25T11:35:53Z",
-  "feed_date": "2026-10-25T11:35:53Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-10-24",
+   "verdict": "not_a_claim",
+   "public_date": null,
    "official_date": null,
-   "explanation": "Google confirmed Gemini 4 Carbon’s existence and made it available on November 10, but that does not independently establish the author’s subjective claim that it performed comparably to Claude Opus 5.5 on the vase task. The comparison was publicly asserted in this post, but no independent result verifies it.",
+   "explanation": "The graded statement is the author's subjective assessment that Carbon felt comparable to Opus 5.5 on one task, not a verifiable leak claim about model performance.",
    "evidence": [
     {
-     "title": "Google: Gemini 4 Carbon is now available",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+     "title": "Pankaj Kumar's related Gemini 4 Carbon post",
+     "url": "https://teapaw.org/pankajkumar_dev/status/2114036189523251242"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-24T13:58:25Z"
   },
   "story_id": "chrisgpt-2108655565761020169"
  },
@@ -242872,15 +242868,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-24",
    "official_date": null,
-   "explanation": "The post attributes a specific GPU-capacity resale strategy and 2–3× rental-price increase to an unnamed startup, based on what the poster says a friend told them. Public price trackers show current prices, but do not establish that this startup locked in capacity early or can resell it profitably.",
+   "explanation": "The post attributes the claim to an unnamed neolab founder, and no independent confirmation identifies the lab or verifies its capacity contracts or resale plan. A16z reported rising GPU rental rates on October 23, 2026, but that broad market trend does not establish this specific anecdote or the claimed 2–3× increase across all three GPU types.",
    "evidence": [
     {
-     "title": "GPU rental price index",
-     "url": "https://mulligancompute.com/price-index/"
+     "title": "Charts of the Week: Attention is All You Need — a16z",
+     "url": "https://www.a16z.news/p/charts-of-the-week-attention-is-all"
+    },
+    {
+     "title": "Neolabs that locked in GPUs early can resell them at 2-3x — Dealroom",
+     "url": "https://dealroom.co/news/165683-neolabs-that-locked-in-gpus-early-can-resell-them-at-2-3x-and-modals-fou/"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -242999,10 +242999,15 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-24",
    "official_date": null,
-   "explanation": "The post reports finding one internal comparison string and treats a wider shift from “AI” to “SI” as a suggestion, not an established company-wide change. No independent confirmation of the string or naming shift was found, and the internal detail may never be publicly settled.",
-   "evidence": [],
+   "explanation": "TestingCatalog reported the internal string and inferred a naming shift, but no independent source located confirms the string existed in Google's internal tooling or that it signals a broader shift.",
+   "evidence": [
+    {
+     "title": "Archived TestingCatalog post",
+     "url": "https://teapawt.net/testingcatalog/status/2114092099541074101"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -243238,25 +243243,21 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-25T11:34:07Z",
-  "feed_date": "2026-10-25T11:34:07Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "Later reporting and an independent METR assessment support that Anthropic had powerful unreleased models, including models trained during the relevant period. Public evidence does not establish the specific comparison with GPT-6 or verify that Anthropic had a model exceeding it for one to two months as of October 25.",
+   "verdict": "mostly_true",
+   "public_date": "2026-10-25",
+   "official_date": "2026-12-10",
+   "explanation": "Anthropic’s later capability chart showed internal models above its released frontier and GPT-6-series points, supporting the core claim that Anthropic had a stronger internal model. The chart does not establish the post’s full “at least 1–2 months” duration with precision.",
    "evidence": [
     {
-     "title": "Axios: AI employees sound alarm: models too powerful to ever release",
-     "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
-    },
-    {
-     "title": "METR: Independent Assessment of AI R&D Acceleration at Anthropic",
-     "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+     "title": "Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -267607,7 +267608,28 @@
   "feed_date": "2026-11-12T15:22:23Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
-  "repeat_of": "vraserx-2119413032157843780"
+  "resolution": {
+   "verdict": "mostly_true",
+   "public_date": "2026-11-11",
+   "official_date": "2026-11-17",
+   "explanation": "OpenAI released GPT-6.2 Astra and Sol on November 17, five days after the stated November 12 date; under the timing rule, that is mostly true. Independent comparisons put Sol near Opus 5.5 and Astra near Fable 5.2 on some measures, though the performance and “much cheaper” claims are not uniformly true across tasks and pricing measures.",
+   "evidence": [
+    {
+     "title": "Introducing GPT-6.2 Astra and Sol — OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+     "title": "GPT-6.2 Sol vs Claude Opus 5.5 — Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-claude-opus-5-5"
+    },
+    {
+     "title": "How good are Fable 5.2 and GPT-6.2 Astra at real work? — Epoch AI",
+     "url": "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-24T13:58:25Z"
+  }
  },
  {
   "id": "chetaslua-2120477138155614638",
@@ -280842,18 +280864,18 @@
   "prune_checked": true,
   "story_id": "chrisgpt-2108655565761020169",
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "pending",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post does assert that Google has made a model it considers as capable as Anthropic’s Fable but much smaller, while only hinting at a breakthrough. No independent public confirmation of that specific model or comparison was found; this internal-state claim has no stated deadline.",
+   "explanation": "The post hints that Google has a smaller model with Fable-level capability and suggests a breakthrough, but it does not identify the model or give a testable measure. Gemini 4 Neon had already been publicly announced, but that does not independently confirm the post’s apparent claim about what Google was still developing; with no deadline, the claim remains pending.",
    "evidence": [
     {
-     "title": "Google DeepMind model timeline and Gemini 4 Argon release report",
-     "url": "https://www.axios.com/2026/09/30/google-gemini-4"
+     "title": "Introducing Gemini 4 Neon — Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -280888,15 +280910,15 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "OpenAI’s public November 22 post disclosed pretraining measurements and included an internal-model data point, but it does not establish that OpenAI’s internal systems were approximately 2.7 months ahead of public systems. The stated lead is not independently verifiable from the public evidence found.",
+   "explanation": "The post asserts an approximate internal-to-public lead time but supplies no definition or independently checkable basis for the 2.7-month figure. No independent confirmation or contradiction was located.",
    "evidence": [
     {
-     "title": "Perplexity and Intelligence",
-     "url": "https://openai.com/index/perplexity-and-intelligence/"
+     "title": "Archived post",
+     "url": "https://twiscan.com/en/x/SmokeAwayyy/2124567734675792139"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -281733,17 +281755,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-11-23",
    "official_date": null,
-   "explanation": "The post attributes the 20,000-GPU figure to rumors and insiders, but no independent source confirms that DeepSeek processes 59 trillion tokens weekly on that fleet. A similar weekly token figure was reported for DeepSeek on OpenRouter, which does not establish total company-wide processing or the GPU count.",
-   "evidence": [
-    {
-     "title": "Chinese AI Models Take Four of Five Top Spots in Weekly Token Use",
-     "url": "https://www.tokenpost.com/news/technology/58001"
-    }
-   ],
+   "explanation": "The post attributes the 59-trillion-token and 20,000-GPU figures to rumors and unnamed Maimai insiders. I found no independent, reliable confirmation of those figures; the post itself does not substantiate them.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -281772,16 +281789,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-24T17:56:40Z",
-  "feed_date": "2026-11-24T17:56:40Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "already_public",
+   "public_date": "2026-10-16",
    "official_date": null,
-   "explanation": "The post attributes the claim of five server crashes in a month to rumors, but I found no independent reporting confirming that specific series of DeepSeek server outages. A separate report of repeated crashes concerned a desktop-app startup issue, not DeepSeek’s servers.",
-   "evidence": [],
-   "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "explanation": "A report published October 16 had already said DeepSeek suffered five service outages in October, citing its official status log. That supports the outage count, but not the post’s added causal claim that demand made the servers crash.",
+   "evidence": [
+    {
+     "title": "ChosunBiz: DeepSeek outages mount as Huawei tie-up expands",
+     "url": "https://biz.chosun.com/en/en-international/2026/10/16/IFMGA7NEZJFJVPTVGYDPU6QOHU/"
+    },
+    {
+     "title": "DeepSeek official status history",
+     "url": "https://status.deepseek.com/history"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -282058,21 +282084,16 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-24T17:50:34Z",
-  "feed_date": "2026-11-24T17:50:34Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": "2026-11-23",
+   "verdict": "not_a_claim",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post states the commentator’s belief that Anthropic poisoned data before cutting off distilling labs. Public evidence documents Anthropic’s response to unauthorized distillation, but does not confirm that Anthropic itself poisoned data.",
-   "evidence": [
-    {
-     "title": "Detecting and preventing distillation attacks — Anthropic",
-     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks"
-    }
-   ],
+   "explanation": "The poster frames data poisoning as their own confidence-based speculation (“I’m pretty confident”), not as a sourced leak or confirmed inside fact.",
+   "evidence": [],
    "confidence": "high",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -282761,16 +282782,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-24T17:56:40Z",
-  "feed_date": "2026-11-24T17:56:40Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "already_public",
+   "public_date": "2026-11-14",
    "official_date": null,
-   "explanation": "I found no independent, reliable evidence substantiating the specific claim that DeepSeek’s H200 clusters run at only 45%–50% of GB300 speed. The post attributes the comparison to an industry leak, but supplies no public benchmark or test details to verify it.",
-   "evidence": [],
-   "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "explanation": "The post relays a Maimai industry-leak claim; a Maimai compilation dated November 14 already stated that H200 clusters ran at roughly 45%–50% of GB300 speed. The figure has not been officially confirmed.",
+   "evidence": [
+    {
+     "title": "Maimai compilation referenced by later coverage",
+     "url": "https://maimai.cn/community/gossip-detail/38145057?egid=44da96991fbf438d9b854fed937b4e8f"
+    },
+    {
+     "title": "Coverage describing the November 14 Maimai post and its performance claim",
+     "url": "https://en.kocpc.com.tw/archives/28104"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -282949,22 +282979,22 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-24T17:53:19Z",
-  "feed_date": "2026-11-24T17:53:19Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "story_id": "haider1-2120314312262898081-3",
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "Public reporting confirms Anthropic has unreleased models, but does not verify the specific claim that an internal model exceeds Mythos 5.2 on AI R&D capabilities. The quoted GPT-6.2 Astra and Fable 5.2 comparison does not independently substantiate that internal-model assertion.",
+   "verdict": "already_public",
+   "public_date": "2026-11-09",
+   "official_date": "2026-11-09",
+   "explanation": "Anthropic’s November 9 system-card materials already disclosed a separate, unreleased internal research model described as somewhat more capable than Mythos 5.2. The November 23 post repeats that already-public substance, although its wording specifically emphasizes AI R&D capability.",
    "evidence": [
     {
-     "title": "Axios: AI employees sound alarm: models too powerful to ever release",
-     "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -284381,18 +284411,18 @@
   "feed_date": "2026-11-24T17:49:47Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "pending",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post says Google already has a much better version of Neon internally. That is an internal-only claim, and the public release of Gemini 4 Neon does not independently confirm a stronger unreleased version.",
+   "explanation": "The claim is that Google already has a much better version of Neon internally. Google’s public Neon materials do not confirm that separate internal version, and no deadline was stated, so it remains pending rather than being disproved by time alone.",
    "evidence": [
     {
-     "title": "Gemini 4 Neon in Google Antigravity",
-     "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+     "title": "Gemini Neon — Google Cloud documentation",
+     "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-neon"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-24T18:05:27Z"
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
@@ -296931,22 +296961,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-05T15:40:44Z",
-  "feed_date": "2026-12-05T15:40:44Z",
+  "feed_date": "2026-12-24T13:58:25Z",
   "prune_checked": true,
   "story_id": "aibattle_-2128934156809711670",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "true",
    "public_date": "2026-12-04",
-   "official_date": "2026-12-04",
-   "explanation": "The chart-based claim is supported by Anthropic’s December 4 article, which shows three internal models and identifies the lowest-loss internal model as its most capable internally deployed model; the post’s exact chart readings are an interpretation of that figure. The late-December-to-January release window is a conditional forecast and has not yet elapsed as of December 10, 2026.",
+   "official_date": "2026-12-10",
+   "explanation": "The post’s chart reading matches Anthropic’s later-published capability chart: it shows three unreleased internal-model points, with the top at about 186.3 versus Fable 5.2 at about 179.4. The suggested late-December-to-January release timing was conditional and had not been resolved by December 24, 2026.",
    "evidence": [
     {
-     "title": "Anthropic: Measuring model capabilities for pacing the frontier",
+     "title": "Measuring model capabilities for pacing the frontier",
      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "title": "Figure 1: The AECI Frontier",
+     "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-10T22:57:55Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-24T13:58:25Z"
   }
  },
  {
