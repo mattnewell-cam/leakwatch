@@ -144291,19 +144291,24 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "already_public",
+   "public_date": "2026-07-09",
    "official_date": null,
-   "explanation": "GPT-5.6 Sol Pro is listed at 91/99 on the benchmark author’s own prinzbench page, but the post and that page are not independent confirmation of the reported test result. The model’s existence is established, but the specific score claim lacks independent verification.",
+   "explanation": "The benchmark author’s claim that GPT-5.6 Sol Pro saturated prinzbench was publicly previewed before this July 16, 2026 post; the post itself also says it had been previewed a few days earlier. The benchmark page records the 91/99 result, while an earlier July 9 account publicly reported the saturation claim.",
    "evidence": [
     {
      "title": "prinzbench GitHub repository",
      "url": "https://github.com/prinz-ai/prinzbench"
+    },
+    {
+     "title": "AI #176 Part 1: Doing It Live",
+     "url": "https://thezvi.wordpress.com/2026/07/09/ai-176-part-1-doing-it-live/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-27T16:46:19Z"
-  }
+   "resolved_at": "2026-12-27T13:22:31Z"
+  },
+  "feed_date": "2026-12-27T13:22:31Z"
  },
  {
   "id": "testingcatalog-2077837754046484491",
@@ -158177,18 +158182,22 @@
   "prune_checked": true,
   "claim_v1": "As of 2026-08-09, OpenAI was testing a new image model on Arena named \"mona-lisa-1\" with a knowledge cutoff around 2025-05-22 and notably strong image generation capabilities.",
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "partly_true",
+   "public_date": "2026-08-09",
    "official_date": null,
-   "explanation": "Independent reporting and testing later documented a callable Arena candidate labeled mona-lisa-1, but did not verify the claimed May 22, 2025 knowledge cutoff. A single response to the poster’s probe is not enough to establish that cutoff or independently confirm OpenAI attribution.",
+   "explanation": "An independent Arena test later confirmed that a callable image candidate labeled mona-lisa-1 existed, but neither OpenAI’s ownership nor the asserted May 22, 2025 knowledge cutoff was independently established. The post’s Arena sighting is supported; its attribution and cutoff claim remain unverified.",
    "evidence": [
     {
      "title": "Mona Lisa 1 Release Status: Arena Test, Facts and Unknowns",
      "url": "https://evolink.ai/blog/mona-lisa-1-ai-model"
+    },
+    {
+     "title": "Mona-lisa-1 surfaces on Arena as a possible GPT Image successor",
+     "url": "https://runtimewire.com/article/mona-lisa-1-surfaces-on-arena-as-a-possible-gpt-image-successor"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-27T16:46:19Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -215777,15 +215786,15 @@
    "verdict": "pending",
    "public_date": "2026-09-30",
    "official_date": null,
-   "explanation": "TestingCatalog reported finding the Security review and Plan modes in development on September 30. I found no independent confirmation that either mode shipped or was formally announced, but with no deadline stated, the development claim remains pending rather than false.",
+   "explanation": "TestingCatalog reported the Security Review and Plan modes as development sightings on September 30, 2026. Later coverage describes them as unreleased but traces the report back to TestingCatalog, so there is no independent confirmation that the modes shipped or were actually under development.",
    "evidence": [
     {
-     "title": "Google prepares new Ultra mode for AI Studio Build — TestingCatalog",
-     "url": "https://www.testingcatalog.com/google-prepares-new-ultra-mode-for-ai-studio-build/"
+     "title": "Google AI Studio Developing Ultra Mode for Advanced Skills and Tools",
+     "url": "https://www.progressiverobot.com/2026/10/09/ai-studio-ultra-mode-google-build-advanced-skills-tools/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -232716,19 +232725,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-15",
    "official_date": null,
-   "explanation": "The post asserted partner access, an internal fact that was not independently confirmed in public reporting. Its separate guess of a release during the week of October 19 was wrong: Fable 5.5 had not been released by October 25.",
+   "explanation": "The post asserts partner access to Fable 5.5, but public sources do not independently establish that partners received such access. The expected release during the week of October 19 was explicitly framed as the poster’s assumption, not inside information; Anthropic later announced Fable 5.2 on November 9 instead.",
    "evidence": [
     {
-     "title": "Anthropic newsroom",
-     "url": "https://www.anthropic.com/news"
+     "title": "Anthropic: Claude Fable",
+     "url": "https://www.anthropic.com/claude/fable"
     },
     {
-     "title": "Claude Fable 5.5 reaches Anthropic partners, with a launch possible next week",
-     "url": "https://www.techcityauthority.com/2026/10/claude-fable-5-5-partner-access.html"
+     "title": "Anthropic models announcements",
+     "url": "https://www.anthropic.com/news/models"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-28T13:17:23Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -245409,10 +245418,10 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "The post asserts differing internal compute priorities at OpenAI and Anthropic, but provides no independently checkable evidence. Public information found does not confirm or refute those specific internal allocations.",
+   "explanation": "The post asserts a contrast in OpenAI’s and Anthropic’s internal compute priorities, but no independent public evidence located verifies that allocation or the stated motivations. With no deadline and the facts being internal, the claim cannot be independently settled from public information.",
    "evidence": [],
-   "confidence": "medium",
-   "resolved_at": "2026-11-27T16:46:19Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -245658,12 +245667,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-10-27",
    "official_date": null,
-   "explanation": "This is a claim about what average AI-lab employees are privately considering, including contingency preparations and relocation. No independent public evidence found verifies or refutes it.",
+   "explanation": "This is a claim about what employees at AI labs are privately considering, including preparations and possible relocation if San Francisco becomes too dangerous for them. I found no independent public evidence that can establish whether employees broadly are doing this.",
    "evidence": [],
-   "confidence": "low",
-   "resolved_at": "2026-11-27T16:46:19Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -248053,17 +248062,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "pending",
-   "public_date": null,
+   "public_date": "2026-10-29",
    "official_date": null,
-   "explanation": "The post predicts a mobile “pull down to search” feature, but the available evidence does not establish that this particular gesture shipped. A later report describes search in Claude’s mobile redesign, not the claimed pull-down gesture; the stated deadline of April 27, 2027 has not passed.",
+   "explanation": "This was presented as a reverse-engineering find, not a relay of an earlier public report. Claude later described “pull down to search” for iPhone and iPad as coming soon, but the feature’s arrival has not been confirmed; the stated deadline of April 27, 2027 has not passed.",
    "evidence": [
     {
-     "title": "Claude mobile redesign report",
-     "url": "https://www.ithinkdiff.com/claude-mobile-app-redesign-tab-bar-code-sessions/"
+     "title": "Claude: mobile app updates",
+     "url": "https://www.youtube.com/watch?v=SkpwzfR4A1E"
+    },
+    {
+     "title": "Original TestingCatalog post",
+     "url": "https://x.com/testingcatalog/status/2115869339987640632"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-23T18:23:55Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -249605,24 +249618,28 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-31T12:35:19Z",
-  "feed_date": "2026-10-31T12:35:19Z",
+  "feed_date": "2026-12-27T13:22:31Z",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "true",
    "public_date": "2026-10-30",
    "official_date": "2026-10-31",
-   "explanation": "The beta arrived during the following week, and Apple’s October 31 announcement confirmed China testing from November 4 and a December iOS 27.3 release. As of December 7, iOS 27.3 had reached release-candidate status but had not yet been publicly released, so the December public-release deadline remains open.",
+   "explanation": "Apple’s China newsroom announcement confirmed testing with the latest iOS developer beta from November 4 and a China release with iOS 27.3 in December. The iOS 27.3 beta became available November 3, and iOS 27.3 was released publicly December 14, both within the claimed windows.",
    "evidence": [
     {
-     "title": "Apple Intelligence features are coming to users in China",
+     "title": "Apple China newsroom announcement",
      "url": "https://www.apple.com.cn/newsroom/2026/10/apple-intelligence-features-are-coming-to-users-in-china/"
     },
     {
-     "title": "iOS 27.3 RC (24C65)",
-     "url": "https://developer.apple.com/news/releases/release-20261207g/"
+     "title": "iOS 27.3 beta — Apple Developer, November 3, 2026",
+     "url": "https://developer.apple.com/news/releases/release-20261103a/"
+    },
+    {
+     "title": "iOS 27.3 — Apple Developer, December 14, 2026",
+     "url": "https://developer.apple.com/news/releases/release-20261214g/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-07T19:48:55Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -260511,17 +260528,21 @@
   "story_id": "pankajkumar_dev-2117615015197098258-7",
   "resolution": {
    "verdict": "false",
-   "public_date": null,
+   "public_date": "2026-11-06",
    "official_date": null,
-   "explanation": "The post specifically predicted Fable 5.5 for November 9–15, but Anthropic released Fable 5.2 on November 9; no Fable 5.5 launch is established. The different-version release does not make the specific Fable 5.5 prediction true.",
+   "explanation": "The post predicted Claude Fable 5.5 would release during November 9–15, 2026. Anthropic released Fable 5.2 on November 9, and the claimed Fable 5.5 release did not occur in the stated window.",
    "evidence": [
     {
-     "title": "Anthropic: Claude Fable 5.2 and Claude Mythos 5.2",
-     "url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2"
+     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+     "title": "Anthropic model announcements",
+     "url": "https://www.anthropic.com/news/models"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -262244,22 +262265,22 @@
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "false",
-   "public_date": "2026-11-08",
-   "official_date": null,
-   "explanation": "Anthropic did release Fable 5.2 during November 9–15, but no new Opus model was released in that window. The post specifically floated an Opus release, so the deadline claim was wrong. ([anthropic.com](https://www.anthropic.com/claude-fable-and-mythos-5-2?utm_source=openai))",
+   "verdict": "already_public",
+   "public_date": "2026-11-02",
+   "official_date": "2026-12-21",
+   "explanation": "Opus 5.6 and speculative November release timing were already being discussed publicly before this post, including on November 2. Anthropic ultimately released Opus 5.6 on December 21, well after the November 9–15 window; novelty takes precedence for this already-circulating rumor.",
    "evidence": [
     {
-     "title": "Claude Fable 5.2 and Mythos 5.2 announcement",
-     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+     "title": "The Next Claude Rumors: Opus 5.6 and Mythos 5.5",
+     "url": "https://hyperdev.matsuoka.com/p/news-the-next-claude-rumors-opus"
     },
     {
-     "title": "Claude Opus 5.5 announcement",
-     "url": "https://www.anthropic.com/claude-opus-5-5"
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -267329,19 +267350,15 @@
    "verdict": "pending",
    "public_date": "2026-11-11",
    "official_date": null,
-   "explanation": "The post is an original report of BouncyBohr’s alleged 4K, multi-image, and video-extension capabilities, but I found no independent confirmation of those specifications or the author’s benchmark. With no deadline stated, the claims remain pending rather than false.",
+   "explanation": "The post is the first located report of BouncyBohr’s claimed 4K, multi-image, extension, and benchmark characteristics. Coverage after the post says Google had not confirmed the model; the capabilities remain unsettled and could still be confirmed later.",
    "evidence": [
     {
-     "title": "BouncyBohr: Leaked Google Video Model, 4K Claims",
-     "url": "https://www.adgraam.com/blog/bouncybohr-google-video-model-leak"
-    },
-    {
-     "title": "Google’s BouncyBohr video model rumor",
+     "title": "Rumour: Google's BouncyBohr video model, 4K and three 10 second extensions",
      "url": "https://neurocartel.com/en/blog/google-bouncybohr-video-model-rumor"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -268656,17 +268673,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "false",
-   "public_date": null,
+   "public_date": "2026-11-12",
    "official_date": null,
-   "explanation": "Fable 5.5 did not launch during the stated November 16–22 week; Anthropic’s official release for that period’s new Fable model was Fable 5.2 on November 9. The claimed Fable 5.5 partner access and grey-testing are also not independently established.",
+   "explanation": "The post predicted a Fable 5.5 release during November 16–22, 2026, but Anthropic’s November 9 release was Fable 5.2 and no Fable 5.5 release followed in that window. The accompanying claims about internal testing, partner access, and grey-testing were not independently established.",
    "evidence": [
     {
-     "title": "Anthropic: Claude Fable 5.2 and Claude Mythos 5.2",
-     "url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2"
+     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+     "title": "Anthropic model announcements",
+     "url": "https://www.anthropic.com/news/models"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   },
   "story_id": "pankajkumar_dev-2120754122362339748"
  },
@@ -268748,21 +268769,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "false",
-   "public_date": null,
+   "public_date": "2026-11-12",
    "official_date": null,
-   "explanation": "The claimed delay until after the IPO and Astra launch is contradicted by Anthropic releasing Fable 5.2 on November 9, before its November 20 IPO; no Fable 5.5 launch followed in the stated week. The asserted IPO-hype motive is not independently substantiated.",
+   "explanation": "The post claimed Anthropic was holding Fable 5.5 for the IPO and GPT-6 Astra hype, and said Fable 5.5 would launch the following week. It did not launch in the November 16–22 window; the asserted internal launch rationale has no independent confirmation.",
    "evidence": [
     {
-     "title": "Anthropic: Claude Fable 5.2 and Claude Mythos 5.2",
-     "url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2"
+     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
     },
     {
-     "title": "Anthropic IPO completion filing",
-     "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/391da6b2-730a-4921-97cc-908a3c2a65cc.pdf"
+     "title": "Anthropic model announcements",
+     "url": "https://www.anthropic.com/news/models"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   },
   "story_id": "pankajkumar_dev-2120754122362339748-3"
  },
@@ -269332,17 +269353,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-11-12",
    "official_date": null,
-   "explanation": "The post reports a beta Brush feature in Claude’s composer, but the available corroborating coverage followed this reverse-engineering post and does not independently establish Anthropic’s internal development state. No official confirmation or later public product evidence was found to settle whether it was being developed as claimed.",
+   "explanation": "The post reports a development-stage Brush feature observed in Claude’s prompt composer. I found no independent official confirmation that this beta feature existed; later coverage repeats the leak rather than independently verifying it.",
    "evidence": [
     {
-     "title": "Anthropic is building a beta Brush tool for Claude's prompt composer",
-     "url": "https://cryptobriefing.com/anthropic-brush-feature-claude-prompt-composer/"
+     "title": "Original TestingCatalog post",
+     "url": "https://x.com/testingcatalog/status/2120913030787813475"
+    },
+    {
+     "title": "TokenPost coverage of the Brush report",
+     "url": "https://www.tokenpost.com/news/technology/55839"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-27T16:46:19Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -270618,21 +270643,21 @@
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-11-13",
    "official_date": null,
-   "explanation": "The specific claim is that Anthropic already had a strong Fable 5.5 model ready; the post gives no independent evidence for that internal status. Anthropic’s public model announcements show Fable 5.2, announced November 9, 2026, but that alone does not confirm or disprove a separate unreleased model’s existence.",
+   "explanation": "The post claims Anthropic already had a strong Fable 5.5 ready, but no independent public evidence confirms that internal model or its readiness. Anthropic subsequently announced Fable 5.2 on November 9, not Fable 5.5; that does not by itself establish whether an internal 5.5 checkpoint existed.",
    "evidence": [
     {
-     "title": "Introducing Claude Fable 5.2 — Anthropic",
+     "title": "Anthropic: Claude Fable",
      "url": "https://www.anthropic.com/claude/fable"
     },
     {
-     "title": "Anthropic model announcements",
+     "title": "Anthropic models announcements",
      "url": "https://www.anthropic.com/news/models"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-27T16:46:19Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -273035,21 +273060,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "false",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, 2026, within the stated November 16–22 week. That directly contradicts the claim that OpenAI would release no model that week.",
+   "public_date": "2026-11-15",
+   "official_date": "2026-11-17",
+   "explanation": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, within the stated November 16–22 window. That contradicts the post’s claim that OpenAI would release no model that week.",
    "evidence": [
     {
-     "title": "OpenAI: GPT-6.2 Astra and Sol in the OpenAI API",
-     "url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes"
-    },
-    {
-     "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
-     "url": "https://openai.com/news/product-releases/?display=list"
+     "title": "OpenAI model release notes",
+     "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -279683,18 +279704,22 @@
   "feed_date": "2026-11-29T15:45:56Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "false",
+   "verdict": "partly_true",
    "public_date": "2026-11-20",
-   "official_date": null,
-   "explanation": "The post said the model would be visible the following week, by November 29, 2026. It was not publicly shown by then; the claimed Pro 2 feature set was not independently confirmed.",
+   "official_date": "2026-12-08",
+   "explanation": "The predicted Nano Banana Pro 2 did not appear by the stated November 29, 2026 deadline; Google instead launched Nano Banana 3 on December 8 with image-generation and editing capabilities. Google has not confirmed that Nano Banana 3 is the rumored Pro 2 or that it has the specific claimed improvements, so those specs remain unverified.",
    "evidence": [
     {
-     "title": "Nano Banana Pro 2 and “Paper Volcano”: What’s Confirmed, What’s Still a Leak",
-     "url": "https://www.sandbase.ai/blog/nano-banana-pro-2-release-status-2026/"
+     "title": "Nano Banana Pro 2: Is It Out? Release Status & Rumors",
+     "url": "https://pixguild.com/blog/nano-banana-pro-2"
+    },
+    {
+     "title": "What Is Nano Banana Pro 2? Everything We Know So Far",
+     "url": "https://wavespeed.ai/blog/ai-news/what-is-nano-banana-pro-2/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -287380,19 +287405,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-26",
    "official_date": null,
-   "explanation": "The post’s headline asserts that DeepSeek V5 beat Opus 5.5, but it provides no test, scores, or independent evidence for that comparison. The accompanying reporting concerns a planned 2027 model and chip deployment, not a verified V5-versus-Opus result.",
+   "explanation": "The post asserts that DeepSeek V5 beat Opus 5.5, but no public V5 evaluation or independent confirmation substantiating that comparison was found. Reporting on the accompanying Huawei-chip and cluster claims does not verify the benchmark assertion.",
    "evidence": [
     {
-     "title": "DeepSeek plans big Huawei AI chip order to power new data centre — Bloomberg via Yahoo Finance",
-     "url": "https://finance.yahoo.com/news/deepseek-plans-big-huawei-ai-021120068.html"
+     "title": "DeepSeek V5 did not beat Opus 5.5. The Huawei claim underneath it still matters",
+     "url": "https://newsdev.abnasia.org/blog/posts/en-deepseek-v5-opus-claim-check-7752"
     },
     {
-     "title": "DeepSeek V5 post archive",
-     "url": "https://zamantika.com/profile/sarthakcore"
+     "title": "DeepSeek V5 Release Date: What We Know So Far",
+     "url": "https://felloai.com/deepseek-v5/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-27T16:46:19Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -296563,22 +296588,22 @@
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "false",
+   "verdict": "partly_true",
    "public_date": "2026-12-04",
-   "official_date": null,
-   "explanation": "Sonnet 5.6 was not launched by December 13, 2026; Anthropic’s public model listings still showed Sonnet 5.5. The claimed routing rules and separate fallback list are not independently verified, but the stated launch window was missed. ([claude.com](https://claude.com/changelog/claude-sonnet-5-5?utm_source=openai))",
+   "official_date": "2026-12-21",
+   "explanation": "Anthropic released Sonnet 5.6 on December 21, eight days after the stated December 7–13 week, making the launch timing a substantial miss. The specific routing and safety-fallback details attributed to Claude Code 2.1.337 are not independently established by the sources found.",
    "evidence": [
     {
-     "title": "Claude Sonnet 5.5 announcement",
-     "url": "https://claude.com/changelog/claude-sonnet-5-5"
+     "title": "Sonnet 5.6 leak: Claude Code routing and pulled tests",
+     "url": "https://earlyaccessai.com/story/sonnet-5-6-routing-pulled/"
     },
     {
-     "title": "Anthropic model changelog",
-     "url": "https://claude.com/changelog?model=sonnet"
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -304137,22 +304162,22 @@
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "false",
+   "verdict": "partly_true",
    "public_date": "2026-12-08",
-   "official_date": null,
-   "explanation": "OpenAI released GPT-6.3 Astra on December 11, within the post’s window, but Anthropic had not released a new model by December 20. The claim that Anthropic’s model would be a larger jump therefore did not materialize by the deadline. ([openai.com](https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=openai))",
+   "official_date": "2026-12-21",
+   "explanation": "OpenAI released GPT-6.3 Astra on December 11, but Anthropic’s Opus 5.6 arrived on December 21—one day after the stated December 20 deadline. Anthropic described improvements over Opus 5.5, but the broader claim that these were bigger jumps than any previous models is not established.",
    "evidence": [
     {
-     "title": "OpenAI introduces GPT-6.3 Astra",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
-     "title": "Anthropic models newsroom",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -309227,7 +309252,25 @@
   "origin": "daily",
   "first_seen": "2026-12-11T23:34:36Z",
   "feed_date": "2026-12-11T23:34:36Z",
-  "prune_checked": true
+  "prune_checked": true,
+  "resolution": {
+   "verdict": "true",
+   "public_date": "2026-12-11",
+   "official_date": "2026-12-11",
+   "explanation": "The post stated the score before OpenAI’s launch materials confirmed it. OpenAI’s benchmark table later that day listed GPT-6.3 Astra at 78.9% and Claude Fable 5.2 at 74.6%, a difference of 4.3 percentage points.",
+   "evidence": [
+    {
+     "title": "OpenAI: Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI Developer Community launch announcement, dated December 11, 2026",
+     "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-video-understanding-and-persistent-mode/1429732/1"
+    }
+   ],
+   "confidence": "high",
+   "resolved_at": "2026-12-27T13:22:31Z"
+  }
  },
  {
   "id": "apples_jimmy-2131470686954946901",
@@ -311145,22 +311188,18 @@
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "false",
+   "verdict": "mostly_true",
    "public_date": "2026-12-12",
-   "official_date": null,
-   "explanation": "No Opus 5.6 release had been announced by December 20, 2026, the end of the stated week. Anthropic’s December 18 post referred only to an unnamed “next Opus model,” not an Opus 5.6 launch. ([anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research?utm_source=openai))",
+   "official_date": "2026-12-21",
+   "explanation": "Opus 5.6 did launch, but on December 21, one day after the December 14–20 window. Under the stated window timing rule, that is a small miss.",
    "evidence": [
     {
-     "title": "Anthropic safeguards announcement, December 18",
-     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-     "title": "Anthropic models newsroom",
-     "url": "https://www.anthropic.com/news/models"
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -311324,18 +311363,22 @@
   "feed_date": "2026-12-13T21:41:40Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "unverifiable",
    "public_date": "2026-12-12",
    "official_date": null,
-   "explanation": "The post reports a hidden toggle and an impending Chat–Code merger, with a deadline of June 10, 2027, so the outcome is still pending. Anthropic’s public unified experience documentation describes Chat and Cowork, not a confirmed Chat-and-Code merger.",
+   "explanation": "The post reports a hidden toggle and an impending merge of Claude Chat and Claude Code, but the corroborating coverage I found traces back to this same post. Anthropic’s documented unified experience concerns Claude chat and Cowork, which does not independently confirm the claimed Chat-and-Code merge; the stated June 10, 2027 deadline has not passed.",
    "evidence": [
     {
-     "title": "Claude Code and Claude Chat Merge Toggle Found. Check Your Limits",
-     "url": "https://developerscodex.com/claude-code-merge-chat/"
+     "title": "Anthropic: Unified Claude on by default on third-party clouds",
+     "url": "https://claude.com/changelog/unified-claude-desktop-on-by-default"
+    },
+    {
+     "title": "Original TestingCatalog post",
+     "url": "https://x.com/testingcatalog/status/2131898784644772256"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -311591,17 +311634,17 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "pending",
-   "public_date": null,
+   "public_date": "2026-12-13",
    "official_date": null,
-   "explanation": "The post says OpenAI may hold another 12 Days of Shipmas and release a model above GPT-6.3 Astra, likely Astra 6.5, by December 31, 2026. As of December 13, that deadline has not passed, and there is no confirmation or contradiction yet.",
+   "explanation": "As of December 27, OpenAI had not publicly announced another 12 Days of Shipmas or a model above Astra 6.3. The stated December 31 deadline has not passed, so the claim remains pending.",
    "evidence": [
     {
-     "title": "OpenAI: Introducing GPT-6.3 Astra",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     "title": "OpenAI News",
+     "url": "https://openai.com/news/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -311661,25 +311704,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-13T21:42:19Z",
-  "feed_date": "2026-12-13T21:42:19Z",
+  "feed_date": "2026-12-27T13:22:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "The post frames this as a rumor and says Google should release a model during December 2026. As of December 13, the month-end deadline has not passed, and no independent confirmation of a model matching the stated Fable 5.5/Astra 6.5 level was found.",
+   "verdict": "partly_true",
+   "public_date": "2026-12-13",
+   "official_date": "2026-12-18",
+   "explanation": "Google released Gemini Helium in December, meeting the release-month claim. The specific comparison to possible Fable 5.5 or Astra 6.5 capability levels is not independently established, so the model-level prediction remains unsupported.",
    "evidence": [
     {
-     "title": "Introducing Gemini 4 Neon",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+     "title": "Gemini Helium: fast AI for high-volume workloads",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-     "title": "Google’s VS Code extension reportedly lists Gemini 4 Cobalt and Krypton as Pro models",
-     "url": "https://cryptobriefing.com/google-gemini-4-cobalt-krypton-pro-models/"
+     "title": "Gemini Helium — Model Card",
+     "url": "https://deepmind.google/models/model-cards/gemini-helium/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -311761,19 +311804,15 @@
    "verdict": "pending",
    "public_date": "2026-12-13",
    "official_date": null,
-   "explanation": "The post predicts a future “Sleeping” badge for persistent mode, but OpenAI’s public documentation confirms persistent reasoning without confirming this badge. No deadline was stated, so the claim remains pending.",
+   "explanation": "The post reports a specific upcoming Sleeping badge, but I found no independent confirmation that this badge shipped or was officially announced by December 27, 2026. With no deadline stated and no contradiction, the claim remains pending.",
    "evidence": [
     {
-     "title": "OpenAI documentation: Persistent reasoning",
-     "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
-    },
-    {
-     "title": "ChatGPT and Codex changelog",
-     "url": "https://learn.chatgpt.com/docs/changelog"
+     "title": "OpenAI Codex changelog",
+     "url": "https://developers.openai.com/codex/changelog/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -312124,22 +312163,22 @@
   "feed_date": "2026-12-13T21:43:34Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "unverifiable",
+   "public_date": "2026-12-13",
    "official_date": null,
-   "explanation": "The public reporting I found concerns Brok v0.1, not the claimed v0.2 testing, 360-million-parameter size, or 4-trillion-token starting model. Those v0.2 details have not been independently confirmed or contradicted, and the post gave no deadline.",
+   "explanation": "No earlier publication of these Brok v0.2 details surfaced, so this appears to be the original public claim, not a relay. AgenC’s December 24 announcement confirms a later Brok model but says it has just over one billion parameters and was trained from scratch; that does not independently establish whether the claimed 360-million-parameter SmolLM2-based version was in testing on December 13.",
    "evidence": [
     {
-     "title": "Brok AI Model Stores Weights and Code in 65 Bitcoin Inscriptions — TokenPost",
-     "url": "https://www.tokenpost.com/news/technology/74298"
+     "title": "Meet BROK, an AI model that runs in your browser tab — AgenC, December 24, 2026",
+     "url": "https://agenc.ag/news/meet-brok"
     },
     {
-     "title": "Bitcoin AI Model Brok Fit in 65 Inscriptions for Under $1,000 in Fees — DCForecasts",
-     "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-ai-model-brok-65-inscriptions/"
+     "title": "SmolLM2 paper — OpenReview",
+     "url": "https://openreview.net/pdf?id=3JiCl2A14H"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-13T21:50:07Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
@@ -312718,22 +312757,13 @@
   "feed_date": "2026-12-20T12:21:52Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "false",
-   "public_date": "2026-12-14",
+   "verdict": "not_a_claim",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post placed Nemotron Shortcut on a rumored-release list for December 14–20, 2026, but NVIDIA did not release it in that window. Public vLLM support for the model was not a release of NVIDIA’s model weights or product.",
-   "evidence": [
-    {
-     "title": "Nemotron Shortcut in vLLM 0.35: 9,593 Lines, No Weights",
-     "url": "https://www.openlux.ai/ai-news/705"
-    },
-    {
-     "title": "NVIDIA Nemotron Shortcut: vLLM Ships Support, No Weights",
-     "url": "https://cms.orcarouter.ai/posts/nemotron-shortcut-vllm-support-no-weights"
-    }
-   ],
+   "explanation": "This is a commentator’s explicitly conditional roundup of rumors—“if even half” prove true—not a claim of inside information that NVIDIA would release Nemotron Shortcut during that week.",
+   "evidence": [],
    "confidence": "high",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-27T13:22:31Z"
   }
  },
  {
