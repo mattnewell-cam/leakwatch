@@ -112776,16 +112776,20 @@
   "resolution": {
    "verdict": "unverifiable",
    "public_date": null,
-   "official_date": null,
-   "explanation": "Anthropic officially released Claude Opus 4.8 on May 28, 2026, but that confirms the model existed—not that desktop-app assets mentioned it before release. The asset observation is supported here only by the post and its quoted find, with no independent confirmation located.",
+   "official_date": "2026-05-28",
+   "explanation": "Anthropic released Claude Opus 4.8 on May 28, 2026, but that confirms the model—not the specific claim that Claude desktop app assets mentioned it. I could not verify an independent, earlier-public source for the asset finding before this post.",
    "evidence": [
     {
      "title": "Introducing Claude Opus 4.8 — Anthropic",
      "url": "https://www.anthropic.com/news/claude-opus-4-8"
+    },
+    {
+     "title": "Opus 4.8 has been found staged in the Claude Code model selector — quoted post archive",
+     "url": "https://lightbrd.com/hysteresis_x/media"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-06T14:32:16Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   },
   "prune_checked": true
  },
@@ -176759,26 +176763,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "already_public",
-   "public_date": "2026-09-01",
+   "verdict": "mostly_true",
+   "public_date": null,
    "official_date": "2026-09-01",
-   "explanation": "The post relays @synthwavedd’s earlier same-day finds: support-document mentions of Fable 5.1 and its addition to Claude Code 2.1.257. Fable 5.1 and Mythos 5.1 were officially announced later on September 1, so the “imminent” prediction was also borne out, but the relayed information was already public before this post.",
+   "explanation": "The post said Fable 5.1’s release was imminent and only speculated that an announcement might come that day; Anthropic released Fable 5.1 on September 1, 2026. The post’s support-doc and code sightings are relayed, but I could not establish that they were publicly posted before these posts.",
    "evidence": [
     {
-     "title": "@synthwavedd post reporting the Claude Code 2.1.257 find (5:29 PM UTC, September 1)",
-     "url": "https://x.noodl3.net/synthwavedd/status/2094840043638558725"
+     "title": "Claude Fable 5.1 and Claude Mythos 5.1 — Anthropic",
+     "url": "https://claude.com/changelog/claude-fable-5-1-and-mythos-5-1"
     },
     {
-     "title": "Anthropic: Introducing Claude Fable 5.1 and Claude Mythos 5.1",
-     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
-    },
-    {
-     "title": "@synthwavedd support-doc post as relayed in a public archive",
-     "url": "https://www6.twstalker.com/intheworldofai"
+     "title": "Anthropic's new Fable release is cheaper, less restrictive — TechCrunch",
+     "url": "https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheaper-less-restrictive/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-11T00:48:15Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -227283,17 +227283,12 @@
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-10-11",
    "official_date": null,
-   "explanation": "Later reporting described powerful unreleased models inside OpenAI, but I found no independent confirmation of this post’s specific claim that OpenAI had two pretraining models that dwarfed GPT-6 Astra. The number, training status, and comparison remain unverified publicly.",
-   "evidence": [
-    {
-     "title": "Axios: AI employees sound alarm over unreleased models",
-     "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
-    }
-   ],
+   "explanation": "The post asserts that OpenAI had two exceptionally capable pre-trained models beyond Astra, but public reporting has not independently confirmed that specific internal state. Later model releases do not establish that two such pre-trains existed at the time.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -227607,21 +227602,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-11T12:53:21Z",
-  "feed_date": "2026-10-11T12:53:21Z",
+  "feed_date": "2026-12-28T16:44:38Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "true",
    "public_date": "2026-10-11",
-   "official_date": null,
-   "explanation": "The post reports that Opus 5.5 requests were routing to another model, but says the model’s identity is unknown. Later routing rumors do not independently establish that this specific routing was occurring on October 11.",
+   "official_date": "2026-12-21",
+   "explanation": "The post cautiously says Opus 5.5 was routing to a new model, without identifying it. Other users reported similar routing around October 11, and Anthropic later released Opus 5.6 on December 21; the evidence supports the routing claim, not a specific model identity.",
    "evidence": [
     {
-     "title": "Claude Opus 5.6 rumor: what testers claim and what's known",
-     "url": "https://applescoop.org/story/claude-opus-5-6-rumor-release-date-price-what-testers-claim"
+     "title": "TestingCatalog: Anthropic tests a new model under Claude Opus 5.5",
+     "url": "https://www.testingcatalog.com/anthropic-tests-new-model-opus-5-5-routing-opus-5-6-fable-5-5/"
+    },
+    {
+     "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   },
   "story_id": "synthwavedd-2104647832103956631"
  },
@@ -232823,19 +232822,19 @@
    "verdict": "false",
    "public_date": "2026-10-15",
    "official_date": null,
-   "explanation": "OpenAI did not release GPT-6.1 Astra during the 28-day improvements event or by the November 12 deadline. Reporting said the model would not be publicly released over safety concerns, consistent with the provided timeline’s September 28 delay.",
+   "explanation": "The 28-day improvement event concluded on November 2 without a GPT-6.1 Astra release; its final update was a banked reset. OpenAI had also delayed Astra 6.1 over safety concerns, and the claimed November 12 event release did not occur.",
    "evidence": [
     {
-     "title": "OpenAI won't release next Astra model over safety worries",
-     "url": "https://www.itpro.com/technology/artificial-intelligence/openai-wont-release-next-astra-model-over-safety-worries"
+     "title": "OpenAI Developer Community: 28 days of Quality of Life improvements",
+     "url": "https://community.openai.com/t/28-days-of-quality-of-life-improvements-and-or-a-full-reset/1403525"
     },
     {
-     "title": "Model release notes",
-     "url": "https://help.openai.com/ur-in/articles/9624314-model-release-notes"
+     "title": "Day 28: OpenAI's 28-day improvement challenge concludes",
+     "url": "https://note.com/24poko/n/n29dffdac9cd5?hl=en"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-25T13:52:23Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -246719,12 +246718,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-10-29",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post asserts a specific 6–7% revenue share from distillation, but no independent public evidence located confirms that figure. The post gives no deadline, and this financial detail remains unsettled.",
-   "evidence": [],
+   "explanation": "The post asserts that OpenAI receives 6–7% in distillation revenue, but no independent reporting or official source found confirms that. The public 5–7% revenue figure in contemporaneous coverage referred to Anthropic, not OpenAI, and does not establish whether OpenAI receives such revenue.",
+   "evidence": [
+    {
+     "title": "OpenAI’s Astra Model Becomes Top Distillation Target for China’s AI Labs — The Information",
+     "url": "https://www.theinformation.com/articles/openais-astra-model-becomes-top-distillation-target-chinas-ai-labs/"
+    },
+    {
+     "title": "Bindu Reddy post archive",
+     "url": "https://nitter.jaydenha.uk/bindureddy/with_replies"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -247262,21 +247270,21 @@
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-10-29",
    "official_date": null,
-   "explanation": "The posts assert recent testing of a newer Fable checkpoint and an Opus model, but the follow-up clarifies that the shown outputs were all Fable and says the Opus outputs will come later. No independent public confirmation establishes either testing claim; Anthropic’s public Opus 5.5 release does not verify a newer checkpoint.",
+   "explanation": "Anthropic later released Fable 5.2 and Opus 5.6, but those announcements do not independently establish that the specific checkpoints in this post had entered early testing when it was posted. The post’s own report and outputs cannot independently confirm that testing history.",
    "evidence": [
     {
-     "title": "Anthropic Newsroom",
-     "url": "https://www.anthropic.com/news"
+     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/news/claude-fable-5-2"
     },
     {
-     "title": "Introducing Claude Opus 5.5",
-     "url": "https://www.anthropic.com/claude-opus-5-5"
+     "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-10-29T13:18:28Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -247460,15 +247468,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-29",
    "official_date": null,
-   "explanation": "No independent confirmation found that Anthropic gave beta testers the specified Fable 5.5 and Opus checkpoints. Later posts about suspected model routing do not establish this beta-testing claim or its details.",
+   "explanation": "Anthropic subsequently released Fable 5.2 and Opus 5.6, but that does not confirm the post’s specific claim that beta testers had received new Fable 5.5 and Opus checkpoints by October 29. The asserted beta access and checkpoint details remain unverified independently.",
    "evidence": [
     {
-     "title": "Claude Opus 5.6 rumor: what testers claim and what's known",
-     "url": "https://applescoop.org/story/claude-opus-5-6-rumor-release-date-price-what-testers-claim"
+     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/news/claude-fable-5-2"
+    },
+    {
+     "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -267067,21 +267079,25 @@
   "story_id": "chrisgpt-2108655565761020169",
   "resolution": {
    "verdict": "false",
-   "public_date": "2026-11-09",
+   "public_date": "2026-11-11",
    "official_date": null,
-   "explanation": "Krypton outputs had reportedly appeared in arena testing before the post, but Google did not announce Krypton on November 12. Google instead launched Gemini 4 Hydrogen that day; the claimed Krypton announcement, trusted-user limitation, and stated positioning were not substantiated.",
+   "explanation": "Google did release Gemini 4 Hydrogen on November 12, but did not announce Krypton that day; Google’s November recap lists Hydrogen, Carbon, and Neon, while Krypton remained unannounced. The specific announcement deadline was missed.",
    "evidence": [
     {
-     "title": "Google’s November AI updates, including Gemini 4 Hydrogen",
+     "title": "Google: Introducing Gemini 4 Hydrogen",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+    },
+    {
+     "title": "Google AI updates from November 2026",
      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-     "title": "Gemini 4 Krypton status and reported arena sightings",
-     "url": "https://kie.ai/blog/what-is-gemini-4-krypton"
+     "title": "Gemini 4 Krypton Examples: Early 3D & Web Demos",
+     "url": "https://explore.atoms.dev/gallery/gemini-4-krypton"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-26T13:09:29Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -281406,19 +281422,23 @@
    "verdict": "pending",
    "public_date": "2026-11-23",
    "official_date": null,
-   "explanation": "The post's reverse-engineering report described local Computer Use and system-wide dictation settings as in development, but neither feature was independently confirmed or released in the sources checked by December 25. The stated December 23 deadline is only two days past, within the policy's three-day exact-date tolerance.",
+   "explanation": "TestingCatalog’s November 23 report described local Computer Use and system-wide dictation as being developed, but the claim has not been independently confirmed by xAI. As of December 28, the official Grok Bot FAQ documents dictation into the app’s composer, not dictation in any app or the reported local Computer Use; the stated December 23 deadline is still within the allowed seven-day late window.",
    "evidence": [
     {
-     "title": "TestingCatalog report on Grok Bot macOS features",
+     "title": "TestingCatalog report",
      "url": "https://www.testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app/"
     },
     {
-     "title": "Grok Bot changelog",
-     "url": "https://grok.com/product/bot/changelog"
+     "title": "Grok Bot FAQ",
+     "url": "https://docs.grok.com/grok-bot/faq"
+    },
+    {
+     "title": "Independent follow-up on the reported features",
+     "url": "https://news.sulat.com/2026/11/23/grok-bot-computer-use-dictation/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-25T13:52:23Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -287359,18 +287379,22 @@
   "feed_date": "2026-11-28T15:36:18Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "pending",
+   "public_date": "2026-11-26",
    "official_date": null,
-   "explanation": "A public report had referred to an internal OpenAI model called “Aeon,” but the available evidence does not establish that it is GPT-7 Aeon. No independent confirmation of that specific model identity was found, and the post gives no deadline.",
+   "explanation": "The post implies an unreleased model named GPT-7 Aeon, but OpenAI has not confirmed that name or model. The author later expressed skepticism about the Aeon attribution; with no deadline stated, the claim remains unconfirmed rather than disproved.",
    "evidence": [
     {
-     "title": "All AI stories on X, Friday, October 9",
-     "url": "https://www.advanceintelligence.ai/2026-10-09/all"
+     "title": "Earlier reporting on the separate Aeon agent rumor",
+     "url": "https://www.all-ai.de/news/news26/openai-devday-2026-start"
+    },
+    {
+     "title": "Report on the later GPT-7 Aeon walkback",
+     "url": "https://agihunt.info/en/p/1a28cc0fbb8c1d734c16367da6d?campaign_id=daily-2026-12-20&content_id=1a28cc0fbb8c1d734c16367da6d&content_type=post&f=dr"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -288676,16 +288700,20 @@
   "resolution": {
    "verdict": "unverifiable",
    "public_date": "2026-11-27",
-   "official_date": null,
-   "explanation": "The post publicly shows a code-generated Blender simulation and attributes it to “Opus 5.6 / Opus (next),” but the demo and its author’s attribution do not independently establish which model generated it. No independent confirmation of that model identity or capability was found.",
+   "official_date": "2026-12-21",
+   "explanation": "Anthropic later confirmed Opus 5.6 and showed it creating simulations, but did not verify that this particular nested Claude simulation was made by that model entirely through code. The specific model attribution and method rest on the poster’s own account.",
    "evidence": [
     {
-     "title": "ChrisGPT’s Blender simulation post",
-     "url": "https://www.whatpeoplemade.com/i/a-blender-simulation-of-someone-using-claude-made-entire-921507.html"
+     "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "title": "Original post mirrored by teapawt",
+     "url": "https://nitter.gq/ChrisGPT/status/2126435377409921507"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
@@ -288993,15 +289021,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-28",
    "official_date": null,
-   "explanation": "The post claims compute demands caused a delay, but public reporting only documents the unconfirmed “paper-volcano”/Nano Banana Pro 2 rumor; it does not independently establish that cause. This internal explanation remains unverified.",
+   "explanation": "The post presents compute intensity as the likely reason for a delay, but no independent evidence establishes that Google delayed this model for that reason. The post’s separate “coming next week” forecast is not confirmation of the stated rationale.",
    "evidence": [
     {
-     "title": "“paper-volcano” turns up in a report about Google Flow",
-     "url": "https://uhnivenko.com/signals/rumors/nano-banana-paper-volcano-flow"
+     "title": "Sulat: Google’s paper-volcano quota entry and the Nano Banana Pro 2 claims",
+     "url": "https://news.sulat.com/2026/11/22/google-paper-volcano/"
+    },
+    {
+     "title": "AREX: Report on the paper-volcano checkpoint and leak timeline",
+     "url": "https://www.arex-research.com/articles/057200d8-dd9a-4a4c-a755-1564f978466e?locale=en"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-28T15:43:33Z"
+   "resolved_at": "2026-12-28T16:44:38Z"
   }
  },
  {
