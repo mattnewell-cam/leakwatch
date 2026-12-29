@@ -93201,22 +93201,22 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "pending",
    "public_date": "2026-04-10",
    "official_date": null,
-   "explanation": "The post predates the April 22 public leak of the glacier-alpha codename. That later leak supports that the name existed internally, but no independent evidence establishes that a release or event under that codename was actually coming; the post gave no deadline.",
+   "explanation": "The post asserts that “glacier-alpha” is coming but gives no deadline or specific product details. The name later appeared in reporting about a Codex model-picker leak, but I found no independent confirmation that a release occurred or that one is still planned.",
    "evidence": [
     {
-     "title": "New Security Breaches at Anthropic and OpenAI Proved Mark Zuckerberg Right — The Information",
-     "url": "https://www.theinformation.com/newsletters/ai-agenda/new-security-breaches-anthropic-openai-proved-mark-zuckerberg-right"
+     "title": "Report on the Codex model-picker leak mentioning Glacier-alpha",
+     "url": "https://theagenttimes.com/articles/openai-codex-dropdown-reportedly-exposes-gpt-5-5-and-unrelea-9bb25b73"
     },
     {
-     "title": "OpenAI Codex dropdown leak shows GPT-5.5 and internal model IDs",
-     "url": "https://www.attention.me/s/09d41fce-fef8-4859-bcec-795c035c7773?from=dan_pantera"
+     "title": "Glacier-alpha: what is and is not established",
+     "url": "https://wavespeed.ai/blog/posts/openai-glacier-alpha-what-we-know/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -102445,18 +102445,13 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "true",
+   "verdict": "unverifiable",
    "public_date": "2026-05-01",
    "official_date": null,
-   "explanation": "An Android app teardown independently found OpenAI experimenting with screen sharing via Android Bubbles and Accessibility features. That confirms the testing claim, but not a public release of this method.",
-   "evidence": [
-    {
-     "title": "Lesser-known Android trick could make ChatGPT's screen sharing way smoother on your phone",
-     "url": "https://www.androidauthority.com/chatgpt-android-17-new-screen-sharing-3662693/"
-    }
-   ],
-   "confidence": "high",
-   "resolved_at": "2026-11-25T17:28:36Z"
+   "explanation": "The post reports an internal Android test involving Bubbles and Accessibility, but no independent confirmation or official announcement of that specific testing method was found. With no deadline stated, the absence of a later announcement alone does not refute it.",
+   "evidence": [],
+   "confidence": "low",
+   "resolved_at": "2026-12-29T15:04:43Z"
   },
   "astra_checked": true
  },
@@ -146704,18 +146699,26 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
-   "public_date": null,
+   "verdict": "true",
+   "public_date": "2026-07-21",
    "official_date": null,
-   "explanation": "OpenAI confirms logged-out ChatGPT use, but the specific claim that it was testing a separate lightweight web app called “unauth-mweb,” with the described internal routing and rendering details, has no independent confirmation found. Those implementation details remain internal-only in the available public evidence.",
+   "explanation": "Later evidence shows a separate logged-out ChatGPT web surface, including the unauth-mweb route and code using it, consistent with the post’s core claim of a distinct lightweight anonymous experience. OpenAI did not officially announce the experiment, and the exact July testing date and every implementation detail are not independently established.",
    "evidence": [
     {
-     "title": "The ChatGPT home page",
-     "url": "https://help.openai.com/en/articles/9125172-the-chatgpt-home-page"
+     "title": "Logged-out ChatGPT is its own surface",
+     "url": "https://crawlmind.ai/blog/logged-out-chatgpt-is-its-own-surface"
+    },
+    {
+     "title": "ChatGPT URL scan showing unauth-mweb assets",
+     "url": "https://urlscan.io/result/01a27e7d-ab1f-77e7-91bb-d0833fc489a7/"
+    },
+    {
+     "title": "OpenAI chat implementation referencing unauth-mweb",
+     "url": "https://github.com/xtekky/gpt4free/blob/main/g4f/Provider/needs_auth/OpenaiChat.py"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -166838,13 +166841,18 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "unverifiable",
+   "public_date": "2026-08-22",
    "official_date": null,
-   "explanation": "The post presents Android-app text for “ChatGPT with Friends” and speculates that it may be a group-chat iteration. I found no independent confirmation that the feature advanced beyond app references or was released; with no deadline, it remains pending.",
-   "evidence": [],
-   "confidence": "low",
-   "resolved_at": "2026-12-15T01:57:42Z"
+   "explanation": "The post says these strings appeared in a ChatGPT Android app version, then asks whether they signal a next iteration of group chats; it does not establish that OpenAI was testing or launching the feature. I found no independent confirmation of the app-string finding or a feature with this description.",
+   "evidence": [
+    {
+     "title": "Tibor Blaho’s post repeating the claim",
+     "url": "https://www.linkedin.com/posts/tiborblaho_chatgpt-with-friends-share-responses-activity-7496920333107654656-Z5wB"
+    }
+   ],
+   "confidence": "medium",
+   "resolved_at": "2026-12-29T15:04:43Z"
   },
   "astra_checked": true
  },
@@ -245048,11 +245056,11 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-26",
    "official_date": null,
-   "explanation": "Wong said Instinct was working with Apple on Messages for Business; the post did not claim that Apple had approved or launched the integration. I found no independent confirmation of the reported work, so the internal collaboration remains unverified.",
+   "explanation": "Wong reported that Instinct was working with Apple, but explicitly made the second-agent status conditional on launch. The report was relayed afterward, while the sources found do not independently confirm Apple approval or the claimed integration work.",
    "evidence": [
     {
-     "title": "Instinct is working to bring its AI assistant to Apple Messages",
-     "url": "https://runtimewire.com/article/instinct-apple-messages-for-business-integration"
+     "title": "Wong says Instinct is working on Apple Messages for Business integration",
+     "url": "https://anyinkling.com/story/instinct-apple-messages-for-business/"
     },
     {
      "title": "Apple approves Poke as the first AI agent on its Messages for Business platform",
@@ -245060,7 +245068,7 @@
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -247773,25 +247781,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-30T13:00:49Z",
-  "feed_date": "2026-10-30T13:00:49Z",
+  "feed_date": "2026-12-29T15:04:43Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "unverifiable",
+   "verdict": "partly_true",
    "public_date": "2026-10-29",
-   "official_date": null,
-   "explanation": "GPT-6.2 Astra launched on November 17, after Gemini 4 Carbon became available on November 10. That later launch does not independently establish that a model was already ready on October 29 or that it was a significant jump beyond Carbon.",
+   "official_date": "2026-11-17",
+   "explanation": "OpenAI released GPT-6.2 Sol on November 17, and Anthropic released Fable 5.2 on November 9—soon after the post, supporting that both labs had new models nearing launch. The public evidence does not establish the key comparison that these were significant jumps over Gemini Carbon.",
    "evidence": [
     {
-     "title": "Gemini 4 Carbon is now available — Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+     "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     },
     {
-     "title": "GPT-6.2 Astra and Sol system card — OpenAI",
-     "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/internal-deployment-of-gpt-6.2-astra-and-gpt-6.2-sol"
+     "title": "Anthropic platform release notes: November 9, 2026",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview?entry=september-28-2026"
     }
    ],
-   "confidence": "high",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -248364,20 +248372,20 @@
   "resolution": {
    "verdict": "unverifiable",
    "public_date": "2026-10-29",
-   "official_date": null,
-   "explanation": "The posts show demos attributed to Carbon, but the exact claim of a 4,000-line one-shot output and the subjective comparison that it produced less-sloppy UI than Argon are not independently established. Google later described Carbon’s coding and agentic capabilities, but that does not verify these specific performance assertions.",
+   "official_date": "2026-11-10",
+   "explanation": "Google later confirmed Gemini 4 Carbon and described it as strong at complex coding, but its announcement does not verify the post’s specific 4,000-line output or the subjective comparison with Argon. Those particular demo claims lack independent confirmation in the sources found.",
    "evidence": [
     {
-     "title": "Chetaslua’s Carbon demos and post text",
-     "url": "https://teapawt.net/chetaslua/status/2116082604151914668"
+     "title": "Gemini 4 Carbon is now available",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
     },
     {
-     "title": "Gemini 4 Carbon Model Card",
-     "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf"
+     "title": "Gemini 4 Carbon model documentation",
+     "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-carbon"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -248829,19 +248837,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-10-30",
    "official_date": null,
-   "explanation": "The post asserts that Google’s internal model is not named Xenon, while withholding the model’s identity. I found no independent confirmation of either the internal name or the denial; public speculation about Xenon does not resolve the claim.",
+   "explanation": "The post asserts that a Google internal model was not called Xenon, but Google’s later public model information does not establish or rule out that internal codename. The claim concerns an internal name and remains unconfirmed.",
    "evidence": [
     {
-     "title": "New and upcoming AI models 2026: release dates, this week and what's next",
-     "url": "https://artificialwatch.com/releases"
+     "title": "Gemini 4 Carbon model documentation",
+     "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-carbon"
     },
     {
-     "title": "Gemini — Google DeepMind",
-     "url": "https://deepmind.google/models/gemini/"
+     "title": "Google model-name discussion on Reddit",
+     "url": "https://www.reddit.com/r/GeminiAI/comments/1xab0mi/google-working-on-gemini-4-carbon-an-upgrade-to/"
     }
    ],
-   "confidence": "low",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "confidence": "medium",
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -251127,19 +251135,19 @@
    "verdict": "false",
    "public_date": "2026-11-01",
    "official_date": null,
-   "explanation": "DeepSeek V4.1 Pro did not release in November 2026. Reports checking DeepSeek’s model listings still found V4.1 Flash releases, but no V4.1 Pro by December.",
+   "explanation": "DeepSeek V4.1 Pro did not launch by the stated November 30 deadline; DeepSeek’s December 14 announcement was for V4.1 Flash-1214, not Pro. DeepSeek had earlier said API traffic would route to Flash until V4.1 Pro launched, but that did not substantiate a November release.",
    "evidence": [
     {
-     "title": "Is DeepSeek V4.1 Pro Out? Not Yet (Checked Dec 3, 2026)",
-     "url": "https://www.sandbase.ai/blog/deepseek-v4-1-pro-release-status-2026/"
+     "title": "DeepSeek Introducing DeepSeek-V4.1-Flash",
+     "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/"
     },
     {
-     "title": "AMD runs DeepSeek's 763-billion-parameter AI model on a single 192GB Ryzen chip",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-pcs-with-ryzen-ai-max-pro-400-chips"
+     "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+     "url": "https://api-docs.deepseek.com/news/news261214/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-22T14:06:51Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -257392,21 +257400,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "false",
-   "public_date": "2026-11-04",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post predicted SpaceXAI would soon stop contributing revenue to Anthropic, but the reported relationship runs the other way: Anthropic is paying SpaceXAI for compute. No public evidence shows SpaceXAI pulling the plug by the stated December 4 deadline.",
+   "explanation": "The post predicted SpaceXAI would soon stop contributing revenue, with a December 4, 2026 deadline; no such cutoff is evidenced by then. Anthropic’s filing instead disclosed SpaceXAI agreements with initial non-cancelable periods extending into January and March 2027.",
    "evidence": [
     {
-     "title": "Anthropic is paying SpaceX $1.25 billion per month through May 2029 — Axios",
-     "url": "https://www.axios.com/2026/05/20/anthropic-spacex-compute"
+     "title": "Anthropic S-1/A: SpaceXAI agreement terms",
+     "url": "https://www.jpmorgan.com/content/dam/jpm/securities/documents/deal-docs/2026/Anthropic%20PBC%20IPO%20Prelim.pdf#page=192"
     },
     {
-     "title": "Anthropic S-1 filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm"
+     "title": "Reuters: Anthropic revenue growth slows, compute financing risks mount ahead of IPO",
+     "url": "https://www.investing.com/news/company-news/anthropic-intensifies-ipo-preparations-for-potential-2027-listing-93CH-4992139"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-22T14:06:51Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -270343,19 +270351,19 @@
    "verdict": "false",
    "public_date": "2026-11-12",
    "official_date": null,
-   "explanation": "The post predicted a public comment on November 13, 2026. Searches found no public comment matching that prediction; coverage of the allegations in the following days does not document the promised comment from someone close to Trump.",
+   "explanation": "The promised comment was due November 13, 2026. I found reporting about DePue’s allegations and broader public discussion of Blackwell-chip access, but no record of the promised Trump-connected person making a public comment on the allegations by that date.",
    "evidence": [
     {
-     "title": "The Ex-OpenAI Researcher Who Proved China Is Using Restricted American AI Chips",
+     "title": "Pirate Wires interview on Will DePue’s findings",
      "url": "https://www.piratewires.com/p/the-ex-openai-researcher-who-found"
     },
     {
-     "title": "November 13 White House technology-panel meeting was canceled",
-     "url": "https://www.reddit.com/r/WhatTrumpHasDone/comments/1xq3i86/trump_administration_scraps-meeting-of/"
+     "title": "PBS NewsHour transcript for November 13, 2026",
+     "url": "https://podcasts.whipscribe.com/pbs-news-hour-full-show/november-13-2026-pbs-news-hour-full-episode"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-22T14:06:51Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -289240,15 +289248,15 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-28",
    "official_date": null,
-   "explanation": "Fable 5.2 was publicly available before this post, but Anthropic’s public materials do not confirm the specific assertion that it came from a new pretraining run. The claim that the model seems undercooked is the poster’s own evaluation.",
+   "explanation": "Fable 5.2 was already public by November 9, so the post’s “undercooked” judgment is commentary rather than a leak. Its added assertion that the model rests on a new, very good pretraining run is not independently confirmed in the public material I found.",
    "evidence": [
     {
-     "title": "Claude Fable — Anthropic",
-     "url": "https://www.anthropic.com/claude/fable"
+     "title": "Anthropic platform release notes: Fable 5.2 launched November 9",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview?entry=september-28-2026"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -289351,19 +289359,10 @@
    "verdict": "unverifiable",
    "public_date": null,
    "official_date": null,
-   "explanation": "A Google research paper describes recursive optimization and transfer of agent harnesses, but does not confirm the post’s specific claim that Google has multiple internal generations of models building other models. That alleged internal model chain is not independently established by public evidence.",
-   "evidence": [
-    {
-     "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
-     "url": "https://borowiecki.dev/pdf/2611.18856"
-    },
-    {
-     "title": "How Close Is Recursive Self-Improvement? A Review of the Evidence",
-     "url": "https://forecastingresearch.org/research/recursive-self-improvement"
-    }
-   ],
+   "explanation": "The post asserts that Google already has internal models building other models and a harness. I found no independent public confirmation of that specific internal setup, so it cannot be verified from public evidence.",
+   "evidence": [],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -289506,19 +289505,19 @@
    "verdict": "unverifiable",
    "public_date": "2026-11-28",
    "official_date": null,
-   "explanation": "Google publicly described Neon as adapted from Carbon, but its public materials do not verify the claimed revision numbers, Krypton’s relationship to Carbon, or a forthcoming Pro model based on revision 28. Those specific lineage and roadmap details remain unconfirmed.",
+   "explanation": "Gemini 4 Neon was publicly released on November 18, before this post, but Google’s public model material does not confirm the claimed revision numbers, Krypton’s relationship to Carbon, or the predicted Pro model for revision 28. Those internal-lineage details remain unverified.",
    "evidence": [
     {
-     "title": "Gemini 4 Neon Model Card",
-     "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf"
+     "title": "Google Cloud documentation: Gemini model versions and lifecycle",
+     "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions?hl=en"
     },
     {
-     "title": "Gemini model versions and lifecycle — Google Cloud",
-     "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions"
+     "title": "Original post and reply",
+     "url": "https://instalker.org/chetaslua/status/2126752753435435134"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -289780,17 +289779,21 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": null,
+   "public_date": "2026-11-28",
    "official_date": null,
-   "explanation": "The post presents the claim about Google’s internal progress and its effect on Anthropic as rumor and speculation. Public information found does not independently establish that Google’s development prompted Anthropic to release Sonnet or Opus updates.",
+   "explanation": "Anthropic did release Opus 5.6 and Sonnet 5.6 on December 21, but that does not verify the post’s claim that Google’s internal progress prompted those releases. Neither company publicly confirmed that causal explanation in the sources found.",
    "evidence": [
     {
-     "title": "Gemini 4 Neon Model Card",
-     "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf"
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "title": "Gemini 4 Carbon is now available",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -289823,21 +289826,12 @@
   "prune_checked": true,
   "resolution": {
    "verdict": "unverifiable",
-   "public_date": "2026-11-28",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post labels the 4–10 trillion parameter estimate for Claude Fable as rumored. No independent public confirmation of that parameter count was found, and it may remain an undisclosed internal detail.",
-   "evidence": [
-    {
-     "title": "Anthropic: Claude Fable model information",
-     "url": "https://www.anthropic.com/claude/fable"
-    },
-    {
-     "title": "Anthropic model system cards",
-     "url": "https://www.anthropic.com/system-cards"
-    }
-   ],
-   "confidence": "high",
-   "resolved_at": "2026-11-29T15:45:56Z"
+   "explanation": "The post labels the 4–10-trillion-parameter figure as rumored. I found no independent public confirmation of Claude Fable’s parameter count, which remains an internal specification.",
+   "evidence": [],
+   "confidence": "medium",
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -305497,13 +305491,22 @@
   "feed_date": "2026-12-09T21:06:44Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
+   "verdict": "unverifiable",
+   "public_date": "2026-12-09",
    "official_date": null,
-   "explanation": "As of December 10, 2026, I found no independent confirmation of the internal model or the quoted benchmark figures; available references repeat the post rather than verify it. With no deadline stated, the claim remains pending rather than false.",
-   "evidence": [],
+   "explanation": "OpenAI later announced GPT-6.3 Astra, but the public announcement does not identify it as the unnamed internal model in this post or confirm the quoted 0.26-to-0.52 and 0.21-to-0.25 results. Those specific internal evaluation figures remain without independent public confirmation.",
+   "evidence": [
+    {
+     "title": "OpenAI: Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenAI: Introducing GPT-6.2 Astra and Sol",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    }
+   ],
    "confidence": "medium",
-   "resolved_at": "2026-12-10T22:57:55Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -312414,18 +312417,18 @@
   "feed_date": "2026-12-15T01:49:56Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "false",
+   "verdict": "partly_true",
    "public_date": "2026-12-14",
-   "official_date": null,
-   "explanation": "DeepSeek 4.2 Flash was reported as being in canary testing on December 14, but it was not released that day; DeepSeek’s official documentation still did not list a V4.2 model. With no release, the claimed Opus 5.5-level performance also remains unsubstantiated.",
+   "official_date": "2026-12-14",
+   "explanation": "DeepSeek updated and released V4.1 Flash-1214 on December 14, 2026, but not a product identified as “DeepSeek 4.2 Flash.” The release date was right for the Flash update; the claimed Opus 5.5-level equivalence is not established by the official release information.",
    "evidence": [
     {
-     "title": "DeepSeek 4.2 Flash is reportedly in canary testing — Crypto Briefing",
-     "url": "https://cryptobriefing.com/deepseek-4-2-flash-canary-testing/"
+     "title": "DeepSeek official changelog: V4.1 Flash-1214 update",
+     "url": "https://api-docs.deepseek.com/updates/?release=deepseek-coder"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-22T14:06:51Z"
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
@@ -312505,21 +312508,29 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-15T01:51:42Z",
-  "feed_date": "2026-12-15T01:51:42Z",
+  "feed_date": "2026-12-29T15:04:43Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "The post says DeepSeek-V4.1-Flash-1214 will be launched on Databricks soon, by the stated January 13, 2027 deadline. DeepSeek’s release is confirmed, but I found no independent confirmation that the Databricks launch has happened yet.",
+   "verdict": "true",
+   "public_date": "2026-12-14",
+   "official_date": "2026-12-17",
+   "explanation": "Databricks made a 1214 version available on Unity Gateway on December 17, within about three weeks of the December 14 post’s “soon” window. Databricks’ current model documentation also lists the standard 1214 endpoint.",
    "evidence": [
     {
-     "title": "DeepSeek API changelog",
-     "url": "https://api-docs.deepseek.com/updates/?release=deepseek-coder"
+     "title": "Databricks December 2026 release notes",
+     "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+    },
+    {
+     "title": "Detailed list of supported models",
+     "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models"
+    },
+    {
+     "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+     "url": "https://api-docs.deepseek.com/news/news261214/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-15T01:57:42Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-29T15:04:43Z"
   }
  },
  {
