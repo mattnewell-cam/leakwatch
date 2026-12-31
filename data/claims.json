@@ -157416,23 +157416,20 @@
   "imported_at": "2026-10-10T20:48:31Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "unverifiable",
    "public_date": "2026-08-08",
    "official_date": null,
-   "explanation": "The post predicted an end-of-2026 OpenAI model codenamed Doug that would make Fable seem primitive. As of December 21, 2026, no independent confirmation or public release matching that description was found; the stated year-end deadline has not passed.",
+   "explanation": "The post’s specific claim that the late-2026 model would make Fable seem “primitive” has no independent confirmation. No public release by December 31 made that internal capability comparison independently testable.",
    "evidence": [
     {
-     "title": "Original post",
-     "url": "https://x.com/ChrisGPT/status/2086220662264250764"
-    },
-    {
-     "title": "OpenAI Doug rumor fact check",
-     "url": "https://huuush.com/en/blog/security/openai-doug-largest-pretraining-run-rumor-fact-check"
+     "title": "OpenAI Bel rumor review, including the earlier Doug claim",
+     "url": "https://cellcog.ai/blog/openai-bel/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-21T15:28:32Z"
-  }
+   "resolved_at": "2026-12-31T14:36:16Z"
+  },
+  "feed_date": "2026-12-31T14:36:16Z"
  },
  {
   "id": "chrisgpt-2086224175341953352",
@@ -169879,24 +169876,25 @@
   "origin": "tweet",
   "imported_at": "2026-10-10T20:48:31Z",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": "2026-08-25",
    "official_date": null,
-   "explanation": "As of December 19, 2026, OpenAI has not publicly identified a model as Bel or confirmed that one will be released by year-end. The stated December 31 deadline has not passed, so the release prediction remains pending.",
+   "explanation": "The post said Bel should be out by the end of 2026 or a couple of months after Astra. No Bel release occurred by December 31, and OpenAI had not confirmed Bel as a public model or release plan.",
    "evidence": [
     {
-     "title": "OpenAI: GPT-6 Astra announcement",
-     "url": "https://openai.com/index/gpt-6-astra/"
+     "title": "OpenAI Bel rumor review and status",
+     "url": "https://cellcog.ai/blog/openai-bel/"
     },
     {
-     "title": "OpenAI: GPT-6.2 Astra and Sol announcement",
-     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+     "title": "GPT-6.5 API report noting no release announcement after the countdown date",
+     "url": "https://apitokenroute.com/blogs/gpt-6-5-api"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-19T12:14:19Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-31T14:36:16Z"
   },
-  "prune_checked": true
+  "prune_checked": true,
+  "feed_date": "2026-12-31T14:36:16Z"
  },
  {
   "id": "pankajkumar_dev-2092340429278875760",
@@ -225707,20 +225705,24 @@
   "prune_checked": true,
   "claim_v1": "Anthropic intends Claude 6 for commercial release and is preparing to train it before the end of 2026.",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": "2026-10-10",
    "official_date": null,
-   "explanation": "The post claims Anthropic was preparing to train Claude 6 by December 31, 2026, and intended a commercial release. As of December 23, Anthropic had launched Opus 5.6, but that does not confirm or contradict the claimed Claude 6 training plan or commercial intent.",
+   "explanation": "The post’s claim that Anthropic was preparing to train Claude 6 before the end of 2026 conflicts with Anthropic’s November 30 statement that it delayed pretraining its next frontier model until January 2027. Anthropic has not confirmed the Claude 6 name or a commercial-release plan.",
    "evidence": [
     {
-     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+     "title": "Anthropic: December 2026 AI R&D Risk Update",
+     "url": "https://www.anthropic.com/news/risk-report-updates?publication=2026-12-10"
+    },
+    {
+     "title": "Anthropic CEO’s November 30 statement on delaying training",
+     "url": "https://www.benton.org/headlines/we-must-pace-frontier-part-2"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-23T13:54:26Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-31T14:36:16Z"
   },
-  "feed_date": "2026-12-06T15:50:18Z"
+  "feed_date": "2026-12-31T14:36:16Z"
  },
  {
   "id": "0x0sojalsec-2108790067871523291",
@@ -237533,15 +237535,19 @@
    "verdict": "true",
    "public_date": "2026-10-20",
    "official_date": null,
-   "explanation": "The specific artifact claim—that a domain’s source contained a hidden “6.5” and a countdown to November 1, 2026 at 10 a.m. San Francisco time—was borne out by inspection of the page. The post framed a GPT-6.5 connection as speculation, not as confirmed OpenAI information.",
+   "explanation": "The post accurately described a hidden “6.5” string and a countdown to November 1 on the domain. The countdown’s expiration did not produce an OpenAI GPT-6.5 announcement, so the post’s suggestion of a possible signal was not confirmation of a launch.",
    "evidence": [
     {
-     "title": "GPT-6.5 Returns: A Hidden “6.5”, a November 1 Countdown, and No OpenAI Confirmation",
-     "url": "https://www.orcarouter.ai/blog/gpt-6-5-doug-leak"
+     "title": "Report on the November 1 countdown and the absence of a GPT-6.5 announcement",
+     "url": "https://ai-oriens.com/en/news/gpt-6-5-november-rumor/"
+    },
+    {
+     "title": "Report describing the hidden source string and countdown",
+     "url": "https://apitokenroute.com/blogs/gpt-6-5-api"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-11-01T13:39:59Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -240810,25 +240816,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-23T11:44:23Z",
-  "feed_date": "2026-10-23T11:44:23Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": "2026-10-22",
    "official_date": null,
-   "explanation": "The post said Claude Fable 6 and Opus 6 were still targeted for the end of 2026. As of December 18, Anthropic’s latest announced models were Fable 5.2 and Opus 5.5, but the stated December 31 deadline has not passed.",
+   "explanation": "The post forecast Fable 6 and Opus 6 for the end of 2026; neither was released by December 31. Anthropic said its next frontier-model pretraining was delayed until January 2027, and its public model lineup remained in the 5.x family.",
    "evidence": [
     {
-     "title": "Anthropic: Claude Fable 5.2 and Claude Mythos 5.2",
-     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+     "title": "Anthropic: December 2026 AI R&D Risk Update",
+     "url": "https://www.anthropic.com/news/risk-report-updates?publication=2026-12-10"
     },
     {
-     "title": "Anthropic: Claude models",
+     "title": "Anthropic Models",
      "url": "https://www.anthropic.com/news/models"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-18T12:50:57Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -240857,26 +240863,26 @@
   ],
   "origin": "daily",
   "first_seen": "2026-10-23T11:44:23Z",
-  "feed_date": "2026-10-23T11:44:23Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "story_id": "tokengremlin-2104718313364312238",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": "2026-10-22",
    "official_date": null,
-   "explanation": "The post said GPT-6.5 was still aimed for the end of 2026. OpenAI had released GPT-6.3 Astra by December 11, but no GPT-6.5 had been announced by December 18; the stated December 31 deadline remains open.",
+   "explanation": "The post said GPT-6.5 was still aimed for the end of 2026; no GPT-6.5 release occurred by December 31. The public reporting around the November 1 countdown also records that OpenAI made no announcement then.",
    "evidence": [
     {
-     "title": "OpenAI Research release announcements",
-     "url": "https://openai.com/research/index/release/"
+     "title": "Report on the November 1 countdown and the absence of a GPT-6.5 announcement",
+     "url": "https://ai-oriens.com/en/news/gpt-6-5-november-rumor/"
     },
     {
-     "title": "OpenAI: Introducing GPT-6.3 Astra",
-     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+     "title": "GPT-6.5 API report noting the missed countdown date",
+     "url": "https://apitokenroute.com/blogs/gpt-6-5-api"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-18T12:50:57Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -260546,21 +260552,21 @@
   "story_id": "pankajkumar_dev-2117615015197098258-7",
   "resolution": {
    "verdict": "false",
-   "public_date": "2026-11-06",
+   "public_date": null,
    "official_date": null,
-   "explanation": "The post predicted Claude Fable 5.5 would release during November 9–15, 2026. Anthropic released Fable 5.2 on November 9, and the claimed Fable 5.5 release did not occur in the stated window.",
+   "explanation": "Fable 5.5 did not release during the stated November 9–15 week; Anthropic instead released Fable 5.2 on November 9, and Fable 5.5 remained unannounced as of December 30. ([anthropic.com](https://www.anthropic.com/news/models?utm_source=openai))",
    "evidence": [
-    {
-     "title": "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-    },
     {
      "title": "Anthropic model announcements",
      "url": "https://www.anthropic.com/news/models"
+    },
+    {
+     "title": "Fable 5.5 release status checked December 30",
+     "url": "https://createmotion.io/guides/claude-fable-5-5-release-status/"
     }
    ],
    "confidence": "high",
-   "resolved_at": "2026-12-27T13:22:31Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -277635,25 +277641,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-19T16:14:59Z",
-  "feed_date": "2026-11-19T16:14:59Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "resolution": {
    "verdict": "true",
    "public_date": "2026-11-18",
-   "official_date": null,
-   "explanation": "The AI Studio code listing naming Neon alongside Cobalt was posted by AiBattle on November 18 and was independently reported later that day by TestingCatalog. Neon subsequently launched, but Google has not officially confirmed that Cobalt is a model or explained its status.",
+   "official_date": "2026-11-18",
+   "explanation": "Google’s November 18 model card confirms Gemini 4 Neon, and independent reporting later documented the Cobalt name appearing beside Neon in AI Studio code. The post correctly described Cobalt as only a possible related model, not a confirmed release. ([deepmind.google](https://deepmind.google/models/model-cards/gemini-4-neon/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))",
    "evidence": [
     {
-     "title": "Gemini 4 Cobalt Leak: What AI Studio's Code Reveals",
-     "url": "https://www.orcarouter.ai/blog/gemini-4-cobalt-neon-ai-studio-leak"
+     "title": "Google DeepMind: Gemini 4 Neon model card",
+     "url": "https://deepmind.google/models/model-cards/gemini-4-neon/"
     },
     {
-     "title": "TestingCatalog post reporting Neon and Cobalt in AI Studio code",
-     "url": "https://x.com/testingcatalog"
+     "title": "Report on Neon and Cobalt appearing in AI Studio code",
+     "url": "https://www.nitter.cf/mark_k/status/2123379391740755977"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-17T13:12:14Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   },
   "story_id": "chrisgpt-2108655565761020169"
  },
@@ -281422,29 +281428,29 @@
   ],
   "origin": "daily",
   "first_seen": "2026-11-24T17:52:00Z",
-  "feed_date": "2026-11-24T17:52:00Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "unverifiable",
    "public_date": "2026-11-23",
    "official_date": null,
-   "explanation": "TestingCatalog’s November 23 report described local Computer Use and system-wide dictation as being developed, but the claim has not been independently confirmed by xAI. As of December 28, the official Grok Bot FAQ documents dictation into the app’s composer, not dictation in any app or the reported local Computer Use; the stated December 23 deadline is still within the allowed seven-day late window.",
+   "explanation": "This appears to be TestingCatalog’s original find, not a relay of earlier public information. An independent teardown of the December 14 app build found a dedicated Computer Use helper, but there is no independent confirmation that system-wide dictation was in development; the official changelog through December 31 lists in-chat dictation, not dictation in any app.",
    "evidence": [
     {
-     "title": "TestingCatalog report",
+     "title": "Independent teardown of the Grok Bot Mac app",
+     "url": "https://frameprivacy.com/blog/grok-bot-teardown-mac-app-2026"
+    },
+    {
+     "title": "Official Grok Bot changelog",
+     "url": "https://grok.com/product/bot/changelog"
+    },
+    {
+     "title": "TestingCatalog’s original report",
      "url": "https://www.testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app/"
-    },
-    {
-     "title": "Grok Bot FAQ",
-     "url": "https://docs.grok.com/grok-bot/faq"
-    },
-    {
-     "title": "Independent follow-up on the reported features",
-     "url": "https://news.sulat.com/2026/11/23/grok-bot-computer-use-dictation/"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-28T16:44:38Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -293084,26 +293090,18 @@
   "feed_date": "2026-12-03T07:28:01Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "partly_true",
-   "public_date": "2026-12-02",
+   "verdict": "unverifiable",
+   "public_date": null,
    "official_date": null,
-   "explanation": "Independent reporting and Google’s later Antigravity documentation support several listed capabilities, including native computer use, remote agent work, and Drive connections. I could not verify the full list of features or that every item was present in the cited Insiders build, so the broad code-inventory claim is only partly substantiated.",
+   "explanation": "I found evidence that the cited Antigravity Insiders build existed, but no independent confirmation that it contained the specific listed features. The feature bundle remains an unverified code-inspection claim. ([gall.dcinside.com](https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=217253&utm_source=openai))",
    "evidence": [
     {
-     "title": "Google prepares Computer Use for Antigravity on macOS",
-     "url": "https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos/"
-    },
-    {
-     "title": "Google Antigravity Remote Agents documentation",
-     "url": "https://antigravity.google/docs/remote-agents/"
-    },
-    {
-     "title": "Google Antigravity documentation: Working remotely",
-     "url": "https://antigravity.google/docs/learn/working-remotely/"
+     "title": "Antigravity Insiders build reference",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=217253"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-17T13:12:14Z"
+   "confidence": "low",
+   "resolved_at": "2026-12-31T14:36:16Z"
   },
   "story_id": "statswire-2128076681046876594"
  },
@@ -296100,25 +296098,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-05T15:43:35Z",
-  "feed_date": "2026-12-05T15:43:35Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": "2026-12-04",
-   "official_date": null,
-   "explanation": "The December 31 deadline has not passed. Anthropic’s public filing reported roughly 900% net revenue retention—not the same measure as 900% year-over-year revenue growth—so the forecast and Claude Code attribution remain unconfirmed. ([d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/eb11f186-c68e-4faa-8cab-a39bfe61632a.pdf?utm_source=openai#page=131))",
+   "verdict": "partly_true",
+   "public_date": "2026-12-08",
+   "official_date": "2026-12-08",
+   "explanation": "Anthropic’s December filing reported 1,127% year-over-year revenue growth for Q3 and about 900% net revenue retention—not 900% December YoY revenue growth. Claude Code was a significant growth driver, but the filing does not substantiate the post’s specific December figure. ([s2.q4cdn.com](https://s2.q4cdn.com/500980920/files/doc_downloads/Anthropic-PBC-424B4.pdf?utm_source=openai#page=23))",
    "evidence": [
     {
      "title": "Anthropic PBC filing",
-     "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/eb11f186-c68e-4faa-8cab-a39bfe61632a.pdf"
+     "url": "https://s2.q4cdn.com/500980920/files/doc_downloads/Anthropic-PBC-424B4.pdf"
     },
     {
-     "title": "Anthropic posts $17 billion quarterly revenue but losses continue in fresh IPO filing",
+     "title": "AP: Anthropic IPO filing reports quarterly revenue",
      "url": "https://apnews.com/article/0cbd1a649a4cce904be59af8f6b30179"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-19T12:14:19Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -299642,21 +299640,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-06T15:44:24Z",
-  "feed_date": "2026-12-06T15:44:24Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
-   "public_date": null,
-   "official_date": null,
-   "explanation": "The post predicts accidental disclosure within weeks, with a stated deadline of December 31, 2026; that deadline had not passed by December 20. Anthropic and OpenAI publicly acknowledged cryptographic findings on December 5, but that was a public statement, not confirmation of an accidental leak.",
+   "verdict": "false",
+   "public_date": "2026-12-05",
+   "official_date": "2026-12-05",
+   "explanation": "Anthropic and OpenAI publicly disclosed cryptographic findings on December 5, but that was not an accidental leak of the underlying discoveries. No accidental disclosure matching the post’s “within weeks” forecast was independently reported by the December 31 deadline. ([anthropic.com](https://www.anthropic.com/news?939688b5_page=1&e45d281a_page=2&source=author_recirc-----2a78c9c9ded9----2---------------------89da81c4_9150_4f8b_ad63_bba2d0dbdc0e-------&utm_source=openai))",
    "evidence": [
     {
-     "title": "OpenAI and Anthropic joint statement on cryptography findings, December 5",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+     "title": "Anthropic: Joint statement with OpenAI on cryptography findings",
+     "url": "https://www.anthropic.com/news/joint-statement-on-cryptography"
+    },
+    {
+     "title": "Halborn elliptic curve exposure advisory",
+     "url": "https://cdn.mainframe.halborn.com/Elliptic_Curve_Exposure_Technical_Advisory_Halborn_4661cc0faf.pdf"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -299728,26 +299730,22 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-06T15:41:47Z",
-  "feed_date": "2026-12-06T15:41:47Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "story_id": "synthwavedd-2104647832103956631",
   "resolution": {
-   "verdict": "pending",
+   "verdict": "mostly_true",
    "public_date": "2026-12-06",
-   "official_date": null,
-   "explanation": "The post says Sonnet routing stopped and expects a launch soon; no new Sonnet launch was confirmed by December 20. The stated December 31 deadline is still in the future, so the timing claim remains pending.",
+   "official_date": "2026-12-21",
+   "explanation": "Anthropic launched Sonnet 5.6 on December 21, 15 days after the post—within its “pretty soon” window. I found no independent confirmation that Sonnet routing had stopped, so that part remains unverified. ([anthropic.com](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?x=1&utm_source=openai))",
    "evidence": [
     {
-     "title": "Anthropic newsroom",
-     "url": "https://www.anthropic.com/news"
-    },
-    {
-     "title": "Reporting on Sonnet routing and the next-model signal",
-     "url": "https://earlyaccessai.com/story/sonnet-5-6-routing-pulled/"
+     "title": "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
    "confidence": "medium",
-   "resolved_at": "2026-12-20T12:21:52Z"
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
@@ -311662,21 +311660,25 @@
   ],
   "origin": "daily",
   "first_seen": "2026-12-13T21:42:19Z",
-  "feed_date": "2026-12-13T21:42:19Z",
+  "feed_date": "2026-12-31T14:36:16Z",
   "prune_checked": true,
   "resolution": {
-   "verdict": "pending",
+   "verdict": "false",
    "public_date": "2026-12-13",
    "official_date": null,
-   "explanation": "As of December 27, OpenAI had not publicly announced another 12 Days of Shipmas or a model above Astra 6.3. The stated December 31 deadline has not passed, so the claim remains pending.",
+   "explanation": "The post reported rumors of another 12 Days of Shipmas and a model above Astra 6.3, likely Astra 6.5. By December 31, OpenAI had announced no such 12-day series and had not released Astra 6.5.",
    "evidence": [
     {
-     "title": "OpenAI News",
+     "title": "December 2026 report noting OpenAI had announced no 12-day series",
+     "url": "https://fourweekmba.com/ai-opus-5-6-by-christmas-traders-say-52-the-rumor-checked/"
+    },
+    {
+     "title": "OpenAI news and announcements",
      "url": "https://openai.com/news/"
     }
    ],
-   "confidence": "medium",
-   "resolved_at": "2026-12-27T13:22:31Z"
+   "confidence": "high",
+   "resolved_at": "2026-12-31T14:36:16Z"
   }
  },
  {
